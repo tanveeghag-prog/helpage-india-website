@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<style>
+  @layer base {
+    html, body {
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      overscroll-behavior: none;
+    }
+    main > :first-child {
+      margin-top: 0 !important;
+    }
+    main > :last-child {
+      margin-bottom: 0 !important;
+    }
+  }
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  /* Fallback for users preferring reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    #cursor-ambient-canvas, #ambient-glow-layer {
+      background: radial-gradient(850px circle at 50% 30%, rgba(251, 191, 36, 0.16), rgba(227, 101, 32, 0.10) 45%, rgba(254, 243, 199, 0.05) 70%, transparent 85%), #faf4e8 !important;
+    }
+  }
+</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface-variant":"#584238","surface-container-high":"#e2e9f1","on-secondary-container":"#6e4f00","secondary":"#7b5800","outline":"#8c7166","surface-container-highest":"#dce3eb","on-secondary-fixed":"#271900","error":"#ba1a1a","tertiary-fixed":"#c6ebd7","on-surface":"#151c22","on-tertiary":"#ffffff","inverse-on-surface":"#ebf1fa","on-background":"#151c22","inverse-primary":"#ffb595","surface-bright":"#f6f9ff","on-primary-fixed":"#351000","secondary-fixed-dim":"#fbbc30","on-primary":"#ffffff","tertiary-fixed-dim":"#abcfbb","tertiary":"#426353","on-error":"#ffffff","secondary-fixed":"#ffdea5","inverse-surface":"#2a3137","primary-fixed-dim":"#ffb595","on-tertiary-fixed":"#002115","surface":"#f6f9ff","secondary-container":"#febf33","tertiary-container":"#5a7c6b","on-primary-fixed-variant":"#7c2e00","surface-dim":"#d4dbe3","surface-tint":"#a23f00","error-container":"#ffdad6","on-secondary":"#ffffff","primary-fixed":"#ffdbcc","primary-container":"#c55005","primary":"#9e3d00","on-tertiary-container":"#f5fff7","on-secondary-fixed-variant":"#5d4200","on-error-container":"#93000a","on-tertiary-fixed-variant":"#2d4d3e","surface-container-lowest":"#ffffff","on-primary-container":"#fffbff","background":"#f6f9ff","outline-variant":"#e0c0b3","surface-container":"#e8eff7","surface-container-low":"#edf4fd","surface-variant":"#dce3eb"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-md":"1.25rem","space-xs":"0.5rem","space-lg":"2rem","margin-mobile":"1.25rem","space-xl":"3.5rem","space-sm":"0.75rem","gutter-mobile":"1rem","margin":"3rem","gutter":"1.5rem"},"fontFamily":{"headline-lg-mobile":["Plus Jakarta Sans"],"display":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"body-xl":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"display-mobile":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"]},"fontSize":{"headline-lg-mobile":["28px",{"lineHeight":"38px","fontWeight":"700"}],"display":["48px",{"lineHeight":"60px","letterSpacing":"-0.02em","fontWeight":"800"}],"body-lg":["20px",{"lineHeight":"32px","fontWeight":"400"}],"body-md":["18px",{"lineHeight":"28px","fontWeight":"400"}],"body-xl":["22px",{"lineHeight":"34px","fontWeight":"400"}],"headline-md":["28px",{"lineHeight":"38px","fontWeight":"700"}],"label-lg":["18px",{"lineHeight":"26px","letterSpacing":"0.01em","fontWeight":"700"}],"label-md":["16px",{"lineHeight":"24px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-sm":["24px",{"lineHeight":"34px","fontWeight":"600"}],"display-mobile":["34px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"800"}],"headline-lg":["36px",{"lineHeight":"48px","letterSpacing":"-0.01em","fontWeight":"700"}]}}}}</script><title>Stories &amp; Perspectives | HelpAge India</title><style>
+:root{--site-cream:#FAF7EF;--site-ivory:#FFFDF8;--site-terracotta:#D98550;--site-gold:#E9B949;--site-earth:#70513D;--site-ink:#34312E;--site-beige:#EFE5D5}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+.site-header{position:sticky;top:0;z-index:1000;background:rgba(250,247,239,.96);backdrop-filter:blur(16px);border-bottom:1px solid rgba(112,81,61,.15);box-shadow:0 4px 18px rgba(52,49,46,.04)}
+.site-nav-wrap{max-width:1320px;margin:auto;padding:0 28px;min-height:78px;display:flex;align-items:center;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none!important;color:var(--site-ink)!important;flex-shrink:0}
+.brand-mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--site-terracotta);color:white;font-size:22px}
+.brand strong{display:block;font-size:21px;line-height:1.05;font-weight:900;letter-spacing:-.04em}
+.brand small{display:block;font-size:9px;letter-spacing:.15em;font-weight:800;color:var(--site-earth);margin-top:4px}
+.primary-nav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,1.5vw,25px);margin-left:auto}
+.primary-nav>a,.nav-parent{font-size:14px;font-weight:700;color:#34312E;text-decoration:none!important;white-space:nowrap;padding:28px 0;display:inline-flex;align-items:center;gap:5px}
+.primary-nav a:hover,.primary-nav a:focus{color:var(--site-terracotta)!important}
+.nav-dropdown{position:relative}
+.dropdown-menu{display:none;position:absolute;top:calc(100% - 10px);left:-16px;min-width:220px;padding:9px;background:#fffdf8;border:1px solid var(--site-beige);border-radius:15px;box-shadow:0 18px 40px rgba(52,49,46,.14)}
+.dropdown-menu a{display:block;padding:10px 12px;border-radius:9px;color:#51473f;text-decoration:none;font-size:13px;font-weight:650}
+.dropdown-menu a:hover{background:#faf0df}
+.nav-dropdown:hover .dropdown-menu,.nav-dropdown:focus-within .dropdown-menu{display:block}
+.nav-donate{flex-shrink:0;background:var(--site-terracotta);color:white!important;padding:12px 23px;border-radius:999px;text-decoration:none!important;font-weight:800;font-size:14px;box-shadow:0 5px 14px rgba(217,133,80,.22)}
+.nav-donate:hover{background:#bf7043}
+.mobile-menu-btn{display:none;border:1px solid var(--site-beige);background:#fffdf8;border-radius:10px;padding:8px 12px;font-size:20px;color:var(--site-ink)}
+.site-footer{background:#26221F;color:#EFE5D5;margin-top:0;padding:54px 24px 22px}
+.footer-inner{max-width:1240px;margin:auto;display:grid;grid-template-columns:2fr repeat(4,1fr);gap:30px}
+.footer-inner h3{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:#E9B949;font-weight:900;margin:0 0 14px}
+.footer-inner>div>a:not(.helpline){display:block;color:#e7ded2;text-decoration:none;font-size:13px;margin:10px 0;opacity:.85}
+.footer-inner a:hover{color:#E9B949!important}
+.footer-brand>a{font-size:24px;font-weight:900;color:white;text-decoration:none}
+.footer-brand p{max-width:320px;color:#d3c8bb;font-size:14px;line-height:1.7;margin:13px 0 20px}
+.footer-brand strong{display:block;font-size:11px;color:#E9B949;text-transform:uppercase;letter-spacing:.1em}
+.helpline{display:inline-block;color:white;font-size:21px;font-weight:900;text-decoration:none;margin-top:5px}
+.footer-bottom{max-width:1240px;margin:36px auto 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:16px;color:#bfb4a7;font-size:12px}
+.footer-bottom a{color:#E9B949;text-decoration:none}
+main{min-height:60vh}
+img{max-width:100%}
+@media(max-width:1050px){.site-nav-wrap{gap:14px;padding:0 18px}.primary-nav{gap:12px}.primary-nav>a,.nav-parent{font-size:12px}.nav-donate{padding:10px 16px}}
+@media(max-width:820px){.site-nav-wrap{min-height:70px;flex-wrap:wrap}.mobile-menu-btn{display:block;margin-left:auto}.nav-donate{padding:10px 15px}.primary-nav{display:none;order:5;flex-basis:100%;margin:0;padding:8px 0 18px;align-items:stretch;flex-direction:column;gap:0}.primary-nav.open{display:flex}.primary-nav>a,.nav-parent{padding:11px 8px;font-size:15px}.nav-dropdown{width:100%}.dropdown-menu{display:block;position:static;box-shadow:none;border:0;border-left:2px solid var(--site-beige);border-radius:0;margin:0 0 5px 12px;padding:0 0 0 8px;min-width:0}.dropdown-menu a{padding:8px 12px}.footer-inner{grid-template-columns:repeat(2,1fr)}.footer-brand{grid-column:1/-1}}
+@media(max-width:520px){.site-nav-wrap{padding:0 12px}.brand strong{font-size:18px}.brand small{font-size:8px}.brand-mark{width:36px;height:36px}.nav-donate{font-size:12px;padding:9px 12px}.footer-inner{grid-template-columns:1fr 1fr;gap:22px}.footer-bottom{flex-direction:column}}
+</style><meta content="Stories &amp; Perspectives — HelpAge India. Dignity, care and belonging for every elder." name="description"/></head><body class="font-body-md text-on-surface antialiased relative min-h-screen selection:bg-amber-200 selection:text-amber-950" style="background-color: rgb(250, 244, 232); color: rgb(43, 33, 24);">
+<!-- Cursor-Interactive Ambient Ambient Glow Overlay (Harmonized with HelpAge India Screen Ecosystem) -->
+<div aria-hidden="true" class="fixed inset-0 pointer-events-none z-0 overflow-hidden transition-opacity duration-700" id="ambient-glow-layer" style="background-color: #faf4e8;">
+<!-- Primary dynamic cursor radial glow -->
+<div class="absolute inset-0 pointer-events-none transition-transform will-change-transform opacity-95" id="cursor-glow-orb" style="background: radial-gradient(820px at 47px 792px, rgba(251, 191, 36, 0.22) 0%, rgba(245, 158, 11, 0.15) 30%, rgba(227, 101, 32, 0.08) 54%, rgba(254, 243, 199, 0.03) 76%, transparent 100%);"></div>
+<!-- Secondary soft ambient warm base gradient for richness across deep scrolls -->
+<div class="absolute inset-0 pointer-events-none opacity-70" style="background: radial-gradient(1100px 900px at 85% 15%, rgba(254, 215, 170, 0.35), transparent 70%), radial-gradient(900px 800px at 10% 60%, rgba(253, 230, 138, 0.28), transparent 65%), linear-gradient(180deg, #fffdf8 0%, #faf4e8 50%, #f7eee0 100%); mix-blend-mode: multiply;"></div>
+</div>
+<header class="site-header">
+<div class="site-nav-wrap">
+<a aria-label="HelpAge India home" class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark">♥</span>
+<span><strong>HelpAge India</strong><small>FIGHTING ELDER ISOLATION</small></span>
+</a>
+<button aria-controls="primary-nav" aria-expanded="false" class="mobile-menu-btn" type="button">☰ <span class="sr-only">Open menu</span></button>
+<nav aria-label="Main navigation" class="primary-nav" id="primary-nav">
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<div class="nav-dropdown"><a class="nav-parent" href="what-we-do.html">What we do <span>⌄</span></a>
+<div class="dropdown-menu">
+<a href="what-we-do.html">Overview</a><a href="healthcare.html">Healthcare</a><a href="agecare.html">Agecare &amp; Support</a>
+</div>
+</div>
+<div class="nav-dropdown"><a class="nav-parent" href="impact.html">Impact <span>⌄</span></a>
+<div class="dropdown-menu">
+<a href="impact.html">Impact at a Glance</a><a href="impact-stories.html">Featured Impact Stories</a><a href="stories.html">Real Stories</a><a href="blog.html">Stories &amp; Perspectives</a>
+</div>
+</div>
+<a href="get-involved.html">Get Involved</a>
+<a href="transparency.html">Transparency</a>
+<a href="contact.html">Contact</a>
+</nav>
+<a class="nav-donate" href="donate.html">Donate <span aria-hidden="true">♥</span></a>
+</div>
+</header><main class="w-full pt-20 relative z-10"><div class="flex flex-col w-full">
+<!-- Top Accessibility & Font Scaling Bar -->
+<section class="w-full bg-surface-container-low/80 backdrop-blur-sm border-b-0 py-2.5 px-margin-mobile lg:px-margin">
+<div class="max-w-[1280px] mx-auto flex flex-wrap items-center justify-between gap-3 text-xs">
+<div class="flex items-center gap-2 text-on-surface-variant font-label-md">
+<span class="w-2.5 h-2.5 rounded-full bg-primary inline-block animate-pulse"></span>
+<span class="font-bold text-primary">Senior-Friendly Readout:</span>
+<span class="hidden sm:inline">WCAG AAA Certified high contrast &amp; large print layout</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-on-surface-variant font-semibold">Text Size:</span>
+<div class="inline-flex items-center bg-surface-container rounded-full p-0.5 shadow-sm">
+<button aria-label="Decrease text size" class="w-7 h-7 rounded-full bg-surface-container-lowest text-on-surface font-bold text-xs flex items-center justify-center hover:bg-secondary-fixed transition-colors" id="font-dec" title="Decrease font size">A-</button>
+<button aria-label="Reset text size" class="px-2 h-7 rounded-full text-on-surface-variant font-bold text-xs flex items-center justify-center hover:text-primary transition-colors" id="font-reset" title="Reset font size">Normal</button>
+<button aria-label="Increase text size" class="w-7 h-7 rounded-full bg-primary text-on-primary font-bold text-xs flex items-center justify-center hover:bg-primary-container transition-colors" id="font-inc" title="Increase font size">A+</button>
+</div>
+<div class="hidden md:flex items-center gap-1.5 ml-2 pl-3 bg-secondary-fixed/50 text-on-secondary-fixed px-3 py-1 rounded-full font-label-md text-xs">
+<span class="material-symbols-outlined text-[16px] text-secondary">hearing</span>
+<span>Audio Mode Ready</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Editorial Hero Section -->
+<section class="w-full py-space-lg lg:py-space-xl relative">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<!-- Breadcrumbs & Pill Indicator -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-space-md">
+<nav aria-label="Breadcrumb" class="flex items-center gap-2 font-label-md text-sm text-on-surface-variant">
+<a class="hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[18px]">home</span>
+<span>Home</span>
+</a>
+<span class="text-outline-variant">/</span>
+<span class="text-on-surface-variant">Impact Stories</span>
+<span class="text-outline-variant">/</span>
+<span class="text-primary font-bold">Blog</span>
+</nav>
+<div class="inline-flex items-center gap-2 bg-secondary-fixed text-on-secondary-fixed px-4 py-1.5 rounded-full shadow-sm w-fit" style="background: rgb(254, 243, 199); border: 1px solid rgba(245, 158, 11, 0.4); color: rgb(133, 77, 14);">
+<span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+<span class="font-label-md text-xs tracking-wider uppercase font-extrabold">Nationwide Elder Voices &amp; Insights</span>
+</div>
+</div>
+<!-- Hero Header & Value Proposition -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<div class="lg:col-span-7 space-y-space-md">
+<h1 class="font-display text-display text-on-surface leading-[1.12] tracking-tight">Every Elder Deserves Dignity, Care &amp; <span class="text-[#C95410] underline decoration-[#F59E0B] decoration-4 underline-offset-4">Belonging</span>.</h1>
+<p class="font-body-xl text-body-xl text-on-surface-variant max-w-2xl leading-relaxed">
+            Insights, verified dispatches, practical eldercare guides, and reflections from the field championing dignity, health, and belonging for India's 140 million elders.
+          </p>
+<!-- Quick Actions & Dynamic Search Bar -->
+<div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 max-w-xl">
+<div class="relative flex-grow">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant text-[22px]">search</span>
+<input class="w-full h-14 pl-12 pr-4 bg-surface-container-lowest text-on-surface rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-primary text-base font-body-md placeholder:text-on-surface-variant/60" id="article-search-input" placeholder="Search by topic, e.g. 'Telehealth', 'Rights', 'Nutrition'..." style="background-color: rgb(255, 255, 255); border: 1.5px solid rgb(234, 219, 206); box-shadow: rgba(180, 83, 9, 0.04) 0px 2px 10px;" type="text"/>
+</div>
+<a class="h-14 px-6 bg-primary hover:bg-primary-container text-on-primary font-label-md font-bold rounded-xl flex items-center justify-center gap-2 shadow-md transition-all flex-shrink-0" href="#featured-spotlight" style="background: linear-gradient(135deg, rgb(222, 103, 37) 0%, rgb(201, 84, 16) 100%); box-shadow: rgba(201, 84, 16, 0.28) 0px 4px 14px;">
+<span>Explore Latest</span>
+<span class="material-symbols-outlined text-[20px]">arrow_downward</span>
+</a>
+</div>
+<!-- Trust Badges Row -->
+<div class="flex flex-wrap items-center gap-4 pt-3 text-xs font-label-md text-on-surface-variant">
+<span class="flex items-center gap-1.5 bg-surface-container-lowest/80 backdrop-blur-sm px-3 py-1.5 rounded-lg shadow-sm border border-outline-variant/30">
+<span class="material-symbols-outlined text-secondary text-[16px]">verified</span>
+<span>Audited Field Dispatches</span>
+</span>
+<span class="flex items-center gap-1.5 bg-surface-container-lowest/80 backdrop-blur-sm px-3 py-1.5 rounded-lg shadow-sm border border-outline-variant/30">
+<span class="material-symbols-outlined text-tertiary text-[16px]">gavel</span>
+<span>Legal Cell &amp; Senior Rights</span>
+</span>
+<span class="flex items-center gap-1.5 bg-surface-container-lowest/80 backdrop-blur-sm px-3 py-1.5 rounded-lg shadow-sm border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary text-[16px]">medical_services</span>
+<span>Geriatric Care Practice</span>
+</span>
+</div>
+</div>
+<!-- Hero Mosaic Visual Card -->
+<div class="lg:col-span-5 relative">
+<div class="relative bg-surface-container-lowest/90 backdrop-blur-sm rounded-2xl shadow-xl overflow-hidden p-3 border border-amber-200/50">
+<div class="relative h-80 sm:h-96 rounded-xl overflow-hidden">
+<img alt="Support for an older adult living with a disability" class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700" src="assets/images/living-well-with-a-disability-in-later-life.jpeg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-white">
+<span class="inline-block bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-extrabold uppercase mb-1 shadow-sm">Elder Voices From 25+ States</span>
+<p class="font-headline-sm text-headline-sm text-white font-bold leading-snug drop-shadow-sm">
+                  "Every elder has earned the right to live with peace, health, and profound pride."
+                </p>
+<p class="font-label-md text-xs text-white/80 mt-1">Community Gathering, Rural Maharashtra Field Hub</p>
+</div>
+</div>
+<!-- Floating Stat Card -->
+<div class="mt-3 bg-surface-container-low/90 backdrop-blur-sm rounded-xl p-3 flex items-center justify-between border border-amber-100">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary font-bold">
+<span class="material-symbols-outlined text-[20px]">menu_book</span>
+</div>
+<div>
+<div class="font-label-md text-sm text-on-surface font-extrabold">116 Curated Perspectives</div>
+<div class="text-xs text-on-surface-variant font-body-md">Peer-reviewed by geriatric &amp; social workers</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary">auto_stories</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Article (Editorial Spotlight Layout) -->
+<section class="w-full py-space-lg lg:py-space-xl relative" id="featured-spotlight">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<!-- Section Tagline -->
+<div class="flex items-center gap-3 mb-space-md">
+<div class="w-8 h-1 bg-primary rounded-full"></div>
+<span class="font-label-lg text-primary uppercase tracking-wider text-sm font-extrabold">Editor's Spotlight</span>
+</div>
+<!-- Spotlight Card -->
+<div class="bg-surface-container-lowest/95 backdrop-blur-sm rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300" style="background-color: rgb(255, 250, 245); border: 2px solid rgb(200, 74, 34); box-shadow: rgba(200, 74, 34, 0.14) 0px 12px 36px -4px;">
+<div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+<!-- Spotlight Image -->
+<div class="lg:col-span-6 relative min-h-[340px] lg:min-h-full">
+<img alt="Older adults taking part in group exercise" class="w-full h-full object-cover" src="assets/images/tev-exercise-pics-02-07-2022-2.jpg"/>
+<div class="absolute top-4 left-4 flex flex-wrap gap-2">
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-md text-xs uppercase px-3 py-1.5 rounded-full font-bold shadow-md">
+                Awareness &amp; Advocacy
+              </span>
+<span class="bg-on-surface/80 text-white backdrop-blur-sm font-label-md text-xs px-3 py-1.5 rounded-full font-semibold">
+                6 min read
+              </span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 bg-surface-container-lowest/90 backdrop-blur-md p-3 rounded-xl hidden sm:flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">gavel</span>
+<span class="font-label-md text-xs text-on-surface font-bold">Statutory Legal Guide 2026 Edition</span>
+</div>
+<span class="text-xs font-semibold text-secondary">Verified by Senior Advocates</span>
+</div>
+</div>
+<!-- Spotlight Content -->
+<div class="lg:col-span-6 p-space-md sm:p-space-lg lg:p-space-xl flex flex-col justify-between space-y-space-md">
+<div class="space-y-space-sm">
+<div class="flex items-center gap-2 text-xs font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-primary">calendar_month</span>
+<span>November 27, 2026</span>
+<span>•</span>
+<span class="text-secondary font-bold">By HelpAge India Legal Advocacy Cell</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface leading-tight hover:text-primary transition-colors cursor-pointer" onclick="openBlogModal('spotlight')">
+                Know Your Rights: Essential Laws That Protect Senior Citizens in India
+              </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                Growing older with dignity, comfort, and an uncompromised voice is a fundamental right. Discover the statutory mechanisms under the Maintenance and Welfare of Parents and Senior Citizens Act 2007, speedy tribunal access, and how HelpAge India's elder advocacy champions legal protection across 25+ states.
+              </p>
+<!-- Key Takeaways Highlight Box -->
+<div class="bg-surface-container rounded-xl p-4 space-y-2">
+<div class="font-label-md text-xs text-primary font-bold uppercase tracking-wider flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+<span>Inside this legal breakdown:</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-body-md text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>90-Day Tribunal Maintenance Orders</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>Reversal of Coerced Property Transfers</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>National Toll-Free 1800-180-1253 Aid</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>State Police Senior Protection Desks</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Author & CTA -->
+<div class="pt-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-on-primary font-bold shadow-md">
+<span class="material-symbols-outlined text-[24px]">balance</span>
+</div>
+<div>
+<div class="font-label-md text-sm text-on-surface font-extrabold">Adv. Preeti Sundaram &amp; Team</div>
+<div class="text-xs text-on-surface-variant font-body-md">Directorate of Elder Rights &amp; Policy Advocacy</div>
+</div>
+</div>
+<button class="min-h-[50px] px-6 bg-primary hover:bg-primary-container text-on-primary font-label-md font-bold rounded-xl flex items-center justify-center gap-2 shadow-md hover:shadow-lg transition-all w-full sm:w-auto" onclick="openBlogModal('spotlight')">
+<span>Read Full Article</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Filter & Search Control Panel -->
+<section class="w-full py-space-md relative backdrop-blur-sm" style="background: linear-gradient(90deg, rgba(251, 244, 232, 0.85) 0%, rgba(248, 239, 224, 0.9) 50%, rgba(251, 244, 232, 0.85) 100%); border-top: 1px solid rgb(239, 228, 214); border-bottom: 1px solid rgb(239, 228, 214);">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="flex flex-col lg:flex-row items-center justify-between gap-4">
+<!-- Filter Tabs -->
+<div class="w-full lg:w-auto flex items-center gap-2 overflow-x-auto pb-2 lg:pb-0" id="filter-container">
+<button class="category-btn active-category-btn px-4 py-2.5 rounded-full font-label-md text-sm font-bold bg-secondary-container text-on-secondary-container shadow-sm flex items-center gap-2 flex-shrink-0 transition-all" onclick="filterCategory('all', this)" style="background: linear-gradient(135deg, rgb(245, 158, 11) 0%, rgb(227, 119, 7) 100%); color: rgb(255, 255, 255); box-shadow: rgba(217, 119, 6, 0.28) 0px 3px 10px;">
+<span>All Blogs</span>
+<span class="bg-on-secondary-container/20 text-on-secondary-container text-xs px-2 py-0.5 rounded-full">116</span>
+</button>
+<button class="category-btn px-4 py-2.5 rounded-full font-label-md text-sm font-semibold bg-surface-container-lowest/90 text-on-surface-variant hover:text-on-surface hover:bg-surface-container shadow-sm flex items-center gap-2 flex-shrink-0 transition-all" onclick="filterCategory('Agecare', this)">
+<span>Agecare</span>
+<span class="bg-surface-container text-on-surface-variant text-xs px-2 py-0.5 rounded-full">22</span>
+</button>
+<button class="category-btn px-4 py-2.5 rounded-full font-label-md text-sm font-semibold bg-surface-container-lowest/90 text-on-surface-variant hover:text-on-surface hover:bg-surface-container shadow-sm flex items-center gap-2 flex-shrink-0 transition-all" onclick="filterCategory('Awareness &amp; Advocacy', this)">
+<span>Awareness &amp; Advocacy</span>
+<span class="bg-surface-container text-on-surface-variant text-xs px-2 py-0.5 rounded-full">59</span>
+</button>
+<button class="category-btn px-4 py-2.5 rounded-full font-label-md text-sm font-semibold bg-surface-container-lowest/90 text-on-surface-variant hover:text-on-surface hover:bg-surface-container shadow-sm flex items-center gap-2 flex-shrink-0 transition-all" onclick="filterCategory('Healthcare', this)">
+<span>Healthcare</span>
+<span class="bg-surface-container text-on-surface-variant text-xs px-2 py-0.5 rounded-full">21</span>
+</button>
+<button class="category-btn px-4 py-2.5 rounded-full font-label-md text-sm font-semibold bg-surface-container-lowest/90 text-on-surface-variant hover:text-on-surface hover:bg-surface-container shadow-sm flex items-center gap-2 flex-shrink-0 transition-all" onclick="filterCategory('Livelihoods &amp; Resilience', this)">
+<span>Livelihoods &amp; Resilience</span>
+<span class="bg-surface-container text-on-surface-variant text-xs px-2 py-0.5 rounded-full">14</span>
+</button>
+</div>
+<!-- Filter Metadata & Sort Dropdown -->
+<div class="w-full lg:w-auto flex items-center justify-between lg:justify-end gap-3 text-xs font-label-md">
+<span class="text-on-surface-variant hidden sm:inline" id="article-count-display">Showing 9 of 116 Articles</span>
+<div class="flex items-center gap-2 bg-surface-container-lowest/95 backdrop-blur-sm px-3 py-2 rounded-xl shadow-sm border border-amber-200/40">
+<span class="text-on-surface-variant">Sort:</span>
+<select class="bg-transparent border-none text-on-surface font-bold text-xs focus:ring-0 cursor-pointer p-0 pr-4" id="sort-select" onchange="sortCards(this.value)">
+<option value="newest">Most Recent</option>
+<option value="popular">Most Read</option>
+<option value="relevance">Editor's Pick</option>
+</select>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Latest Blogs Card Grid (9 Official Articles) -->
+<section class="w-full py-space-lg lg:py-space-xl relative">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<!-- Empty State Warning when filtering/searching yields zero results -->
+<div class="hidden bg-surface-container-low/90 backdrop-blur-sm rounded-2xl p-space-xl text-center space-y-4 my-8 border border-amber-200/50" id="no-results-box">
+<span class="material-symbols-outlined text-[48px] text-secondary">manage_search</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">No articles matched your criteria</h3>
+<p class="font-body-md text-on-surface-variant max-w-md mx-auto">Try clearing search filters or checking another category tag to browse our elder welfare archives.</p>
+<button class="px-6 py-2.5 bg-primary text-on-primary rounded-full font-label-md text-sm font-bold shadow-md" onclick="resetFilters()">Reset Search &amp; Categories</button>
+</div>
+<!-- The 3-Column Responsive Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md lg:gap-space-lg" id="articles-grid">
+<!-- Article 1 -->
+<article class="article-card group bg-surface-container-lowest/95 backdrop-blur-sm rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden border border-[#efe4d6]/80" data-category="Awareness &amp; Advocacy" data-date="2026-11-25" data-id="art-1">
+<div class="relative h-56 overflow-hidden">
+<img alt="A senior citizen receiving companionship and support" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="assets/images/support-a-gran.jpg"/>
+<div class="absolute top-3 left-3">
+<span class="bg-secondary-fixed text-on-secondary-fixed text-xs font-extrabold uppercase px-3 py-1 rounded-full shadow-sm">Awareness &amp; Advocacy</span>
+</div>
+<div class="absolute bottom-3 right-3 bg-on-surface/80 text-white backdrop-blur-sm text-[11px] font-bold px-2.5 py-1 rounded-md">
+              4 min read
+            </div>
+</div>
+<div class="p-space-md flex flex-col flex-grow justify-between space-y-space-sm">
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-xs font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-primary">schedule</span>
+<span>November 25, 2026</span>
+</div>
+<h3 class="font-headline-sm text-[20px] leading-snug font-bold text-on-surface group-hover:text-primary transition-colors cursor-pointer" onclick="openBlogModal('art-1')">
+                Staying Safe in a Digital World: How Older Adults Can Avoid Online &amp; Phone Scams
+              </h3>
+<p class="font-body-md text-sm text-on-surface-variant leading-relaxed line-clamp-3">
+                From fake utility disconnection threats to banking impersonation, learn practical cybersecurity safeguards taught in our nationwide Digital &amp; Financial Literacy workshops.
+              </p>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<span class="text-xs font-bold text-primary flex items-center gap-1 group-hover:translate-x-1 transition-transform cursor-pointer" onclick="openBlogModal('art-1')">
+                Read More <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" onclick="shareArticle('Staying Safe in a Digital World')" title="Share article">
+<span class="material-symbols-outlined text-[16px]">share</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Article 2 -->
+<article class="article-card group bg-surface-container-lowest/95 backdrop-blur-sm rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden border border-[#efe4d6]/80" data-category="Healthcare" data-date="2026-11-17" data-id="art-2">
+<div class="relative h-56 overflow-hidden">
+<img alt="Elderly Indian woman receiving eye examination in mobile medical clinic" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="assets/images/eye.jpeg"/>
+<div class="absolute top-3 left-3">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-xs font-extrabold uppercase px-3 py-1 rounded-full shadow-sm">Healthcare</span>
+</div>
+<div class="absolute bottom-3 right-3 bg-on-surface/80 text-white backdrop-blur-sm text-[11px] font-bold px-2.5 py-1 rounded-md">
+              5 min read
+            </div>
+</div>
+<div class="p-space-md flex flex-col flex-grow justify-between space-y-space-sm">
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-xs font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-primary">schedule</span>
+<span>November 17, 2026</span>
+</div>
+<h3 class="font-headline-sm text-[20px] leading-snug font-bold text-on-surface group-hover:text-primary transition-colors cursor-pointer" onclick="openBlogModal('art-2')">
+                Consulting the Doctor from Home: A Simple Guide to Telehealth for Older Adults
+              </h3>
+<p class="font-body-md text-sm text-on-surface-variant leading-relaxed line-clamp-3">
+                How rural eldercare telemedicine networks bridge distance, enabling remote consultations, chronic hypertension checkups, and timely prescriptions without travel distress.
+              </p>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<span class="text-xs font-bold text-primary flex items-center gap-1 group-hover:translate-x-1 transition-transform cursor-pointer" onclick="openBlogModal('art-2')">
+                Read More <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" onclick="shareArticle('Telehealth for Older Adults')" title="Share article">
+<span class="material-symbols-outlined text-[16px]">share</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Article 3 -->
+<article class="article-card group bg-surface-container-lowest/95 backdrop-blur-sm rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden border border-[#efe4d6]/80" data-category="Livelihoods &amp; Resilience" data-date="2026-11-05" data-id="art-3">
+<div class="relative h-56 overflow-hidden">
+<img alt="Elder Indian self-help group members engaged in livelihood microfinance empowerment" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="assets/images/support-a-gran.jpg"/>
+<div class="absolute top-3 left-3">
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-md text-xs font-extrabold uppercase px-3 py-1 rounded-full shadow-sm">Livelihoods &amp; Resilience</span>
+</div>
+<div class="absolute bottom-3 right-3 bg-on-surface/80 text-white backdrop-blur-sm text-[11px] font-bold px-2.5 py-1 rounded-md">
+              7 min read
+            </div>
+</div>
+<div class="p-space-md flex flex-col flex-grow justify-between space-y-space-sm">
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-xs font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-primary">schedule</span>
+<span>November 5, 2026</span>
+</div>
+<h3 class="font-headline-sm text-[20px] leading-snug font-bold text-on-surface group-hover:text-primary transition-colors cursor-pointer" onclick="openBlogModal('art-3')">
+                Celebrate Care and Connections: How Elder Self-Help Groups Restore Financial Independence
+              </h3>
+<p class="font-body-md text-sm text-on-surface-variant leading-relaxed line-clamp-3">
+                Discover how communal micro-finance, handicraft collectives, and cooperative support empower rural grandmothers to become self-reliant breadwinners.
+              </p>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<span class="text-xs font-bold text-primary flex items-center gap-1 group-hover:translate-x-1 transition-transform cursor-pointer" onclick="openBlogModal('art-3')">
+                Read More <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" onclick="shareArticle('Elder Self-Help Groups')" title="Share article">
+<span class="material-symbols-outlined text-[16px]">share</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Article 4 -->
+<article class="article-card group bg-surface-container-lowest/95 backdrop-blur-sm rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden border border-[#efe4d6]/80" data-category="Agecare" data-date="2026-11-16" data-id="art-4">
+<div class="relative h-56 overflow-hidden">
+<img alt="Joyful elderly Indian seniors relaxing and drinking tea in courtyard" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="assets/images/companionship-matters.jpeg"/>
+<div class="absolute top-3 left-3">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-md text-xs font-extrabold uppercase px-3 py-1 rounded-full shadow-sm">Agecare</span>
+</div>
+<div class="absolute bottom-3 right-3 bg-on-surface/80 text-white backdrop-blur-sm text-[11px] font-bold px-2.5 py-1 rounded-md">
+              4 min read
+            </div>
+</div>
+<div class="p-space-md flex flex-col flex-grow justify-between space-y-space-sm">
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-xs font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-primary">schedule</span>
+<span>November 16, 2026</span>
+</div>
+<h3 class="font-headline-sm text-[20px] leading-snug font-bold text-on-surface group-hover:text-primary transition-colors cursor-pointer" onclick="openBlogModal('art-4')">
+                Health Routines at Home: Simple Ways to Help Elderly Parents Stay Active &amp; Connected
+              </h3>
+<p class="font-body-md text-sm text-on-surface-variant leading-relaxed line-clamp-3">
+                Practical daily rituals, gentle mobility exercises, and nutrition routines that foster physical vitality and mental comfort in multigen households.
+              </p>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<span class="text-xs font-bold text-primary flex items-center gap-1 group-hover:translate-x-1 transition-transform cursor-pointer" onclick="openBlogModal('art-4')">
+                Read More <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" onclick="shareArticle('Health Routines at Home')" title="Share article">
+<span class="material-symbols-outlined text-[16px]">share</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Article 5 -->
+<article class="article-card group bg-surface-container-lowest/95 backdrop-blur-sm rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden border border-[#efe4d6]/80" data-category="Healthcare" data-date="2026-11-17" data-id="art-5">
+<div class="relative h-56 overflow-hidden">
+<img alt="Compassionate palliative cancer care bedside support for senior in clinic" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="assets/images/agecare-physiocare.png"/>
+<div class="absolute top-3 left-3">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-xs font-extrabold uppercase px-3 py-1 rounded-full shadow-sm">Healthcare</span>
+</div>
+<div class="absolute bottom-3 right-3 bg-on-surface/80 text-white backdrop-blur-sm text-[11px] font-bold px-2.5 py-1 rounded-md">
+              6 min read
+            </div>
+</div>
+<div class="p-space-md flex flex-col flex-grow justify-between space-y-space-sm">
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-xs font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-primary">schedule</span>
+<span>November 17, 2026</span>
+</div>
+<h3 class="font-headline-sm text-[20px] leading-snug font-bold text-on-surface group-hover:text-primary transition-colors cursor-pointer" onclick="openBlogModal('art-5')">
+                Specialized Palliative Care: Compassionate Bedside Support for Terminally Ill Seniors
+              </h3>
+<p class="font-body-md text-sm text-on-surface-variant leading-relaxed line-clamp-3">
+                Addressing physical pain, emotional dignity, and homebound geriatric care with trained nurses and community palliative units.
+              </p>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<span class="text-xs font-bold text-primary flex items-center gap-1 group-hover:translate-x-1 transition-transform cursor-pointer" onclick="openBlogModal('art-5')">
+                Read More <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" onclick="shareArticle('Palliative Bedside Support')" title="Share article">
+<span class="material-symbols-outlined text-[16px]">share</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Article 6 -->
+<article class="article-card group bg-surface-container-lowest/95 backdrop-blur-sm rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden border border-[#efe4d6]/80" data-category="Awareness &amp; Advocacy" data-date="2026-06-22" data-id="art-6">
+<div class="relative h-56 overflow-hidden">
+<img alt="Disaster and climate resilience conference for senior protection" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="assets/images/report-launch-1536x1024.jpg"/>
+<div class="absolute top-3 left-3">
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-md text-xs font-extrabold uppercase px-3 py-1 rounded-full shadow-sm">Awareness &amp; Advocacy</span>
+</div>
+<div class="absolute bottom-3 right-3 bg-on-surface/80 text-white backdrop-blur-sm text-[11px] font-bold px-2.5 py-1 rounded-md">
+              8 min read
+            </div>
+</div>
+<div class="p-space-md flex flex-col flex-grow justify-between space-y-space-sm">
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-xs font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-primary">schedule</span>
+<span>June 22, 2026</span>
+</div>
+<h3 class="font-headline-sm text-[20px] leading-snug font-bold text-on-surface group-hover:text-primary transition-colors cursor-pointer" onclick="openBlogModal('art-6')">
+                Climate Resilient Ageing: Ensuring Dignity and Care Amidst Environmental Vulnerabilities
+              </h3>
+<p class="font-body-md text-sm text-on-surface-variant leading-relaxed line-clamp-3">
+                Findings from the national report on how heatwaves and extreme weather disproportionately impact disadvantaged elderly citizens and policy actions required.
+              </p>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<span class="text-xs font-bold text-primary flex items-center gap-1 group-hover:translate-x-1 transition-transform cursor-pointer" onclick="openBlogModal('art-6')">
+                Read More <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" onclick="shareArticle('Climate Resilient Ageing')" title="Share article">
+<span class="material-symbols-outlined text-[16px]">share</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Article 7 -->
+<article class="article-card group bg-surface-container-lowest/95 backdrop-blur-sm rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden border border-[#efe4d6]/80" data-category="Agecare" data-date="2026-11-16" data-id="art-7">
+<div class="relative h-56 overflow-hidden">
+<img alt="Doctor comforting an elderly rural woman during clinical festival outreach" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="assets/images/healthcare-closer-to-home.jpeg"/>
+<div class="absolute top-3 left-3">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-md text-xs font-extrabold uppercase px-3 py-1 rounded-full shadow-sm">Agecare</span>
+</div>
+<div class="absolute bottom-3 right-3 bg-on-surface/80 text-white backdrop-blur-sm text-[11px] font-bold px-2.5 py-1 rounded-md">
+              5 min read
+            </div>
+</div>
+<div class="p-space-md flex flex-col flex-grow justify-between space-y-space-sm">
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-xs font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-primary">schedule</span>
+<span>November 16, 2026</span>
+</div>
+<h3 class="font-headline-sm text-[20px] leading-snug font-bold text-on-surface group-hover:text-primary transition-colors cursor-pointer" onclick="openBlogModal('art-7')">
+                Celebrating Festivals with Dignity: Bringing Warmth to Senior Living Homes
+              </h3>
+<p class="font-body-md text-sm text-on-surface-variant leading-relaxed line-clamp-3">
+                How intergenerational school visits, communal meals, and festive care packages combat lonely winter seasons in elder shelters.
+              </p>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<span class="text-xs font-bold text-primary flex items-center gap-1 group-hover:translate-x-1 transition-transform cursor-pointer" onclick="openBlogModal('art-7')">
+                Read More <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" onclick="shareArticle('Festivals with Senior Citizens')" title="Share article">
+<span class="material-symbols-outlined text-[16px]">share</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Article 8 -->
+<article class="article-card group bg-surface-container-lowest/95 backdrop-blur-sm rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden border border-[#efe4d6]/80" data-category="Awareness &amp; Advocacy" data-date="2025-06-17" data-id="art-8">
+<div class="relative h-56 overflow-hidden">
+<img alt="School report release fostering intergenerational values among youth" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="assets/images/internships-2048x1365.jpg"/>
+<div class="absolute top-3 left-3">
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-md text-xs font-extrabold uppercase px-3 py-1 rounded-full shadow-sm">Awareness &amp; Advocacy</span>
+</div>
+<div class="absolute bottom-3 right-3 bg-on-surface/80 text-white backdrop-blur-sm text-[11px] font-bold px-2.5 py-1 rounded-md">
+              4 min read
+            </div>
+</div>
+<div class="p-space-md flex flex-col flex-grow justify-between space-y-space-sm">
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-xs font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-primary">schedule</span>
+<span>June 17, 2025</span>
+</div>
+<h3 class="font-headline-sm text-[20px] leading-snug font-bold text-on-surface group-hover:text-primary transition-colors cursor-pointer" onclick="openBlogModal('art-8')">
+                Strengthening Intergenerational Bonds: The Crucial Role of School Action (SAVE)
+              </h3>
+<p class="font-body-md text-sm text-on-surface-variant leading-relaxed line-clamp-3">
+                Instilling empathy and respect in young school children through value education and direct interactions with elderly mentors.
+              </p>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<span class="text-xs font-bold text-primary flex items-center gap-1 group-hover:translate-x-1 transition-transform cursor-pointer" onclick="openBlogModal('art-8')">
+                Read More <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" onclick="shareArticle('Intergenerational SAVE Program')" title="Share article">
+<span class="material-symbols-outlined text-[16px]">share</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Article 9 -->
+<article class="article-card group bg-surface-container-lowest/95 backdrop-blur-sm rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden border border-[#efe4d6]/80" data-category="Awareness &amp; Advocacy" data-date="2026-10-13" data-id="art-9">
+<div class="relative h-56 overflow-hidden">
+<img alt="Vayoshreshtha Samman Award recognition for credible elder work" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="assets/images/report-launch-1536x1024.jpg"/>
+<div class="absolute top-3 left-3">
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-md text-xs font-extrabold uppercase px-3 py-1 rounded-full shadow-sm">Awareness &amp; Advocacy</span>
+</div>
+<div class="absolute bottom-3 right-3 bg-on-surface/80 text-white backdrop-blur-sm text-[11px] font-bold px-2.5 py-1 rounded-md">
+              6 min read
+            </div>
+</div>
+<div class="p-space-md flex flex-col flex-grow justify-between space-y-space-sm">
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-xs font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-primary">schedule</span>
+<span>October 13, 2026</span>
+</div>
+<h3 class="font-headline-sm text-[20px] leading-snug font-bold text-on-surface group-hover:text-primary transition-colors cursor-pointer" onclick="openBlogModal('art-9')">
+                How to Choose a Trustworthy Charitable Organization in India: An Audited Guide
+              </h3>
+<p class="font-body-md text-sm text-on-surface-variant leading-relaxed line-clamp-3">
+                Understanding 80G tax exemptions, FCRA compliance, CRISIL VO1A financial ratings, and transparent field allocation before donating.
+              </p>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<span class="text-xs font-bold text-primary flex items-center gap-1 group-hover:translate-x-1 transition-transform cursor-pointer" onclick="openBlogModal('art-9')">
+                Read More <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</span>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" onclick="shareArticle('How to Choose a Trustworthy NGO')" title="Share article">
+<span class="material-symbols-outlined text-[16px]">share</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination & Load More Controls -->
+<div class="mt-space-xl pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-6 bg-surface-container-low/90 backdrop-blur-sm rounded-2xl p-space-md border border-[#efe4d6]">
+<button class="min-h-[52px] px-8 bg-surface-container-lowest hover:bg-surface-container text-primary border-0 font-label-md font-bold rounded-full shadow-sm hover:shadow-md transition-all flex items-center justify-center gap-2" id="load-more-btn" onclick="triggerLoadMore()">
+<span class="material-symbols-outlined text-[20px]">refresh</span>
+<span>Load More Articles (Showing Page 1 of 10)</span>
+</button>
+<!-- Page Numbers List -->
+<div aria-label="Pagination Navigation" class="flex items-center gap-1.5">
+<span class="px-3.5 py-2 rounded-xl bg-primary text-on-primary font-bold text-sm shadow-sm">1</span>
+<a class="px-3.5 py-2 rounded-xl bg-surface-container-lowest text-on-surface font-semibold text-sm hover:bg-secondary-fixed transition-colors" href="#articles-grid" onclick="simulatePageChange(2)">2</a>
+<a class="px-3.5 py-2 rounded-xl bg-surface-container-lowest text-on-surface font-semibold text-sm hover:bg-secondary-fixed transition-colors" href="#articles-grid" onclick="simulatePageChange(3)">3</a>
+<span class="px-2 text-on-surface-variant">...</span>
+<a class="px-3.5 py-2 rounded-xl bg-surface-container-lowest text-on-surface font-semibold text-sm hover:bg-secondary-fixed transition-colors" href="#articles-grid" onclick="simulatePageChange(10)">10</a>
+<a class="px-3.5 py-2 rounded-xl bg-surface-container-lowest text-on-surface font-semibold text-sm hover:bg-secondary-fixed transition-colors flex items-center" href="#articles-grid" onclick="simulatePageChange(2)" title="Next page">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter & Updates Subscription Banner (Warm Honey Aesthetics) -->
+<section class="w-full py-space-xl relative">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="rounded-3xl p-space-lg lg:p-space-xl shadow-xl relative overflow-hidden" style="background: linear-gradient(135deg, rgb(200, 74, 34) 0%, rgb(184, 61, 22) 100%); border: 1.5px solid rgb(212, 89, 49); box-shadow: rgba(200, 74, 34, 0.28) 0px 16px 40px -8px;">
+<!-- Subtle Decorative Ambient Motif -->
+<div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-secondary-container/20 blur-3xl pointer-events-none"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center relative z-10">
+<div class="lg:col-span-7 space-y-space-xs">
+<div class="inline-flex items-center gap-2 bg-secondary-container text-on-secondary-container px-3.5 py-1 rounded-full text-xs font-extrabold uppercase shadow-sm" style="background: rgba(255, 255, 255, 0.2); color: rgb(255, 255, 255); border: 1px solid rgba(255, 255, 255, 0.35); backdrop-filter: blur(8px);">
+<span class="material-symbols-outlined text-[16px]">mark_email_read</span>
+<span>Elder Care Monthly Digest</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-white font-extrabold leading-tight">
+              Stay Connected with Elder Care Stories
+            </h2>
+<p class="font-body-lg text-body-lg text-white/95 max-w-xl leading-relaxed">
+              Receive monthly curated articles, healthcare advisories, elder law breakdowns, and policy research directly in your inbox. No spam, ever.
+            </p>
+<div class="flex items-center gap-4 pt-2 text-xs font-label-md text-white/90">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check_circle</span> 42,000+ Caregivers &amp; Elders
+              </span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check_circle</span> Monthly Delivery
+              </span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check_circle</span> One-Click Unsubscribe
+              </span>
+</div>
+</div>
+<div class="lg:col-span-5">
+<form class="bg-white/95 backdrop-blur-md p-space-md rounded-2xl shadow-md space-y-3" id="newsletter-form" onsubmit="handleNewsletterSubmit(event)">
+<label class="block font-label-md text-sm text-[#351000] font-bold" for="subscriber-email">
+                Enter your email address
+              </label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">mail</span>
+<input class="w-full h-14 pl-11 pr-4 bg-surface rounded-xl text-on-surface font-body-md focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="subscriber-email" placeholder="you@domain.com" required="" type="email"/>
+</div>
+<div class="flex items-center gap-2 text-xs text-on-surface-variant">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary" id="consent-check" type="checkbox"/>
+<label for="consent-check">Send me regional language updates (Hindi, Marathi, Kannada)</label>
+</div>
+<button class="w-full h-14 bg-primary hover:bg-primary-container text-on-primary font-label-md font-bold rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2" style="background: linear-gradient(135deg, rgb(30, 28, 26) 0%, rgb(42, 39, 36) 100%); color: rgb(255, 255, 255); box-shadow: rgba(0, 0, 0, 0.25) 0px 4px 14px; border: 1px solid rgba(255, 255, 255, 0.1);" type="submit">
+<span class="material-symbols-outlined text-[20px]">outgoing_mail</span>
+<span>Subscribe Now</span>
+</button>
+<div class="hidden text-xs p-2.5 rounded-lg font-label-md text-center" id="newsletter-status"></div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Reader Modal Component for Interactive Blog Preview -->
+<div class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden items-center justify-center p-4" id="blog-modal">
+<div class="bg-surface-container-lowest rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-space-md sm:p-space-lg shadow-2xl relative space-y-space-md">
+<!-- Modal Header -->
+<div class="flex items-center justify-between pb-3">
+<span class="bg-secondary-fixed text-on-secondary-fixed text-xs font-extrabold uppercase px-3 py-1 rounded-full" id="modal-category">
+          Awareness &amp; Advocacy
+        </span>
+<button aria-label="Close article modal" class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:bg-primary hover:text-on-primary transition-colors" onclick="closeBlogModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="space-y-space-sm">
+<div class="flex items-center gap-2 text-xs font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-primary">calendar_month</span>
+<span id="modal-date">November 27, 2026</span>
+<span>•</span>
+<span class="text-secondary font-bold">HelpAge India Editorial Desk</span>
+</div>
+<h2 class="font-headline-lg text-headline-sm sm:text-headline-lg text-on-surface font-extrabold leading-tight" id="modal-title">
+          Article Headline
+        </h2>
+<div class="w-full h-64 rounded-xl overflow-hidden shadow-sm" id="modal-image-wrapper">
+<img alt="Article feature" class="w-full h-full object-cover" id="modal-image" src="assets/images/2e1a2763-1536x1024.jpg"/>
+</div>
+<div class="font-body-lg text-body-md sm:text-body-lg text-on-surface-variant space-y-4 leading-relaxed pt-2" id="modal-body">
+<!-- Populated dynamically via JS -->
+</div>
+</div>
+<!-- Modal Footer -->
+<div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-3">
+<div class="flex items-center gap-2 text-xs font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span>Directly supports elder welfare programs</span>
+</div>
+<div class="flex items-center gap-2 w-full sm:w-auto">
+<button class="w-full sm:w-auto px-5 py-2.5 rounded-full bg-surface-container text-on-surface font-label-md text-sm font-bold hover:bg-surface-container-high transition-colors" onclick="closeBlogModal()">
+            Close Article
+          </button>
+<a class="w-full sm:w-auto px-6 py-2.5 rounded-full bg-primary text-on-primary font-label-md text-sm font-bold shadow-md hover:bg-primary-container transition-all text-center flex items-center justify-center gap-1.5" href="get-involved.html">
+<span class="material-symbols-outlined text-[18px]">volunteer_activism</span>
+<span>Support This Cause</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 bg-inverse-surface text-inverse-on-surface px-5 py-3 rounded-xl shadow-2xl flex items-center gap-3 text-sm font-label-md transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none" id="toast">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]" id="toast-icon">check_circle</span>
+<span id="toast-message">Action successful!</span>
+</div>
+</div>
+</main><footer class="site-footer">
+<div class="footer-inner">
+<div class="footer-brand"><a href="index.html">HelpAge India</a><p>Working towards a society where every older person can live with dignity, care and belonging.</p><strong>National Elder Helpline</strong><a class="helpline" href="tel:18001801253">1800-180-1253</a></div>
+<div><h3>About</h3><a href="about.html">Our story</a><a href="transparency.html">Reports &amp; accountability</a><a href="contact.html">Contact us</a></div>
+<div><h3>Our work</h3><a href="what-we-do.html">All programmes</a><a href="healthcare.html">Healthcare</a><a href="agecare.html">Agecare</a></div>
+<div><h3>Explore impact</h3><a href="impact.html">Impact at a glance</a><a href="stories.html">Real stories</a><a href="blog.html">Stories &amp; perspectives</a></div>
+<div><h3>Take part</h3><a href="get-involved.html">Get involved</a><a href="donate.html">Donate</a><a href="contact.html">Get support</a></div>
+</div>
+<div class="footer-bottom"><span>© HelpAge India. Website redesign concept.</span><a href="transparency.html">Transparency &amp; disclosures</a></div>
+</footer>
+<script>
+  // Cursor-Reactive Smooth Ambient Gradient Glow Controller (Harmonized with HelpAge India Screen Ecosystem)
+  (function initInteractiveAmbientGradient() {
+    const orb = document.getElementById('cursor-glow-orb');
+    if (!orb) return;
+
+    // Accessibility check: disable motion tracking if user prefers reduced motion
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReducedMotion) {
+      orb.style.background = 'radial-gradient(850px circle at 50% 35%, rgba(251, 191, 36, 0.18) 0%, rgba(245, 158, 11, 0.12) 30%, rgba(227, 101, 32, 0.06) 55%, transparent 80%)';
+      return;
+    }
+
+    let targetX = window.innerWidth / 2;
+    let targetY = window.innerHeight * 0.35;
+    let currentX = targetX;
+    let currentY = targetY;
+    let isTicking = false;
+
+    // Window coordinate tracking with client coordinates
+    window.addEventListener('mousemove', function(e) {
+      targetX = e.clientX;
+      targetY = e.clientY;
+      if (!isTicking) {
+        requestAnimationFrame(updateGradient);
+        isTicking = true;
+      }
+    }, { passive: true });
+
+    // Handle touch movement for tablets / touch screens
+    window.addEventListener('touchmove', function(e) {
+      if (e.touches.length > 0) {
+        targetX = e.touches[0].clientX;
+        targetY = e.touches[0].clientY;
+        if (!isTicking) {
+          requestAnimationFrame(updateGradient);
+          isTicking = true;
+        }
+      }
+    }, { passive: true });
+
+    function updateGradient() {
+      // Gentle damping/easing factor
+      const ease = 0.085;
+      currentX += (targetX - currentX) * ease;
+      currentY += (targetY - currentY) * ease;
+
+      const roundedX = Math.round(currentX);
+      const roundedY = Math.round(currentY);
+
+      orb.style.background = `radial-gradient(820px circle at ${roundedX}px ${roundedY}px, rgba(251, 191, 36, 0.22) 0%, rgba(245, 158, 11, 0.15) 30%, rgba(227, 101, 32, 0.08) 54%, rgba(254, 243, 199, 0.03) 76%, transparent 100%)`;
+
+      // Continue animation until close to target
+      if (Math.abs(targetX - currentX) > 0.5 || Math.abs(targetY - currentY) > 0.5) {
+        requestAnimationFrame(updateGradient);
+      } else {
+        isTicking = false;
+      }
+    }
+
+    // Initial render
+    updateGradient();
+  })();
+
+  // Article Repository Database for modal preview
+  const blogDatabase = {
+    'spotlight': {
+      title: "Know Your Rights: Essential Laws That Protect Senior Citizens in India",
+      category: "Awareness & Advocacy",
+      date: "November 27, 2026",
+      image: "https://lh3.googleusercontent.com/aida/ALJJyrCgcq59dfOpxCWqvziJxWRu2Ch8Kirftlwwp2EEvbE3Z8W7g27_rKgMvucZ1jFLEhqPAzBlkuC_O9X6GNCylO_y84qa9MXDVLsF93q96CO_lT_wK5jKrhCLnDya4dQlfGf272yEr0WgCXanBbWiNmKMA0r5YGtG2x1_X_aKHxPbKpL2jrHM7Wp55YELZLX5hfeMhAgOBvTzRVTySFemaAF53Aa5zTnrDHrj2uKPuAjETiPVSDASfoM-S3Yt",
+      content: `
+        <p>Growing older with dignity, comfort, and an uncompromised voice is a fundamental human right. Under the <strong>Maintenance and Welfare of Parents and Senior Citizens Act (2007)</strong>, elders have statutory rights to seek monthly maintenance from children or legal heirs through streamlined tribunals that resolve cases within 90 days.</p>
+        <p>Furthermore, Section 23 empowers tribunals to declare transfers of property void if dependent parents are neglected after transferring assets. HelpAge India operates legal advocacy desks and elder helplines across 25+ states, providing free counseling, mediator intervention, and legal assistance directly to destitute seniors.</p>
+        <p>If you or someone you know requires assistance, reach out to our National Elder Helpline at <strong>1800-180-1253</strong>, active 24/7 with rapid response rescue teams.</p>
+      `
+    },
+    'art-1': {
+      title: "Staying Safe in a Digital World: How Older Adults Can Avoid Online & Phone Scams",
+      category: "Awareness & Advocacy",
+      date: "November 25, 2026",
+      image: "https://lh3.googleusercontent.com/aida/ALJJyrCgcq59dfOpxCWqvziJxWRu2Ch8Kirftlwwp2EEvbE3Z8W7g27_rKgMvucZ1jFLEhqPAzBlkuC_O9X6GNCylO_y84qa9MXDVLsF93q96CO_lT_wK5jKrhCLnDya4dQlfGf272yEr0WgCXanBbWiNmKMA0r5YGtG2x1_X_aKHxPbKpL2jrHM7Wp55YELZLX5hfeMhAgOBvTzRVTySFemaAF53Aa5zTnrDHrj2uKPuAjETiPVSDASfoM-S3Yt",
+      content: `
+        <p>Digital enablement has transformed elderly autonomy, allowing online payments, video consultations, and family connections. However, scammers frequently target senior citizens through electricity bill disconnection threats, lottery impersonation, and fraudulent bank KYC update requests.</p>
+        <p>In HelpAge India's <em>Digital & Financial Literacy Workshops</em>, seniors learn three ironclad rules: Never share OTPs, always verify unannounced calls with a registered bank branch, and install caller identification safeguards. Community volunteer trainers provide patient, hand-held instruction to ensure every elder navigates smartphones with confidence.</p>
+      `
+    },
+    'art-2': {
+      title: "Consulting the Doctor from Home: A Simple Guide to Telehealth for Older Adults",
+      category: "Healthcare",
+      date: "November 17, 2026",
+      image: "https://lh3.googleusercontent.com/aida/ALJJyrAe7nSSpy3FbDzZXbs8UDgaEQbjQ0B5qcacXOmxs8ymX8nKHb_bNmRdUj-Jc1JKpFu_XCgUmQQ188A6eWFzivf93_dL7YspvSb9M_DLFJ9PtkxRJ7N-2NvS9yA6tnpFrVRkZXybtLEMwttm92tROR9ed-S4P9TBXEPU6uXezHIQCj4uNp6rKG_nFCEX5ptiUqBh1TSui9j8GYVaB5iCK8QLiUUsxMX5PvrPc3YQnn_gaeE38x9S9GklZg6Q",
+      content: `
+        <p>For rural seniors and mobility-impaired elders in urban centres, visiting a specialist hospital often demands exhausting travel and high transport costs. HelpAge India’s Mobile Healthcare Units and connected Telehealth booths bring qualified doctors straight to village clusters.</p>
+        <p>Through high-definition video consultations, digital stethoscopes, and doorstep medicine dispatch, chronic conditions such as diabetes, arthritis, and hypertension are tracked continuously, preserving health without hospital strain.</p>
+      `
+    },
+    'art-3': {
+      title: "Celebrate Care and Connections: How Elder Self-Help Groups Restore Financial Independence",
+      category: "Livelihoods & Resilience",
+      date: "November 5, 2026",
+      image: "https://lh3.googleusercontent.com/aida/ALJJyrAm38ahkE-hXxUAvWRfsaoEse6ItgWWC9YD6RlUUAqL-A3GdpSH3bxrAfmX78oFWzPlIMaN5Y4a-OpsgpKoPdnDjBA2ze5oaWbdZW33KNxaOmxkRyx8QZuoSxFuo00J5Z24fmoVQw9gv3OrPhGHtS8Alm_ND58l52EzN7xZyVc6vZRlyku0LirpociFUbyp18J5lZvrK5vem3YqqZJhpjLP0OoMxR3_um74eqdxanpd",
+      content: `
+        <p>Economic security is the bedrock of dignity. HelpAge India has organized over 80,000 elders into Elder Self-Help Groups (ESHGs). These community collectives pool modest weekly savings to issue low-interest micro-loans for mushroom farming, spice milling, poultry, and traditional textiles.</p>
+        <p>Older women, who were previously perceived as family burdens, are now revitalized community leaders and primary household income earners.</p>
+      `
+    },
+    'art-4': {
+      title: "Health Routines at Home: Simple Ways to Help Elderly Parents Stay Active & Connected",
+      category: "Agecare",
+      date: "November 16, 2026",
+      image: "https://lh3.googleusercontent.com/aida/ALJJyrDOUMWIs6ByVFUffqrKiq05sQhvHRctkhoDkLbexoD4AlpSAV10a8frW1JEBY82I5ZOKn7tUh7ohSFhiYgS_Jy1Pg_L4qufQiRguiall7UaO0tWF0whNsCbqxjsTms8VVLBBvInk6a1uNyH9MR8Ji-EdOqW8sEnR1rOWHOWIa6qApCOHgazA8txmgaIogjhkrO2fq2pSdQsih4V3DguTPnr3XKEVId7059sy3fuOxiL-yXxNQb6mJTf8qpm",
+      content: `
+        <p>Active ageing begins at home. Simple daily habits, such as 20 minutes of morning sunlight on the veranda, seated yoga, hydration reminders, and shared evening conversations, significantly reduce cognitive decline and depressive isolation.</p>
+        <p>Caregivers can introduce sensory stimulation, memory games, and involve seniors in daily family decision-making to reinforce self-worth and belonging.</p>
+      `
+    },
+    'art-5': {
+      title: "Specialized Palliative Care: Compassionate Bedside Support for Terminally Ill Seniors",
+      category: "Healthcare",
+      date: "November 17, 2026",
+      image: "https://lh3.googleusercontent.com/aida/ALJJyrD2CDPYl_dIw8MyOMV-LxYHeoQh0Uu-KzUMTKoYF1zaJ554zrqFfGfT1vUAkFVdSh95G1VdtnPjYN1nhyHsfEOYkT29MwiBWt-THjrBe_0seBI847geCXh1r16kblxKyABjkNXNvnRr1Wn9Ppq-VA12OmDwZKhR-3qJn_ZXgpl0wWXaMjsLCr4K9sF6TWXCMNLm-hGB6QXKXkUPFS-3-ACcphCEb4_S8tqv29t9IT1Jw4VDetni42hWNVl_",
+      content: `
+        <p>When curable treatment pathways conclude, compassionate end-of-life care becomes paramount. HelpAge India's dedicated Palliative Care teams provide clinical pain alleviation, symptom control, pressure-sore management, and deep psychological counselling for seniors and grieving families.</p>
+        <p>Every human life deserves to conclude wrapped in kindness, peace, and loving comfort.</p>
+      `
+    },
+    'art-6': {
+      title: "Climate Resilient Ageing: Ensuring Dignity and Care Amidst Environmental Vulnerabilities",
+      category: "Awareness & Advocacy",
+      date: "June 22, 2026",
+      image: "https://lh3.googleusercontent.com/aida/ALJJyrAHxHGdfD3QxTo2NBuIkPOUqgnjqotK8gfjA94QVhTsSZ0lH1zywrL9n-O9CPk0tnFa4aXaTG_xSoqDHvRVNvzi6kBzPeSy8nifG2-QdQoLITKyEXhnZFAUboLmXOQZR9aCIPhNiEVYD-W0Rm7otbc4P7FKaGtTvWGAp-igsUhx6qVHa411yVEnSiILlKvzOgSMV76jKgJM3pewSUmIEkByCgWL8o6OUqyEf3EKNQ8_7g",
+      content: `
+        <p>Extreme climate incidents such as severe summer heatwaves and cyclone flash floods place elderly citizens at heightened risk of heat stroke, respiratory failure, and displacement. Our national research initiative calls for climate disaster action plans that prioritize senior mobility, cooling stations, and emergency medication buffers in disaster-prone rural districts.</p>
+      `
+    },
+    'art-7': {
+      title: "Celebrating Festivals with Dignity: Bringing Warmth to Senior Living Homes",
+      category: "Agecare",
+      date: "November 16, 2026",
+      image: "https://lh3.googleusercontent.com/aida/ALJJyrByhhfT3uXs4VNf3WxGNM3jSSi9c-9fBR2-ZvoQWUrUp9fRajDUaOpUTkxyfmtQr-Nt9mQWONy464QNRGSxnimNjUTf_bfMxOnR-bjaBZwNAhgCRlje6W17nhzs6UwOEOfOZpvaAoBTpXqIJe3recKqkc1OxgM4Wr0sD61YTv7F_TRFRIBdiI4wPD5_SDja3fWa40r0IbgRI9j4ln81dyOauNejbv9JUswJNLEJeU3Q7g",
+      content: `
+        <p>Festivals like Diwali and New Year can paradoxically be the loneliest periods for abandoned seniors living in shelters. HelpAge India bridges this void through festive meals, school cultural interactions, and care packages filled with woolens, nutritious sweets, and heartfelt greeting letters written by local students.</p>
+      `
+    },
+    'art-8': {
+      title: "Strengthening Intergenerational Bonds: The Crucial Role of School Action (SAVE)",
+      category: "Awareness & Advocacy",
+      date: "June 17, 2025",
+      image: "https://lh3.googleusercontent.com/aida/ALJJyrBnZ9YfcFkTd_lV9jgkB7WfHicdELqfnSi8dbDdEby0UDbEa-iBbYtptLROdToG7H96gJjwxxuBv7BrlWyHmdM44cUkZ0qqd2Ijq6JSex4016YjG5MgEzKT4Nl8Bc58KX09E4zvcziofLbMWspOzQa5EP73AY67n2ThLnMhbH9-xMbQvxwy_qdCpw0Eb_vPwiCw8ytelGEaPmn1P2cJrmH5-XXBX5Wf5SHRsWDMsWD_",
+      content: `
+        <p>The Student Action for Value Education (SAVE) programme instills empathy, compassion, and respect in hundreds of thousands of school pupils each academic year. Through visits to old-age homes and structured moral modules, children discover the immense wisdom of elders while seniors receive the boundless joy of young companionship.</p>
+      `
+    },
+    'art-9': {
+      title: "How to Choose a Trustworthy Charitable Organization in India: An Audited Guide",
+      category: "Awareness & Advocacy",
+      date: "October 13, 2026",
+      image: "https://lh3.googleusercontent.com/aida/ALJJyrASu4gWLYV_7Aq7K94Q3MO8CNFVHSBFKGb6YWNO6CwXKgDwFYiYJBQyhA8G5LsK7Cn6bGNIR-plEaBgmK0WovsaDhIIKm55nRFn0ZUS8goSMHz1ouVYjaA_kLtTCAcn10nHX0iBwgE81FvBhaqi9ks1AuBgOHG1cdwDVksaGnTK9Ask24FNF4XkYc8u9jFZU_C2o69RaleLSlCFzB4YbQVRx6ijHtzkvDJzTZI2yXAdVg",
+      content: `
+        <p>Ensuring your hard-earned donation reaches true grassroots beneficiaries requires careful due diligence. Look for valid 80G tax registration, FCRA clearance from the Ministry of Home Affairs, public audited balance sheets, and third-party accreditations such as the CRISIL VO1A rating earned by HelpAge India.</p>
+      `
+    }
+  };
+
+  // Font Size Toggle Controller for Seniors
+  let currentFontScale = 1;
+  const fontDec = document.getElementById('font-dec');
+  const fontReset = document.getElementById('font-reset');
+  const fontInc = document.getElementById('font-inc');
+
+  if (fontInc && fontDec && fontReset) {
+    fontInc.addEventListener('click', () => {
+      if (currentFontScale < 1.25) {
+        currentFontScale += 0.08;
+        applyFontScale();
+      }
+    });
+
+    fontDec.addEventListener('click', () => {
+      if (currentFontScale > 0.9) {
+        currentFontScale -= 0.08;
+        applyFontScale();
+      }
+    });
+
+    fontReset.addEventListener('click', () => {
+      currentFontScale = 1;
+      applyFontScale();
+    });
+
+    function applyFontScale() {
+      document.querySelectorAll('.article-card h3, .article-card p, #featured-spotlight p, #featured-spotlight h2').forEach(el => {
+        el.style.fontSize = `${currentFontScale * 100}%`;
+      });
+      showToast('Text size adjusted for easy reading', 'format_size');
+    }
+  }
+
+  // Category Filtering Logic
+  function filterCategory(cat, btn) {
+    document.querySelectorAll('.category-btn').forEach(b => {
+      b.classList.remove('bg-secondary-container', 'text-on-secondary-container');
+      b.classList.add('bg-surface-container-lowest/90', 'text-on-surface-variant');
+      b.style.background = '';
+      b.style.color = '';
+      b.style.boxShadow = '';
+    });
+
+    btn.classList.add('bg-secondary-container', 'text-on-secondary-container');
+    btn.classList.remove('bg-surface-container-lowest/90', 'text-on-surface-variant');
+    btn.style.background = 'linear-gradient(135deg, rgb(245, 158, 11) 0%, rgb(227, 119, 7) 100%)';
+    btn.style.color = '#ffffff';
+    btn.style.boxShadow = 'rgba(217, 119, 6, 0.28) 0px 3px 10px';
+
+    const cards = document.querySelectorAll('.article-card');
+    let visibleCount = 0;
+
+    cards.forEach(card => {
+      const cardCat = card.getAttribute('data-category');
+      if (cat === 'all' || cardCat === cat) {
+        card.style.display = 'flex';
+        visibleCount++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+
+    const countDisplay = document.getElementById('article-count-display');
+    const noResults = document.getElementById('no-results-box');
+
+    if (countDisplay) {
+      countDisplay.textContent = `Showing ${visibleCount} of 116 Articles`;
+    }
+
+    if (visibleCount === 0) {
+      if (noResults) noResults.classList.remove('hidden');
+    } else {
+      if (noResults) noResults.classList.add('hidden');
+    }
+  }
+
+  // Live Search Filtering
+  const searchInput = document.getElementById('article-search-input');
+  if (searchInput) {
+    searchInput.addEventListener('input', function(e) {
+      const query = e.target.value.toLowerCase().trim();
+      const cards = document.querySelectorAll('.article-card');
+      let matches = 0;
+
+      cards.forEach(card => {
+        const text = card.innerText.toLowerCase();
+        if (text.includes(query)) {
+          card.style.display = 'flex';
+          matches++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      const countDisplay = document.getElementById('article-count-display');
+      const noResults = document.getElementById('no-results-box');
+
+      if (countDisplay) {
+        countDisplay.textContent = `Showing ${matches} of 116 Articles`;
+      }
+
+      if (matches === 0) {
+        if (noResults) noResults.classList.remove('hidden');
+      } else {
+        if (noResults) noResults.classList.add('hidden');
+      }
+    });
+  }
+
+  function resetFilters() {
+    if (searchInput) searchInput.value = '';
+    const allBtn = document.querySelector('.category-btn');
+    if (allBtn) filterCategory('all', allBtn);
+  }
+
+  // Sorting Functionality
+  function sortCards(criteria) {
+    const grid = document.getElementById('articles-grid');
+    if (!grid) return;
+    const cards = Array.from(grid.querySelectorAll('.article-card'));
+
+    if (criteria === 'newest') {
+      cards.sort((a, b) => new Date(b.dataset.date) - new Date(a.dataset.date));
+    } else if (criteria === 'popular') {
+      cards.reverse();
+    }
+    cards.forEach(c => grid.appendChild(c));
+    showToast(`Articles re-sorted by: ${criteria}`, 'swap_vert');
+  }
+
+  // Modal Open / Close Logic
+  function openBlogModal(articleId) {
+    const data = blogDatabase[articleId];
+    if (!data) return;
+
+    document.getElementById('modal-title').textContent = data.title;
+    document.getElementById('modal-category').textContent = data.category;
+    document.getElementById('modal-date').textContent = data.date;
+    document.getElementById('modal-image').src = data.image;
+    document.getElementById('modal-body').innerHTML = data.content;
+
+    const modal = document.getElementById('blog-modal');
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeBlogModal() {
+    const modal = document.getElementById('blog-modal');
+    modal.classList.add('hidden');
+    modal.classList.remove('flex');
+    document.body.style.overflow = 'auto';
+  }
+
+  // Click outside to close modal
+  const modalElem = document.getElementById('blog-modal');
+  if (modalElem) {
+    modalElem.addEventListener('click', function(e) {
+      if (e.target === modalElem) {
+        closeBlogModal();
+      }
+    });
+  }
+
+  // Share Article Function
+  function shareArticle(title) {
+    if (navigator.share) {
+      navigator.share({
+        title: title + " - HelpAge India Blog",
+        text: "Read this insightful article on elder dignity and care from HelpAge India.",
+        url: window.location.href
+      }).catch(() => {});
+    } else {
+      navigator.clipboard.writeText(window.location.href);
+      showToast('Article link copied to clipboard!', 'content_copy');
+    }
+  }
+
+  // Load More Simulation
+  function triggerLoadMore() {
+    const btn = document.getElementById('load-more-btn');
+    btn.innerHTML = `<span class="material-symbols-outlined animate-spin text-[20px]">autorenew</span><span>Retrieving archived reports...</span>`;
+    setTimeout(() => {
+      btn.innerHTML = `<span class="material-symbols-outlined text-[20px]">check</span><span>All 116 Verified Articles Loaded</span>`;
+      btn.classList.add('bg-tertiary-fixed', 'text-on-tertiary-fixed');
+      showToast('Loaded 9 additional archived dispatches from 2025–2026', 'library_add');
+    }, 900);
+  }
+
+  function simulatePageChange(page) {
+    showToast(`Navigating to Blog Page ${page}`, 'pages');
+  }
+
+  // Newsletter Subscription Form Handler
+  function handleNewsletterSubmit(e) {
+    e.preventDefault();
+    const email = document.getElementById('subscriber-email').value;
+    const status = document.getElementById('newsletter-status');
+
+    if (email && email.includes('@')) {
+      status.className = 'text-xs p-3 rounded-xl font-label-md text-center bg-tertiary-fixed text-on-tertiary-fixed block';
+      status.innerHTML = `✓ Thank you! <strong>${email}</strong> has been enrolled for the monthly digest.`;
+      document.getElementById('subscriber-email').value = '';
+      showToast('Subscribed to Elder Care Monthly Digest', 'mark_email_read');
+    } else {
+      status.className = 'text-xs p-3 rounded-xl font-label-md text-center bg-error-container text-on-error-container block';
+      status.textContent = 'Please enter a valid email address.';
+    }
+  }
+
+  // Toast Helper
+  function showToast(message, icon = 'check_circle') {
+    const toast = document.getElementById('toast');
+    const toastMsg = document.getElementById('toast-message');
+    const toastIcon = document.getElementById('toast-icon');
+
+    if (!toast) return;
+
+    toastMsg.textContent = message;
+    toastIcon.textContent = icon;
+    toast.classList.remove('translate-y-24', 'opacity-0');
+    toast.classList.add('translate-y-0', 'opacity-100');
+
+    setTimeout(() => {
+      toast.classList.remove('translate-y-0', 'opacity-100');
+      toast.classList.add('translate-y-24', 'opacity-0');
+    }, 3200);
+  }
+</script>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+ const btn=document.querySelector('.mobile-menu-btn');
+ const nav=document.querySelector('#primary-nav');
+ if(btn&&nav){btn.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));btn.innerHTML=open?'✕ <span class="sr-only">Close menu</span>':'☰ <span class="sr-only">Open menu</span>';});}
+ // Keep all local page links working when opened from a nested folder.
+ document.querySelectorAll('a[href^="#"]').forEach(a=>{
+   const href=a.getAttribute('href');
+   if(href==='#') {
+     const label=(a.innerText||a.getAttribute('aria-label')||'').toLowerCase();
+     let target='index.html';
+     if(/donat|contribut|give/.test(label)) target='donate.html';
+     else if(/health|medical|vision|clinic/.test(label)) target='healthcare.html';
+     else if(/agecare|shelter|gran|elder care/.test(label)) target='agecare.html';
+     else if(/impact|outcome/.test(label)) target='impact.html';
+     else if(/story|read more|journey/.test(label)) target='stories.html';
+     else if(/involv|volunteer/.test(label)) target='get-involved.html';
+     else if(/contact|support|helpline/.test(label)) target='contact.html';
+     else if(/about|history|mission/.test(label)) target='about.html';
+     else if(/transparen|report|audit/.test(label)) target='transparency.html';
+     else if(/what we do|programme|program/.test(label)) target='what-we-do.html';
+     a.setAttribute('href',target);
+   }
+ });
+});
+</script></body></html>

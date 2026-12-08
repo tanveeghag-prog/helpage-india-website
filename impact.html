@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}
+.ambient-glow-bg {
+  transition: background 0.15s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  #ambient-glow {
+    background: radial-gradient(800px circle at 50% 30%, rgba(245, 158, 11, 0.12), rgba(251, 191, 36, 0.05) 40%, rgba(255, 253, 247, 0) 75%) !important;
+  }
+}
+</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"inverse-surface":"#1c1917","on-secondary":"#ffffff","on-background":"#1c1917","surface":"#fffdf7","error":"#ba1a1a","surface-dim":"#f5efe6","on-tertiary-container":"#1c1917","on-primary":"#ffffff","on-tertiary-fixed-variant":"#2d4d3e","on-tertiary":"#ffffff","on-surface":"#1c1917","secondary-fixed":"#fef3c7","surface-container-lowest":"#ffffff","surface-bright":"#fffdf9","surface-container":"#fcf8f0","tertiary-fixed":"#d1fae5","on-error-container":"#93000a","primary":"#c85a17","tertiary":"#3f6250","surface-container-low":"#faf5eb","surface-container-high":"#f3ede0","inverse-primary":"#fbcfe8","inverse-on-surface":"#f5f5f4","on-primary-container":"#fff7ed","on-secondary-container":"#78350f","tertiary-container":"#dcfce7","on-primary-fixed":"#431407","outline":"#a8a29e","primary-container":"#d9531e","background":"#fffdf7","on-tertiary-fixed":"#064e3b","surface-tint":"#c85a17","outline-variant":"#e7e0d6","on-secondary-fixed-variant":"#78350f","primary-fixed":"#ffedd5","on-error":"#ffffff","tertiary-fixed-dim":"#a7f3d0","primary-fixed-dim":"#fed7aa","on-primary-fixed-variant":"#7c2d12","surface-variant":"#f3ede0","error-container":"#fee2e2","secondary-container":"#f59e0b","on-secondary-fixed":"#451a03","surface-container-highest":"#ebe3d4","secondary-fixed-dim":"#fde68a","on-surface-variant":"#57534e","secondary":"#b45309","amber-warm":"#f59e0b","gold-warm":"#eaa023","stone-deep":"#1c1917","stone-muted":"#78716c"},"borderRadius":{"DEFAULT":"0.375rem","lg":"0.75rem","xl":"1rem","2xl":"1.25rem","full":"9999px"},"spacing":{"gutter":"1.5rem","margin-mobile":"1.25rem","gutter-mobile":"1rem","space-xs":"0.5rem","space-md":"1.25rem","space-sm":"0.75rem","margin":"3rem","space-lg":"2rem","space-xl":"3.5rem"},"fontFamily":{"headline-lg-mobile":["Plus Jakarta Sans"],"display-mobile":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"body-xl":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"display":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"]},"fontSize":{"headline-lg-mobile":["28px",{"lineHeight":"38px","fontWeight":"700"}],"display-mobile":["34px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"800"}],"label-lg":["18px",{"lineHeight":"26px","letterSpacing":"0.01em","fontWeight":"700"}],"body-xl":["22px",{"lineHeight":"34px","fontWeight":"400"}],"headline-sm":["24px",{"lineHeight":"34px","fontWeight":"600"}],"body-md":["18px",{"lineHeight":"28px","fontWeight":"400"}],"body-lg":["20px",{"lineHeight":"32px","fontWeight":"400"}],"display":["48px",{"lineHeight":"60px","letterSpacing":"-0.02em","fontWeight":"800"}],"headline-lg":["36px",{"lineHeight":"48px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-md":["28px",{"lineHeight":"38px","fontWeight":"700"}],"label-md":["16px",{"lineHeight":"24px","letterSpacing":"0.02em","fontWeight":"600"}]}}}}</script><title>Impact at a Glance | HelpAge India</title><style>
+:root{--site-cream:#FAF7EF;--site-ivory:#FFFDF8;--site-terracotta:#D98550;--site-gold:#E9B949;--site-earth:#70513D;--site-ink:#34312E;--site-beige:#EFE5D5}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+.site-header{position:sticky;top:0;z-index:1000;background:rgba(250,247,239,.96);backdrop-filter:blur(16px);border-bottom:1px solid rgba(112,81,61,.15);box-shadow:0 4px 18px rgba(52,49,46,.04)}
+.site-nav-wrap{max-width:1320px;margin:auto;padding:0 28px;min-height:78px;display:flex;align-items:center;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none!important;color:var(--site-ink)!important;flex-shrink:0}
+.brand-mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--site-terracotta);color:white;font-size:22px}
+.brand strong{display:block;font-size:21px;line-height:1.05;font-weight:900;letter-spacing:-.04em}
+.brand small{display:block;font-size:9px;letter-spacing:.15em;font-weight:800;color:var(--site-earth);margin-top:4px}
+.primary-nav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,1.5vw,25px);margin-left:auto}
+.primary-nav>a,.nav-parent{font-size:14px;font-weight:700;color:#34312E;text-decoration:none!important;white-space:nowrap;padding:28px 0;display:inline-flex;align-items:center;gap:5px}
+.primary-nav a:hover,.primary-nav a:focus{color:var(--site-terracotta)!important}
+.nav-dropdown{position:relative}
+.dropdown-menu{display:none;position:absolute;top:calc(100% - 10px);left:-16px;min-width:220px;padding:9px;background:#fffdf8;border:1px solid var(--site-beige);border-radius:15px;box-shadow:0 18px 40px rgba(52,49,46,.14)}
+.dropdown-menu a{display:block;padding:10px 12px;border-radius:9px;color:#51473f;text-decoration:none;font-size:13px;font-weight:650}
+.dropdown-menu a:hover{background:#faf0df}
+.nav-dropdown:hover .dropdown-menu,.nav-dropdown:focus-within .dropdown-menu{display:block}
+.nav-donate{flex-shrink:0;background:var(--site-terracotta);color:white!important;padding:12px 23px;border-radius:999px;text-decoration:none!important;font-weight:800;font-size:14px;box-shadow:0 5px 14px rgba(217,133,80,.22)}
+.nav-donate:hover{background:#bf7043}
+.mobile-menu-btn{display:none;border:1px solid var(--site-beige);background:#fffdf8;border-radius:10px;padding:8px 12px;font-size:20px;color:var(--site-ink)}
+.site-footer{background:#26221F;color:#EFE5D5;margin-top:0;padding:54px 24px 22px}
+.footer-inner{max-width:1240px;margin:auto;display:grid;grid-template-columns:2fr repeat(4,1fr);gap:30px}
+.footer-inner h3{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:#E9B949;font-weight:900;margin:0 0 14px}
+.footer-inner>div>a:not(.helpline){display:block;color:#e7ded2;text-decoration:none;font-size:13px;margin:10px 0;opacity:.85}
+.footer-inner a:hover{color:#E9B949!important}
+.footer-brand>a{font-size:24px;font-weight:900;color:white;text-decoration:none}
+.footer-brand p{max-width:320px;color:#d3c8bb;font-size:14px;line-height:1.7;margin:13px 0 20px}
+.footer-brand strong{display:block;font-size:11px;color:#E9B949;text-transform:uppercase;letter-spacing:.1em}
+.helpline{display:inline-block;color:white;font-size:21px;font-weight:900;text-decoration:none;margin-top:5px}
+.footer-bottom{max-width:1240px;margin:36px auto 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:16px;color:#bfb4a7;font-size:12px}
+.footer-bottom a{color:#E9B949;text-decoration:none}
+main{min-height:60vh}
+img{max-width:100%}
+@media(max-width:1050px){.site-nav-wrap{gap:14px;padding:0 18px}.primary-nav{gap:12px}.primary-nav>a,.nav-parent{font-size:12px}.nav-donate{padding:10px 16px}}
+@media(max-width:820px){.site-nav-wrap{min-height:70px;flex-wrap:wrap}.mobile-menu-btn{display:block;margin-left:auto}.nav-donate{padding:10px 15px}.primary-nav{display:none;order:5;flex-basis:100%;margin:0;padding:8px 0 18px;align-items:stretch;flex-direction:column;gap:0}.primary-nav.open{display:flex}.primary-nav>a,.nav-parent{padding:11px 8px;font-size:15px}.nav-dropdown{width:100%}.dropdown-menu{display:block;position:static;box-shadow:none;border:0;border-left:2px solid var(--site-beige);border-radius:0;margin:0 0 5px 12px;padding:0 0 0 8px;min-width:0}.dropdown-menu a{padding:8px 12px}.footer-inner{grid-template-columns:repeat(2,1fr)}.footer-brand{grid-column:1/-1}}
+@media(max-width:520px){.site-nav-wrap{padding:0 12px}.brand strong{font-size:18px}.brand small{font-size:8px}.brand-mark{width:36px;height:36px}.nav-donate{font-size:12px;padding:9px 12px}.footer-inner{grid-template-columns:1fr 1fr;gap:22px}.footer-bottom{flex-direction:column}}
+</style><meta content="Impact at a Glance — HelpAge India. Dignity, care and belonging for every elder." name="description"/></head><body class="bg-[#FFFDF7] font-body-md text-[#1C1917] antialiased selection:bg-[#F59E0B]/20 selection:text-[#B45309] relative min-h-screen">
+<!-- Ambient Cursor-Following Background Gradient Overlay -->
+<div class="fixed inset-0 pointer-events-none -z-10 transition-opacity duration-300 ambient-glow-bg" id="ambient-glow" style="background: radial-gradient(650px at 1246px 2584px, rgba(245, 158, 11, 0.14), rgba(251, 191, 36, 0.07) 40%, rgba(255, 253, 247, 0) 75%);"></div>
+<!-- Top Sticky Navigation Bar -->
+<header class="site-header">
+<div class="site-nav-wrap">
+<a aria-label="HelpAge India home" class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark">♥</span>
+<span><strong>HelpAge India</strong><small>FIGHTING ELDER ISOLATION</small></span>
+</a>
+<button aria-controls="primary-nav" aria-expanded="false" class="mobile-menu-btn" type="button">☰ <span class="sr-only">Open menu</span></button>
+<nav aria-label="Main navigation" class="primary-nav" id="primary-nav">
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<div class="nav-dropdown"><a class="nav-parent" href="what-we-do.html">What we do <span>⌄</span></a>
+<div class="dropdown-menu">
+<a href="what-we-do.html">Overview</a><a href="healthcare.html">Healthcare</a><a href="agecare.html">Agecare &amp; Support</a>
+</div>
+</div>
+<div class="nav-dropdown"><a class="nav-parent" href="impact.html">Impact <span>⌄</span></a>
+<div class="dropdown-menu">
+<a href="impact.html">Impact at a Glance</a><a href="impact-stories.html">Featured Impact Stories</a><a href="stories.html">Real Stories</a><a href="blog.html">Stories &amp; Perspectives</a>
+</div>
+</div>
+<a href="get-involved.html">Get Involved</a>
+<a href="transparency.html">Transparency</a>
+<a href="contact.html">Contact</a>
+</nav>
+<a class="nav-donate" href="donate.html">Donate <span aria-hidden="true">♥</span></a>
+</div>
+</header><main class="w-full pt-20"><div class="flex flex-col w-full">
+<!-- Top Utility Bar: Accessibility & Text Size Control -->
+<section class="w-full bg-[#FAF5EB] border-b border-[#E7E0D6] py-2">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin flex flex-wrap items-center justify-between gap-space-sm text-[#78716C] font-label-md text-xs">
+<!-- Breadcrumbs -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-2">
+<a class="hover:text-[#C85A17] transition-colors" href="#">Home</a>
+<span class="material-symbols-outlined text-[14px] text-[#A8A29E]">chevron_right</span>
+<a class="hover:text-[#C85A17] transition-colors" href="impact.html">Impact Stories</a>
+<span class="material-symbols-outlined text-[14px] text-[#A8A29E]">chevron_right</span>
+<span class="text-[#C85A17] font-bold">Impact at a Glance</span>
+</nav>
+<!-- Quick Accessibility Toolbar -->
+<div class="flex items-center gap-3">
+<span class="flex items-center gap-1.5 font-medium text-[#44403C]">
+<span class="material-symbols-outlined text-[16px] text-[#D97706]">verified</span>
+          Audited FY 2025–26 Data
+        </span>
+<span class="text-[#D6D3D1]">|</span>
+<div class="flex items-center gap-1.5" id="accessibility-sizer">
+<span class="text-xs uppercase tracking-wider font-bold text-[#78716C]">Text:</span>
+<button aria-label="Decrease text size" class="w-7 h-7 rounded-md bg-white border border-[#E7E0D6] hover:bg-[#F5EAD9] flex items-center justify-center text-xs font-bold text-[#1C1917] transition-colors shadow-2xs" onclick="adjustScale(-1)" type="button">A-</button>
+<button aria-label="Reset text size" class="w-7 h-7 rounded-md bg-white border border-[#E7E0D6] hover:bg-[#F5EAD9] flex items-center justify-center text-xs font-bold text-[#1C1917] transition-colors shadow-2xs" onclick="adjustScale(0)" type="button">A</button>
+<button aria-label="Increase text size" class="w-7 h-7 rounded-md bg-white border border-[#E7E0D6] hover:bg-[#F5EAD9] flex items-center justify-center text-xs font-bold text-[#1C1917] transition-colors shadow-2xs" onclick="adjustScale(1)" type="button">A+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Hero Header Section with Warm Humanist Gold / Amber Atmosphere -->
+<section class="relative w-full py-space-xl overflow-hidden"><div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin relative z-10 py-space-md"><div class="max-w-4xl mx-auto text-center space-y-space-md"><div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FEF3C7] text-[#92400E] font-label-md text-xs tracking-wider uppercase shadow-xs border border-[#FDE68A]"><span class="w-2 h-2 rounded-full bg-[#D9531E] animate-pulse"></span>Audited Annual Deliverables 2025–26</div><h1 class="font-display text-4xl sm:text-5xl lg:text-6xl text-[#1C1917] font-black tracking-tight leading-[1.15]">Measurable Dignity. <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-[#C85A17] via-[#D97706] to-[#E89218] underline decoration-[#F59E0B] decoration-4 underline-offset-8">Audited Reach</span> Across Bharat.</h1><p class="font-body-xl text-body-lg sm:text-body-xl text-[#57534E] max-w-2xl mx-auto leading-relaxed">Transparent, on-ground impact verified across healthcare units, elder cooperatives, and 24/7 rescue networks.</p><div class="pt-space-xs flex flex-wrap items-center justify-center gap-3"><span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/90 text-[#44403C] font-label-md text-xs font-semibold border border-[#E7E0D6] shadow-2xs backdrop-blur-sm"><span class="material-symbols-outlined text-[16px] text-[#D97706]">verified</span>Walker Chandiok &amp; Co LLP Audited</span><span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/90 text-[#44403C] font-label-md text-xs font-semibold border border-[#E7E0D6] shadow-2xs backdrop-blur-sm"><span class="material-symbols-outlined text-[16px] text-[#D97706]">receipt_long</span>Section 80G Compliant</span><span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/90 text-[#44403C] font-label-md text-xs font-semibold border border-[#E7E0D6] shadow-2xs backdrop-blur-sm"><span class="material-symbols-outlined text-[16px] text-[#D97706]">public</span>FCRA Certified</span></div></div></div><div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[720px] h-[360px] bg-[#F59E0B]/10 rounded-full blur-3xl pointer-events-none -z-0"></div></section>
+<!-- Highlight Mega-Banner: Total Lives Touched (Warm Terracotta / Amber Gradient) -->
+<section class="w-full pb-space-lg"><div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin"><div class="bg-gradient-to-r from-[#8C3A0C] via-[#C85A17] to-[#D97706] text-white rounded-2xl p-space-lg lg:p-space-xl shadow-[0_16px_36px_-10px_rgba(140,58,12,0.35)] relative overflow-hidden" style="background: linear-gradient(135deg, rgb(200, 74, 34) 0%, rgb(184, 61, 22) 100%); border: 1px solid rgb(229, 101, 60);"><div class="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-space-lg"><div class="space-y-space-xs text-center lg:text-left"><div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-xs font-bold tracking-widest uppercase border border-white/30 text-[#FFFDF7]">National Reach FY 2025–26</div><div class="font-display text-5xl sm:text-6xl text-white font-black tracking-tight" id="hero-counter">2,000,000+</div><p class="font-headline-sm text-lg sm:text-headline-sm text-[#FED7AA] font-semibold max-w-xl leading-snug">Elderly lives transformed through doorstep healthcare, dignity, and emergency care.</p></div><div class="bg-[#FFFDF7] text-[#1C1917] rounded-2xl p-space-md w-full sm:w-auto flex items-center gap-space-md shadow-lg border border-[#FDE68A]"><div class="relative w-20 h-20 flex items-center justify-center flex-shrink-0"><svg class="w-20 h-20 transform -rotate-90" viewbox="0 0 36 36"><path class="text-[#F3EDE0]" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="4"></path><path class="text-[#D9531E]" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="88, 100" stroke-linecap="round" stroke-width="4"></path></svg><div class="absolute flex flex-col items-center"><span class="font-headline-sm text-headline-sm text-[#C85A17] font-extrabold leading-none">88%</span></div></div><div class="space-y-1"><span class="font-label-md text-[#1C1917] font-bold text-sm block">Program Efficiency</span><p class="font-body-md text-[#57534E] text-xs max-w-[190px] leading-relaxed">₹88 of every ₹100 directly powers ground-level elder aid.</p></div></div></div><div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-white/10 blur-xl pointer-events-none"></div></div></div></section>
+<!-- Key Metrics Bento Grid: The Seven Pillars of Impact with micro-interactions -->
+<section class="w-full bg-[#FAF5EB]/70 border-y border-[#E7E0D6] py-space-xl"><div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin space-y-space-lg"><div class="text-center max-w-2xl mx-auto space-y-2"><div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#FEF3C7] text-[#92400E] font-label-md text-xs font-bold uppercase tracking-wider border border-[#FDE68A]"><span class="material-symbols-outlined text-[16px] text-[#D97706]">verified</span>Direct Audited Outputs</div><h2 class="font-headline-lg text-3xl sm:text-headline-lg text-[#1C1917] font-extrabold tracking-tight">The Seven Pillars of Impact</h2><p class="font-body-md text-[#57534E] text-sm sm:text-base">Every figure verified via GPS telemetry, hospital registries, and digital logs.</p></div><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Card 1 -->
+<div class="group bg-white rounded-2xl p-space-lg shadow-sm border border-[#E7E0D6] hover:border-[#F59E0B] hover:-translate-y-1.5 hover:shadow-[0_14px_30px_-6px_rgba(245,158,11,0.22)] transition-all duration-300 flex flex-col justify-between space-y-space-md"><div><div class="w-13 h-13 w-12 h-12 rounded-xl bg-[#FFF7ED] border border-[#FED7AA] flex items-center justify-center text-[#C85A17] mb-space-sm group-hover:scale-110 transition-transform"><span class="material-symbols-outlined text-[26px]">medical_services</span></div><div class="font-display text-4xl lg:text-display text-[#C85A17] font-black tracking-tight">13,00,000</div><h3 class="font-headline-sm text-xl text-[#1C1917] font-bold mt-1">Doorstep Consultations</h3><p class="font-body-md text-[#57534E] text-xs sm:text-sm mt-2 leading-relaxed">Free primary medical checkups, diagnostic screening, and chronic disease therapies delivered at village gates.</p></div><div class="pt-space-sm border-t border-[#F3EDE0] flex items-center justify-between text-xs text-[#065F46] font-bold"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-[#059669]">check_circle</span> 100% Free Medication</span><span class="text-[#78716C] font-medium">FY 2025–26</span></div></div>
+<!-- Card 2 -->
+<div class="group bg-white rounded-2xl p-space-lg shadow-sm border border-[#E7E0D6] hover:border-[#F59E0B] hover:-translate-y-1.5 hover:shadow-[0_14px_30px_-6px_rgba(245,158,11,0.22)] transition-all duration-300 flex flex-col justify-between space-y-space-md"><div><div class="w-12 h-12 rounded-xl bg-[#FEF3C7] border border-[#FDE68A] flex items-center justify-center text-[#B45309] mb-space-sm group-hover:scale-110 transition-transform"><span class="material-symbols-outlined text-[26px]">visibility</span></div><div class="font-display text-4xl lg:text-display text-[#B45309] font-black tracking-tight">35,000</div><h3 class="font-headline-sm text-xl text-[#1C1917] font-bold mt-1">Sight Restorations</h3><p class="font-body-md text-[#57534E] text-xs sm:text-sm mt-2 leading-relaxed">Sutureless cataract surgeries, IOL lens implants, and post-operative rehabilitations across rural partner hospitals.</p></div><div class="pt-space-sm border-t border-[#F3EDE0] flex items-center justify-between text-xs text-[#065F46] font-bold"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-[#059669]">check_circle</span> 99.4% Success Rate</span><span class="text-[#78716C] font-medium">250+ Camps</span></div></div>
+<!-- Card 3 -->
+<div class="group bg-white rounded-2xl p-space-lg shadow-sm border border-[#E7E0D6] hover:border-[#F59E0B] hover:-translate-y-1.5 hover:shadow-[0_14px_30px_-6px_rgba(245,158,11,0.22)] transition-all duration-300 flex flex-col justify-between space-y-space-md"><div><div class="w-12 h-12 rounded-xl bg-[#ECFDF5] border border-[#A7F3D0] flex items-center justify-center text-[#065F46] mb-space-sm group-hover:scale-110 transition-transform"><span class="material-symbols-outlined text-[26px]">airport_shuttle</span></div><div class="font-display text-4xl lg:text-display text-[#065F46] font-black tracking-tight">160+</div><h3 class="font-headline-sm text-xl text-[#1C1917] font-bold mt-1">Mobile Healthcare Units</h3><p class="font-body-md text-[#57534E] text-xs sm:text-sm mt-2 leading-relaxed">Equipped dispensary vans with doctors, pharmacists, and point-of-care diagnostics serving remote hamlets weekly.</p></div><div class="pt-space-sm border-t border-[#F3EDE0] flex items-center justify-between text-xs text-[#065F46] font-bold"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-[#059669]">check_circle</span> GPS Telematics</span><span class="text-[#78716C] font-medium">2,400+ Villages</span></div></div>
+<!-- Card 4 -->
+<div class="group bg-white rounded-2xl p-space-lg shadow-sm border border-[#E7E0D6] hover:border-[#F59E0B] hover:-translate-y-1.5 hover:shadow-[0_14px_30px_-6px_rgba(245,158,11,0.22)] transition-all duration-300 flex flex-col justify-between space-y-space-md"><div><div class="w-12 h-12 rounded-xl bg-[#FFF1F2] border border-[#FECDD3] text-[#BE123C] flex items-center justify-center mb-space-sm group-hover:scale-110 transition-transform"><span class="material-symbols-outlined text-[26px]">ring_volume</span></div><div class="font-display text-4xl lg:text-display text-[#C85A17] font-black tracking-tight">1,25,000</div><h3 class="font-headline-sm text-xl text-[#1C1917] font-bold mt-1">Helpline Interventions</h3><p class="font-body-md text-[#57534E] text-xs sm:text-sm mt-2 leading-relaxed">Toll-free emergency distress calls answering abandonment, psychological counseling, and legal rights protection.</p></div><div class="pt-space-sm border-t border-[#F3EDE0] flex items-center justify-between text-xs text-[#065F46] font-bold"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-[#059669]">check_circle</span> 24/7 Response</span><span class="text-[#78716C] font-medium">21 Hubs</span></div></div>
+<!-- Card 5 -->
+<div class="group bg-white rounded-2xl p-space-lg shadow-sm border border-[#E7E0D6] hover:border-[#F59E0B] hover:-translate-y-1.5 hover:shadow-[0_14px_30px_-6px_rgba(245,158,11,0.22)] transition-all duration-300 flex flex-col justify-between space-y-space-md"><div><div class="w-12 h-12 rounded-xl bg-[#FEF3C7] border border-[#FDE68A] flex items-center justify-center text-[#92400E] mb-space-sm group-hover:scale-110 transition-transform"><span class="material-symbols-outlined text-[26px]">diversity_3</span></div><div class="font-display text-4xl lg:text-display text-[#B45309] font-black tracking-tight">40,000</div><h3 class="font-headline-sm text-xl text-[#1C1917] font-bold mt-1">Self-Reliant ESHG Elders</h3><p class="font-body-md text-[#57534E] text-xs sm:text-sm mt-2 leading-relaxed">Seniors managing micro-poultry, artisan crafts, and community savings groups to sustain household dignity.</p></div><div class="pt-space-sm border-t border-[#F3EDE0] flex items-center justify-between text-xs text-[#065F46] font-bold"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-[#059669]">check_circle</span> 3,500+ SHGs</span><span class="text-[#78716C] font-medium">68% Women</span></div></div>
+<!-- Card 6 -->
+<div class="group bg-white rounded-2xl p-space-lg shadow-sm border border-[#E7E0D6] hover:border-[#F59E0B] hover:-translate-y-1.5 hover:shadow-[0_14px_30px_-6px_rgba(245,158,11,0.22)] transition-all duration-300 flex flex-col justify-between space-y-space-md"><div><div class="w-12 h-12 rounded-xl bg-[#ECFDF5] border border-[#A7F3D0] flex items-center justify-center text-[#065F46] mb-space-sm group-hover:scale-110 transition-transform"><span class="material-symbols-outlined text-[26px]">touch_app</span></div><div class="font-display text-4xl lg:text-display text-[#065F46] font-black tracking-tight">77,000</div><h3 class="font-headline-sm text-xl text-[#1C1917] font-bold mt-1">Digital &amp; UPI Trained</h3><p class="font-body-md text-[#57534E] text-xs sm:text-sm mt-2 leading-relaxed">Elders educated in smartphone safety, digital pension life certificates (Jeevan Pramaan), and fraud awareness.</p></div><div class="pt-space-sm border-t border-[#F3EDE0] flex items-center justify-between text-xs text-[#065F46] font-bold"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-[#059669]">check_circle</span> Cyber-Safe</span><span class="text-[#78716C] font-medium">Youth Volunteer Model</span></div></div></div></div></section>
+<!-- Geographic & Operational Footprint Section with Interactive Filter Tabs -->
+<section class="w-full py-space-xl">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin space-y-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm pb-space-sm">
+<div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FEF3C7] text-[#92400E] font-label-md text-xs font-bold uppercase tracking-wider mb-2 border border-[#FDE68A]">National Infrastructure</div>
+<h2 class="font-headline-lg text-3xl sm:text-headline-lg text-[#1C1917] font-extrabold tracking-tight">Operational Footprint Across 25+ States</h2>
+</div>
+<p class="font-body-md text-[#57534E] text-sm max-w-md">
+          A seamless grassroots network connecting national policymaking with block-level emergency healthcare logistics.
+        </p>
+</div>
+<!-- Regional Interactive Tabs & Stats Visual Layout -->
+<div class="bg-[#FAF5EB] rounded-2xl p-space-lg border border-[#E7E0D6] space-y-space-lg">
+<!-- Region Filter Pills -->
+<div class="flex flex-wrap gap-2" id="region-selector">
+<button class="region-btn px-4 py-2 rounded-full bg-gradient-to-r from-[#D9531E] to-[#E89218] text-white font-label-md text-xs font-bold shadow-sm transition-all" onclick="filterRegion('all', this)" type="button">All India (25+ States)</button>
+<button class="region-btn px-4 py-2 rounded-full bg-white hover:bg-[#F5EAD9] text-[#44403C] border border-[#E7E0D6] font-label-md text-xs font-bold transition-all" onclick="filterRegion('north', this)" type="button">North Zone</button>
+<button class="region-btn px-4 py-2 rounded-full bg-white hover:bg-[#F5EAD9] text-[#44403C] border border-[#E7E0D6] font-label-md text-xs font-bold transition-all" onclick="filterRegion('south', this)" type="button">South Zone</button>
+<button class="region-btn px-4 py-2 rounded-full bg-white hover:bg-[#F5EAD9] text-[#44403C] border border-[#E7E0D6] font-label-md text-xs font-bold transition-all" onclick="filterRegion('east', this)" type="button">East &amp; North East</button>
+<button class="region-btn px-4 py-2 rounded-full bg-white hover:bg-[#F5EAD9] text-[#44403C] border border-[#E7E0D6] font-label-md text-xs font-bold transition-all" onclick="filterRegion('west', this)" type="button">West &amp; Central</button>
+</div>
+<!-- Footprint Breakdown Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<div class="bg-white p-space-md rounded-xl shadow-xs border border-[#E7E0D6] hover:border-[#F59E0B] transition-all space-y-2">
+<span class="material-symbols-outlined text-[#C85A17] text-[30px]">apartment</span>
+<div class="font-headline-md text-headline-md text-[#1C1917] font-black transition-all" id="stat-state-offices">26</div>
+<div class="font-label-md text-[#1C1917] font-bold text-sm">State &amp; UT Offices</div>
+<p class="font-body-md text-[#57534E] text-xs leading-relaxed">Direct administrative nodal offices coordinating with state welfare departments.</p>
+</div>
+<div class="bg-white p-space-md rounded-xl shadow-xs border border-[#E7E0D6] hover:border-[#F59E0B] transition-all space-y-2">
+<span class="material-symbols-outlined text-[#D97706] text-[30px]">local_hospital</span>
+<div class="font-headline-md text-headline-md text-[#1C1917] font-black transition-all" id="stat-partner-hospitals">280+</div>
+<div class="font-label-md text-[#1C1917] font-bold text-sm">Empanelled Eye Hospitals</div>
+<p class="font-body-md text-[#57534E] text-xs leading-relaxed">Screening camps and surgical operation theaters providing surgical clearances.</p>
+</div>
+<div class="bg-white p-space-md rounded-xl shadow-xs border border-[#E7E0D6] hover:border-[#F59E0B] transition-all space-y-2">
+<span class="material-symbols-outlined text-[#065F46] text-[30px]">cabin</span>
+<div class="font-headline-md text-headline-md text-[#1C1917] font-black transition-all" id="stat-homes-supported">320+</div>
+<div class="font-label-md text-[#1C1917] font-bold text-sm">Old Age Homes Supported</div>
+<p class="font-body-md text-[#57534E] text-xs leading-relaxed">Providing monthly nutritional rations, adult diapers, assistive aids, and bed care.</p>
+</div>
+<div class="bg-white p-space-md rounded-xl shadow-xs border border-[#E7E0D6] hover:border-[#F59E0B] transition-all space-y-2">
+<span class="material-symbols-outlined text-[#EAA023] text-[30px]">volunteer_activism</span>
+<div class="font-headline-md text-headline-md text-[#1C1917] font-black transition-all" id="stat-volunteers">15,000+</div>
+<div class="font-label-md text-[#1C1917] font-bold text-sm">Active Field Volunteers</div>
+<p class="font-body-md text-[#57534E] text-xs leading-relaxed">College youth, corporate fellows, and community leaders aiding disaster relief.</p>
+</div>
+</div>
+<!-- Geographic Realities Graphic / Photo Collage -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-md pt-space-xs">
+<div class="lg:col-span-2 bg-white rounded-2xl overflow-hidden shadow-xs border border-[#E7E0D6] flex flex-col md:flex-row group">
+<img alt="International Day of Older Persons event and discussion" class="w-full md:w-1/2 h-64 md:h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500" data-alt="A dedicated female HelpAge India healthcare worker in uniform smiling warmly while measuring blood pressure of an elderly Indian grandmother in a bright rural courtyard with traditional brick arches and sunlight filtering through green foliage." src="assets/images/idop-2023-press-release.webp"/>
+<div class="p-space-lg flex flex-col justify-between space-y-space-md md:w-1/2">
+<div class="space-y-2">
+<span class="font-label-md text-[#065F46] font-bold text-xs uppercase tracking-wide">Grassroots Presence</span>
+<h3 class="font-headline-sm text-headline-sm text-[#1C1917] font-bold">Direct To Their Doorsteps</h3>
+<p class="font-body-md text-[#57534E] text-xs leading-relaxed">
+                  Rather than expecting bedridden or frail seniors to commute hours to district hospitals, our specialized mobile medical vans arrive on fixed weekly schedules at their village gates.
+                </p>
+</div>
+<div class="flex items-center gap-2 text-xs font-bold text-[#C85A17]">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Audited GPS Telematics Compliance</span>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-2xl p-space-lg shadow-xs border border-[#E7E0D6] flex flex-col justify-between space-y-space-md">
+<div>
+<span class="font-label-md text-[#B45309] font-bold text-xs uppercase tracking-wide">Community Governance</span>
+<h3 class="font-headline-sm text-headline-sm text-[#1C1917] font-bold mt-1">Village Elder Federations</h3>
+<p class="font-body-md text-[#57534E] text-xs mt-2 leading-relaxed">
+                Elders do not simply receive charity—they manage micro-credit associations, audit village pensions, and advocate before local Panchayat leaders for paved ramps and clinic timings.
+              </p>
+</div>
+<div class="bg-[#FEF3C7]/60 border border-[#FDE68A] rounded-xl p-space-sm">
+<div class="font-label-md text-[#92400E] font-bold text-xs">Empowerment Metric</div>
+<div class="font-headline-sm text-[#92400E] font-black mt-0.5">82% Self-Sustaining</div>
+<div class="text-[11px] text-[#78350F] mt-0.5">ESHGs operating beyond 3 years without external seed capital.</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Historical Impact Timeline: 1978 to 2026 with Pulsing Interactive Rings -->
+<section class="w-full bg-[#FAF5EB]/70 border-y border-[#E7E0D6] py-space-xl"><div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin space-y-space-xl"><div class="text-center max-w-2xl mx-auto space-y-2"><div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#FEF3C7] text-[#92400E] font-label-md text-xs font-bold uppercase tracking-wider border border-[#FDE68A]">Four Decades of Transformation</div><h2 class="font-headline-lg text-3xl sm:text-headline-lg text-[#1C1917] font-extrabold tracking-tight">Milestones of National Advocacy</h2><p class="font-body-md text-[#57534E] text-sm">From an emergency relief initiative in 1978 to India's premier elder advocacy institution.</p></div><div class="relative max-w-4xl mx-auto space-y-space-lg"><div class="hidden md:block absolute left-1/2 top-4 bottom-4 -translate-x-1/2 w-1 bg-[#E7E0D6] rounded-full"></div>
+<!-- Timeline Node 1 -->
+<div class="relative flex flex-col md:flex-row items-center gap-space-lg group"><div class="w-full md:w-1/2 md:text-right pr-0 md:pr-space-md"><span class="font-display text-4xl text-[#C85A17] font-black leading-none group-hover:text-[#D9531E] transition-colors">1978</span><h3 class="font-headline-sm text-xl text-[#1C1917] font-bold mt-1">Charity Incorporation</h3><p class="font-body-md text-[#57534E] text-xs mt-1 leading-relaxed">Registered under Societies Act in New Delhi for vulnerable destitute elders.</p></div><div class="w-9 h-9 rounded-full bg-[#C85A17] text-white flex items-center justify-center flex-shrink-0 z-10 shadow-sm ring-4 ring-[#FFEDD5] group-hover:scale-110 transition-transform"><span class="material-symbols-outlined text-[16px]">flag</span></div><div class="w-full md:w-1/2 pl-0 md:pl-space-md"><div class="bg-white p-space-sm rounded-xl shadow-xs text-xs text-[#57534E] border border-[#E7E0D6] group-hover:border-[#FED7AA] transition-colors">First rural mobile dispensary deployed in Delhi NCR.</div></div></div>
+<!-- Timeline Node 2 -->
+<div class="relative flex flex-col md:flex-row items-center gap-space-lg group"><div class="w-full md:w-1/2 md:text-right pr-0 md:pr-space-md order-1 md:order-1"><div class="bg-white p-space-sm rounded-xl shadow-xs text-xs text-[#57534E] border border-[#E7E0D6] group-hover:border-[#FED7AA] transition-colors">Framed core policy guidelines for Union Social Justice Ministry.</div></div><div class="w-9 h-9 rounded-full bg-[#B45309] text-white flex items-center justify-center flex-shrink-0 z-10 shadow-sm ring-4 ring-[#FEF3C7] group-hover:scale-110 transition-transform order-2 md:order-2"><span class="material-symbols-outlined text-[16px]">gavel</span></div><div class="w-full md:w-1/2 pl-0 md:pl-space-md order-3 md:order-3"><span class="font-display text-4xl text-[#B45309] font-black leading-none group-hover:text-[#D97706] transition-colors">1999</span><h3 class="font-headline-sm text-xl text-[#1C1917] font-bold mt-1">National Policy on Older Persons</h3><p class="font-body-md text-[#57534E] text-xs mt-1 leading-relaxed">Instrumental in institutionalizing hospital geriatric wards nationwide.</p></div></div>
+<!-- Timeline Node 3 -->
+<div class="relative flex flex-col md:flex-row items-center gap-space-lg group"><div class="w-full md:w-1/2 md:text-right pr-0 md:pr-space-md"><span class="font-display text-4xl text-[#065F46] font-black leading-none group-hover:text-[#059669] transition-colors">2007</span><h3 class="font-headline-sm text-xl text-[#1C1917] font-bold mt-1">Senior Citizens Protection Act</h3><p class="font-body-md text-[#57534E] text-xs mt-1 leading-relaxed">Groundwork research steered Parliament's landmark maintenance legislation.</p></div><div class="w-9 h-9 rounded-full bg-[#065F46] text-white flex items-center justify-center flex-shrink-0 z-10 shadow-sm ring-4 ring-[#ECFDF5] group-hover:scale-110 transition-transform"><span class="material-symbols-outlined text-[16px]">policy</span></div><div class="w-full md:w-1/2 pl-0 md:pl-space-md"><div class="bg-white p-space-sm rounded-xl shadow-xs text-xs text-[#57534E] border border-[#E7E0D6] group-hover:border-[#FED7AA] transition-colors">Enacted fast-track elder abuse tribunals and maintenance rights.</div></div></div>
+<!-- Timeline Node 4 -->
+<div class="relative flex flex-col md:flex-row items-center gap-space-lg group"><div class="w-full md:w-1/2 md:text-right pr-0 md:pr-space-md order-1 md:order-1"><div class="bg-white p-space-sm rounded-xl shadow-xs text-xs text-[#57534E] border border-[#E7E0D6] group-hover:border-[#FED7AA] transition-colors">First Indian non-profit institution to receive this honor.</div></div><div class="w-9 h-9 rounded-full bg-[#D9531E] text-white flex items-center justify-center flex-shrink-0 z-10 shadow-sm ring-4 ring-[#FFEDD5] group-hover:scale-110 transition-transform order-2 md:order-2"><span class="material-symbols-outlined text-[16px]">military_tech</span></div><div class="w-full md:w-1/2 pl-0 md:pl-space-md order-3 md:order-3"><span class="font-display text-4xl text-[#D9531E] font-black leading-none group-hover:text-[#E89218] transition-colors">2020</span><h3 class="font-headline-sm text-xl text-[#1C1917] font-bold mt-1">UN Population Award</h3><p class="font-body-md text-[#57534E] text-xs mt-1 leading-relaxed">Global recognition by United Nations General Assembly for elder relief leadership.</p></div></div>
+<!-- Timeline Node 5 -->
+<div class="relative flex flex-col md:flex-row items-center gap-space-lg group"><div class="w-full md:w-1/2 md:text-right pr-0 md:pr-space-md"><span class="font-display text-4xl text-[#EAA023] font-black leading-none group-hover:text-[#F59E0B] transition-colors">2026</span><h3 class="font-headline-sm text-xl text-[#1C1917] font-bold mt-1">Digital Care &amp; Telemedicine</h3><p class="font-body-md text-[#57534E] text-xs mt-1 leading-relaxed">Cloud EHR diagnostic rollout and comprehensive digital literacy outreach.</p></div><div class="w-9 h-9 rounded-full bg-[#EAA023] text-white flex items-center justify-center flex-shrink-0 z-10 shadow-sm ring-4 ring-[#FEF3C7] group-hover:scale-110 transition-transform"><span class="material-symbols-outlined text-[16px]">rocket_launch</span></div><div class="w-full md:w-1/2 pl-0 md:pl-space-md"><div class="bg-white p-space-sm rounded-xl shadow-xs text-xs text-[#57534E] border border-[#E7E0D6] group-hover:border-[#FED7AA] transition-colors">Targeting 3M+ direct annual elder beneficiaries across Bharat.</div></div></div></div></div></section>
+<!-- Statutory & Audited Credentials (CRISIL, UN, 80G, FCRA) -->
+<section class="w-full py-space-xl">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin space-y-space-lg">
+<div class="text-center max-w-2xl mx-auto space-y-2">
+<span class="font-label-md text-[#D97706] font-bold uppercase tracking-wider text-xs">Governance &amp; Accountability</span>
+<h2 class="font-headline-lg text-3xl sm:text-headline-lg text-[#1C1917] font-extrabold tracking-tight">Certified Statutory Credentials</h2>
+<p class="font-body-md text-[#57534E] text-sm">Audited, recognized, and certified by global and domestic statutory oversight bodies.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Credential 1 -->
+<div class="bg-white p-space-lg rounded-2xl flex items-start gap-space-md shadow-xs border border-[#E7E0D6] hover:border-[#F59E0B] transition-all">
+<div class="w-14 h-14 rounded-2xl bg-[#FFF7ED] border border-[#FED7AA] flex items-center justify-center flex-shrink-0 text-[#C85A17] shadow-2xs">
+<span class="material-symbols-outlined text-[30px]">emoji_events</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-label-lg text-[#1C1917] font-bold">UN Population Award</h3>
+<p class="font-body-md text-[#57534E] text-xs leading-relaxed">
+              Global recognition for outstanding contribution to population welfare, active aging, and elder advocacy during crisis times.
+            </p>
+<span class="inline-block mt-2 font-label-md text-[11px] font-bold text-[#C85A17] uppercase">United Nations General Assembly</span>
+</div>
+</div>
+<!-- Credential 2 -->
+<div class="bg-white p-space-lg rounded-2xl flex items-start gap-space-md shadow-xs border border-[#E7E0D6] hover:border-[#F59E0B] transition-all">
+<div class="w-14 h-14 rounded-2xl bg-[#FEF3C7] border border-[#FDE68A] flex items-center justify-center flex-shrink-0 text-[#B45309] shadow-2xs">
+<span class="material-symbols-outlined text-[30px]">workspace_premium</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-label-lg text-[#1C1917] font-bold">Vayoshreshtha Samman</h3>
+<p class="font-body-md text-[#57534E] text-xs leading-relaxed">
+              National award conferred by the Ministry of Social Justice &amp; Empowerment for establishing highest standards of senior homecare.
+            </p>
+<span class="inline-block mt-2 font-label-md text-[11px] font-bold text-[#B45309] uppercase">Govt. of India Honors</span>
+</div>
+</div>
+<!-- Credential 3 -->
+<div class="bg-white p-space-lg rounded-2xl flex items-start gap-space-md shadow-xs border border-[#E7E0D6] hover:border-[#F59E0B] transition-all">
+<div class="w-14 h-14 rounded-2xl bg-[#ECFDF5] border border-[#A7F3D0] flex items-center justify-center flex-shrink-0 text-[#065F46] shadow-2xs">
+<span class="material-symbols-outlined text-[30px]">stars</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-label-lg text-[#1C1917] font-bold">CRISIL VO1A Grading</h3>
+<p class="font-body-md text-[#57534E] text-xs leading-relaxed">
+              Highest operational and fiduciary rating granted to non-profit entities in India, validating unmatched fiscal integrity and zero default.
+            </p>
+<span class="inline-block mt-2 font-label-md text-[11px] font-bold text-[#065F46] uppercase">Highest Voluntary Rating</span>
+</div>
+</div>
+</div>
+<!-- Financial Reports Download Box -->
+<div class="bg-[#FAF5EB] rounded-2xl p-space-lg border border-[#E7E0D6] flex flex-col lg:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-white border border-[#FED7AA] flex items-center justify-center text-[#C85A17] flex-shrink-0 shadow-2xs">
+<span class="material-symbols-outlined text-[28px]">picture_as_pdf</span>
+</div>
+<div>
+<h4 class="font-label-lg text-[#1C1917] font-bold">Download Official Statutory Audits &amp; Disclosures</h4>
+<p class="font-body-md text-[#57534E] text-xs">Access audited balance sheets, FCRA quarterly receipts, and GuideStar Platinum disclosures.</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm w-full lg:w-auto">
+<a class="min-h-[48px] px-5 rounded-lg bg-white hover:bg-[#F5EAD9] text-[#1C1917] border border-[#E7E0D6] font-label-md text-xs font-bold flex items-center justify-center gap-2 shadow-2xs transition-all" href="transparency.html">
+<span class="material-symbols-outlined text-[18px] text-[#C85A17]">download</span>
+<span>Annual Report FY 24-25 (PDF)</span>
+</a>
+<a class="min-h-[48px] px-5 rounded-lg bg-white hover:bg-[#F5EAD9] text-[#1C1917] border border-[#E7E0D6] font-label-md text-xs font-bold flex items-center justify-center gap-2 shadow-2xs transition-all" href="#">
+<span class="material-symbols-outlined text-[18px] text-[#C85A17]">file_present</span>
+<span>FCRA Quarterly Disclosures</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Photo Testimonial Story Cards Section with Elevation & Image Zoom -->
+<section class="w-full bg-[#FAF5EB]/70 border-t border-[#E7E0D6] py-space-xl">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin space-y-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm pb-space-sm">
+<div>
+<span class="font-label-md text-[#B45309] font-bold uppercase tracking-wider text-xs">Humans Behind the Numbers</span>
+<h2 class="font-headline-lg text-3xl sm:text-headline-lg text-[#1C1917] font-extrabold tracking-tight mt-1">Real Elders. Restored Smiles.</h2>
+</div>
+<a class="inline-flex items-center gap-1 font-label-md text-[#C85A17] font-bold text-sm hover:text-[#D9531E] transition-colors group" data-path="real-stories" href="stories.html">
+<span>Explore all 50+ Elder Stories</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Story 1 -->
+<div class="bg-white rounded-2xl overflow-hidden shadow-xs border border-[#E7E0D6] flex flex-col justify-between group hover:shadow-[0_12px_28px_-6px_rgba(200,90,23,0.18)] hover:-translate-y-1 transition-all duration-300">
+<div>
+<div class="relative h-56 w-full overflow-hidden bg-[#FAF5EB]">
+<img alt="HelpAge India report launch and public discussion" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An elderly Indian woman with silvery hair wearing an orange handloom sari sitting under a neem tree, smiling warmly as a volunteer hands her a pair of reading glasses, documentary photography style, warm natural sunlight." src="assets/images/report-launch-1536x1024.jpg"/>
+<div class="absolute bottom-3 left-3 px-3 py-1 rounded-full bg-[#C85A17]/90 text-white font-label-md text-xs font-semibold backdrop-blur-sm">
+                Cataract Surgery Recipient
+              </div>
+</div>
+<div class="p-space-md space-y-2">
+<div class="text-xs text-[#78716C] font-semibold">Devi Devi, 72 · Jaunpur, Uttar Pradesh</div>
+<h3 class="font-headline-sm text-lg text-[#1C1917] font-bold line-clamp-2">"After two years of darkness, I can see my grandchildren's faces again."</h3>
+<p class="font-body-md text-[#57534E] text-xs line-clamp-3 leading-relaxed">
+                Abandoned when her vision deteriorated, Devi received free intraocular lens replacement surgery through our mobile camp, restoring her independence.
+              </p>
+</div>
+</div>
+<div class="px-space-md pb-space-md pt-space-xs border-t border-[#F3EDE0] flex items-center justify-between text-xs text-[#C85A17] font-bold">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">favorite</span> Restored to Health</span>
+<span class="text-[#78716C] group-hover:text-[#C85A17] transition-colors">Read Story →</span>
+</div>
+</div>
+<!-- Story 2 -->
+<div class="bg-white rounded-2xl overflow-hidden shadow-xs border border-[#E7E0D6] flex flex-col justify-between group hover:shadow-[0_12px_28px_-6px_rgba(200,90,23,0.18)] hover:-translate-y-1 transition-all duration-300">
+<div>
+<div class="relative h-56 w-full overflow-hidden bg-[#FAF5EB]">
+<img alt="Recognition presented to HelpAge India leadership" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A dignified senior Indian farmer with a mustache and turban standing proudly in front of a poultry coop with other senior group members, warm golden hour lighting, authentic candid expression of self-reliance." src="assets/images/ms-argentina-matavel-piccin-unfpa-representative-india-l-presenting-the-certificate-to-mr-rohit-prasad-ceo-helpage-india.jpg"/>
+<div class="absolute bottom-3 left-3 px-3 py-1 rounded-full bg-[#F59E0B] text-white font-label-md text-xs font-semibold backdrop-blur-sm">
+                Elder Self-Help Leader
+              </div>
+</div>
+<div class="p-space-md space-y-2">
+<div class="text-xs text-[#78716C] font-semibold">Ram Swaroop, 68 · Bikaner, Rajasthan</div>
+<h3 class="font-headline-sm text-lg text-[#1C1917] font-bold line-clamp-2">"We are not burdens. Our cooperative saved ₹1,40,000 this season."</h3>
+<p class="font-body-md text-[#57534E] text-xs line-clamp-3 leading-relaxed">
+                Ram founded the Maruti ESHG with 14 fellow seniors. With seed support from HelpAge, they run a successful indigenous dairy initiative.
+              </p>
+</div>
+</div>
+<div class="px-space-md pb-space-md pt-space-xs border-t border-[#F3EDE0] flex items-center justify-between text-xs text-[#B45309] font-bold">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">payments</span> Financial Freedom</span>
+<span class="text-[#78716C] group-hover:text-[#B45309] transition-colors">Read Story →</span>
+</div>
+</div>
+<!-- Story 3 -->
+<div class="bg-white rounded-2xl overflow-hidden shadow-xs border border-[#E7E0D6] flex flex-col justify-between group hover:shadow-[0_12px_28px_-6px_rgba(200,90,23,0.18)] hover:-translate-y-1 transition-all duration-300">
+<div>
+<div class="relative h-56 w-full overflow-hidden bg-[#FAF5EB]">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A compassionate social worker in HelpAge India jacket holding hands with a frail elderly man sitting on a sheltered verandah, showing emotional relief and comfort, documentary style natural lighting." src="assets/images/staying-active-after-60.jpeg"/>
+<div class="absolute bottom-3 left-3 px-3 py-1 rounded-full bg-[#065F46] text-white font-label-md text-xs font-semibold backdrop-blur-sm">
+                Helpline Rescue Intervention
+              </div>
+</div>
+<div class="p-space-md space-y-2">
+<div class="text-xs text-[#78716C] font-semibold">Kishore Kumar, 76 · Bengaluru, Karnataka</div>
+<h3 class="font-headline-sm text-lg text-[#1C1917] font-bold line-clamp-2">"When no one answered my knocks, the toll-free counselor arrived in 40 minutes."</h3>
+<p class="font-body-md text-[#57534E] text-xs line-clamp-3 leading-relaxed">
+                Rescued from physical isolation, Kishore was medically rehabilitated and legally restored into safe transitional community housing.
+              </p>
+</div>
+</div>
+<div class="px-space-md pb-space-md pt-space-xs border-t border-[#F3EDE0] flex items-center justify-between text-xs text-[#065F46] font-bold">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">health_and_safety</span> Safe &amp; Sheltered</span>
+<span class="text-[#78716C] group-hover:text-[#065F46] transition-colors">Read Story →</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Closing Golden CTA Section (Matching Image Reference Atmosphere) -->
+<section class="w-full py-space-xl">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="bg-gradient-to-r from-[#FDE68A] via-[#F59E0B] to-[#E89218] rounded-2xl p-space-lg lg:p-space-xl shadow-[0_16px_36px_-10px_rgba(234,160,35,0.4)] flex flex-col lg:flex-row items-center justify-between gap-space-lg" style="background: linear-gradient(135deg, rgb(200, 74, 34) 0%, rgb(184, 61, 22) 100%); border: 1px solid rgb(229, 101, 60);">
+<div class="space-y-space-xs text-center lg:text-left max-w-xl"><span class="font-label-md text-white/90 font-bold text-xs uppercase tracking-wider block">National Impact Expansion 2026</span><h2 class="font-headline-lg text-3xl sm:text-headline-lg text-white font-black tracking-tight leading-tight">Help us expand care to 1 million more elders this year.</h2><p class="font-body-lg text-white/90 text-sm sm:text-base leading-relaxed">Your recurring or one-time donation funds mobile clinic diesel, cataract lenses, and emergency helpline interventions. 100% compliant with Section 80G tax benefits.</p></div>
+<div class="flex flex-col sm:flex-row items-center gap-space-sm w-full lg:w-auto">
+<a class="min-h-[52px] w-full sm:w-auto px-space-lg bg-[#1C1917] hover:bg-black text-white font-label-lg font-bold rounded-xl flex items-center justify-center gap-2 shadow-md hover:-translate-y-0.5 transition-all focus:outline-none" data-path="donate" href="donate.html">
+<span class="material-symbols-outlined text-[20px] text-[#F59E0B]">volunteer_activism</span>
+<span>Donate with 80G Benefit</span>
+</a>
+<a class="min-h-[52px] w-full sm:w-auto px-space-lg bg-white/95 hover:bg-white text-[#1C1917] font-label-lg font-bold rounded-xl flex items-center justify-center gap-2 shadow-sm hover:-translate-y-0.5 transition-all focus:outline-none" data-path="get-involved" href="#">
+<span>Corporate CSR Partnership</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive script for dynamic region filtering, font scaling, and cursor ambient glow -->
+<script>
+    function adjustScale(delta) {
+      const root = document.documentElement;
+      let currentScale = parseFloat(root.getAttribute('data-scale') || '1');
+      if (delta === 0) {
+        currentScale = 1;
+      } else {
+        currentScale = Math.min(Math.max(currentScale + delta * 0.1, 0.9), 1.25);
+      }
+      root.setAttribute('data-scale', currentScale);
+      document.body.style.zoom = currentScale;
+    }
+
+    function filterRegion(zone, btnElement) {
+      document.querySelectorAll('.region-btn').forEach(b => {
+        b.className = 'region-btn px-4 py-2 rounded-full bg-white hover:bg-[#F5EAD9] text-[#44403C] border border-[#E7E0D6] font-label-md text-xs font-bold transition-all';
+      });
+
+      btnElement.className = 'region-btn px-4 py-2 rounded-full bg-gradient-to-r from-[#D9531E] to-[#E89218] text-white font-label-md text-xs font-bold shadow-sm transition-all';
+
+      const stats = {
+        all: { offices: '26', hospitals: '280+', homes: '320+', volunteers: '15,000+' },
+        north: { offices: '8', hospitals: '95+', homes: '110+', volunteers: '5,200+' },
+        south: { offices: '6', hospitals: '72+', homes: '85+', volunteers: '3,800+' },
+        east: { offices: '7', hospitals: '60+', homes: '70+', volunteers: '3,400+' },
+        west: { offices: '5', hospitals: '53+', homes: '55+', volunteers: '2,600+' }
+      };
+
+      const selected = stats[zone] || stats.all;
+      const officeEl = document.getElementById('stat-state-offices');
+      const hospEl = document.getElementById('stat-partner-hospitals');
+      const homeEl = document.getElementById('stat-homes-supported');
+      const volEl = document.getElementById('stat-volunteers');
+
+      if (officeEl) officeEl.innerText = selected.offices;
+      if (hospEl) hospEl.innerText = selected.hospitals;
+      if (homeEl) homeEl.innerText = selected.homes;
+      if (volEl) volEl.innerText = selected.volunteers;
+    }
+
+    // Interactive ambient cursor glow using requestAnimationFrame with lerp
+    (function initAmbientGlow() {
+      const glow = document.getElementById('ambient-glow');
+      if (!glow || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+      let mouseX = window.innerWidth / 2;
+      let mouseY = window.innerHeight * 0.25;
+      let currentX = mouseX;
+      let currentY = mouseY;
+
+      window.addEventListener('mousemove', (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+      }, { passive: true });
+
+      function animate() {
+        currentX += (mouseX - currentX) * 0.08;
+        currentY += (mouseY - currentY) * 0.08;
+
+        glow.style.background = `radial-gradient(650px circle at ${currentX.toFixed(1)}px ${currentY.toFixed(1)}px, rgba(245, 158, 11, 0.14), rgba(251, 191, 36, 0.07) 40%, rgba(255, 253, 247, 0) 75%)`;
+        requestAnimationFrame(animate);
+      }
+      requestAnimationFrame(animate);
+    })();
+</script>
+</div></main><footer class="site-footer">
+<div class="footer-inner">
+<div class="footer-brand"><a href="index.html">HelpAge India</a><p>Working towards a society where every older person can live with dignity, care and belonging.</p><strong>National Elder Helpline</strong><a class="helpline" href="tel:18001801253">1800-180-1253</a></div>
+<div><h3>About</h3><a href="about.html">Our story</a><a href="transparency.html">Reports &amp; accountability</a><a href="contact.html">Contact us</a></div>
+<div><h3>Our work</h3><a href="what-we-do.html">All programmes</a><a href="healthcare.html">Healthcare</a><a href="agecare.html">Agecare</a></div>
+<div><h3>Explore impact</h3><a href="impact.html">Impact at a glance</a><a href="stories.html">Real stories</a><a href="blog.html">Stories &amp; perspectives</a></div>
+<div><h3>Take part</h3><a href="get-involved.html">Get involved</a><a href="donate.html">Donate</a><a href="contact.html">Get support</a></div>
+</div>
+<div class="footer-bottom"><span>© HelpAge India. Website redesign concept.</span><a href="transparency.html">Transparency &amp; disclosures</a></div>
+</footer>
+<!-- Grounded Deep Espresso / Dark Charcoal Footer with Amber Accents -->
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+ const btn=document.querySelector('.mobile-menu-btn');
+ const nav=document.querySelector('#primary-nav');
+ if(btn&&nav){btn.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));btn.innerHTML=open?'✕ <span class="sr-only">Close menu</span>':'☰ <span class="sr-only">Open menu</span>';});}
+ // Keep all local page links working when opened from a nested folder.
+ document.querySelectorAll('a[href^="#"]').forEach(a=>{
+   const href=a.getAttribute('href');
+   if(href==='#') {
+     const label=(a.innerText||a.getAttribute('aria-label')||'').toLowerCase();
+     let target='index.html';
+     if(/donat|contribut|give/.test(label)) target='donate.html';
+     else if(/health|medical|vision|clinic/.test(label)) target='healthcare.html';
+     else if(/agecare|shelter|gran|elder care/.test(label)) target='agecare.html';
+     else if(/impact|outcome/.test(label)) target='impact.html';
+     else if(/story|read more|journey/.test(label)) target='stories.html';
+     else if(/involv|volunteer/.test(label)) target='get-involved.html';
+     else if(/contact|support|helpline/.test(label)) target='contact.html';
+     else if(/about|history|mission/.test(label)) target='about.html';
+     else if(/transparen|report|audit/.test(label)) target='transparency.html';
+     else if(/what we do|programme|program/.test(label)) target='what-we-do.html';
+     a.setAttribute('href',target);
+   }
+ });
+});
+</script></body></html>

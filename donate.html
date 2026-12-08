@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100..900&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"background":"#f6f9ff","surface-variant":"#dce3eb","surface-container":"#e8eff7","surface-tint":"#a23f00","outline-variant":"#e0c0b3","primary":"#9e3d00","error-container":"#ffdad6","inverse-primary":"#ffb595","inverse-surface":"#2a3137","secondary-fixed-dim":"#fbbc30","on-tertiary":"#ffffff","on-secondary-fixed":"#271900","surface-bright":"#f6f9ff","on-error":"#ffffff","error":"#ba1a1a","surface-container-highest":"#dce3eb","on-primary":"#ffffff","inverse-on-surface":"#ebf1fa","on-primary-container":"#fffbff","on-primary-fixed":"#351000","on-secondary-fixed-variant":"#5d4200","on-secondary-container":"#6e4f00","primary-fixed-dim":"#ffb595","primary-fixed":"#ffdbcc","surface-container-lowest":"#ffffff","tertiary-container":"#5a7c6b","on-tertiary-fixed-variant":"#2d4d3e","secondary-container":"#febf33","primary-container":"#c55005","on-error-container":"#93000a","surface-container-high":"#e2e9f1","on-tertiary-container":"#f5fff7","surface-container-low":"#edf4fd","on-surface":"#151c22","surface":"#f6f9ff","outline":"#8c7166","on-tertiary-fixed":"#002115","secondary":"#7b5800","surface-dim":"#d4dbe3","on-background":"#151c22","tertiary-fixed-dim":"#abcfbb","on-secondary":"#ffffff","tertiary-fixed":"#c6ebd7","tertiary":"#426353","on-surface-variant":"#584238","secondary-fixed":"#ffdea5","on-primary-fixed-variant":"#7c2e00"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","2xl":"1.25rem","3xl":"1.75rem","4xl":"2.5rem","full":"9999px"},spacing:{"gutter":"1.5rem","space-md":"1.25rem","space-xl":"3.5rem","margin":"3rem","gutter-mobile":"1rem","space-lg":"2rem","margin-mobile":"1.25rem","space-sm":"0.75rem","space-xs":"0.5rem"},fontFamily:{"display":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"body-xl":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"display-mobile":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"]},fontSize:{"display":["48px",{"lineHeight":"60px","letterSpacing":"-0.02em","fontWeight":"800"}],"body-md":["18px",{"lineHeight":"28px","fontWeight":"400"}],"body-xl":["22px",{"lineHeight":"34px","fontWeight":"400"}],"headline-lg-mobile":["28px",{"lineHeight":"38px","fontWeight":"700"}],"headline-sm":["24px",{"lineHeight":"34px","fontWeight":"600"}],"label-md":["16px",{"lineHeight":"24px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-lg":["36px",{"lineHeight":"48px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-md":["28px",{"lineHeight":"38px","fontWeight":"700"}],"label-lg":["18px",{"lineHeight":"26px","letterSpacing":"0.01em","fontWeight":"700"}],"display-mobile":["34px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"800"}],"body-lg":["20px",{"lineHeight":"32px","fontWeight":"400"}]}}}}</script><style>
+  /* Fluid organic wave shape transitions */
+  .wave-divider {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    line-height: 0;
+    pointer-events: none;
+  }
+  .wave-divider svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  /* Organic blob aura blur behind cards */
+  .organic-aura {
+    background: radial-gradient(circle at 50% 50%, rgba(254, 191, 51, 0.15) 0%, rgba(158, 61, 0, 0.05) 55%, transparent 75%);
+  }
+  /* Floating gently animation */
+  @keyframes floatSlow {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-6px) rotate(0.4deg); }
+  }
+  .animate-float-slow {
+    animation: floatSlow 7s ease-in-out infinite;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .animate-float-slow {
+      animation: none !important;
+    }
+  }
+</style><title>Donate | HelpAge India</title><style>
+:root{--site-cream:#FAF7EF;--site-ivory:#FFFDF8;--site-terracotta:#D98550;--site-gold:#E9B949;--site-earth:#70513D;--site-ink:#34312E;--site-beige:#EFE5D5}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+.site-header{position:sticky;top:0;z-index:1000;background:rgba(250,247,239,.96);backdrop-filter:blur(16px);border-bottom:1px solid rgba(112,81,61,.15);box-shadow:0 4px 18px rgba(52,49,46,.04)}
+.site-nav-wrap{max-width:1320px;margin:auto;padding:0 28px;min-height:78px;display:flex;align-items:center;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none!important;color:var(--site-ink)!important;flex-shrink:0}
+.brand-mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--site-terracotta);color:white;font-size:22px}
+.brand strong{display:block;font-size:21px;line-height:1.05;font-weight:900;letter-spacing:-.04em}
+.brand small{display:block;font-size:9px;letter-spacing:.15em;font-weight:800;color:var(--site-earth);margin-top:4px}
+.primary-nav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,1.5vw,25px);margin-left:auto}
+.primary-nav>a,.nav-parent{font-size:14px;font-weight:700;color:#34312E;text-decoration:none!important;white-space:nowrap;padding:28px 0;display:inline-flex;align-items:center;gap:5px}
+.primary-nav a:hover,.primary-nav a:focus{color:var(--site-terracotta)!important}
+.nav-dropdown{position:relative}
+.dropdown-menu{display:none;position:absolute;top:calc(100% - 10px);left:-16px;min-width:220px;padding:9px;background:#fffdf8;border:1px solid var(--site-beige);border-radius:15px;box-shadow:0 18px 40px rgba(52,49,46,.14)}
+.dropdown-menu a{display:block;padding:10px 12px;border-radius:9px;color:#51473f;text-decoration:none;font-size:13px;font-weight:650}
+.dropdown-menu a:hover{background:#faf0df}
+.nav-dropdown:hover .dropdown-menu,.nav-dropdown:focus-within .dropdown-menu{display:block}
+.nav-donate{flex-shrink:0;background:var(--site-terracotta);color:white!important;padding:12px 23px;border-radius:999px;text-decoration:none!important;font-weight:800;font-size:14px;box-shadow:0 5px 14px rgba(217,133,80,.22)}
+.nav-donate:hover{background:#bf7043}
+.mobile-menu-btn{display:none;border:1px solid var(--site-beige);background:#fffdf8;border-radius:10px;padding:8px 12px;font-size:20px;color:var(--site-ink)}
+.site-footer{background:#26221F;color:#EFE5D5;margin-top:0;padding:54px 24px 22px}
+.footer-inner{max-width:1240px;margin:auto;display:grid;grid-template-columns:2fr repeat(4,1fr);gap:30px}
+.footer-inner h3{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:#E9B949;font-weight:900;margin:0 0 14px}
+.footer-inner>div>a:not(.helpline){display:block;color:#e7ded2;text-decoration:none;font-size:13px;margin:10px 0;opacity:.85}
+.footer-inner a:hover{color:#E9B949!important}
+.footer-brand>a{font-size:24px;font-weight:900;color:white;text-decoration:none}
+.footer-brand p{max-width:320px;color:#d3c8bb;font-size:14px;line-height:1.7;margin:13px 0 20px}
+.footer-brand strong{display:block;font-size:11px;color:#E9B949;text-transform:uppercase;letter-spacing:.1em}
+.helpline{display:inline-block;color:white;font-size:21px;font-weight:900;text-decoration:none;margin-top:5px}
+.footer-bottom{max-width:1240px;margin:36px auto 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:16px;color:#bfb4a7;font-size:12px}
+.footer-bottom a{color:#E9B949;text-decoration:none}
+main{min-height:60vh}
+img{max-width:100%}
+@media(max-width:1050px){.site-nav-wrap{gap:14px;padding:0 18px}.primary-nav{gap:12px}.primary-nav>a,.nav-parent{font-size:12px}.nav-donate{padding:10px 16px}}
+@media(max-width:820px){.site-nav-wrap{min-height:70px;flex-wrap:wrap}.mobile-menu-btn{display:block;margin-left:auto}.nav-donate{padding:10px 15px}.primary-nav{display:none;order:5;flex-basis:100%;margin:0;padding:8px 0 18px;align-items:stretch;flex-direction:column;gap:0}.primary-nav.open{display:flex}.primary-nav>a,.nav-parent{padding:11px 8px;font-size:15px}.nav-dropdown{width:100%}.dropdown-menu{display:block;position:static;box-shadow:none;border:0;border-left:2px solid var(--site-beige);border-radius:0;margin:0 0 5px 12px;padding:0 0 0 8px;min-width:0}.dropdown-menu a{padding:8px 12px}.footer-inner{grid-template-columns:repeat(2,1fr)}.footer-brand{grid-column:1/-1}}
+@media(max-width:520px){.site-nav-wrap{padding:0 12px}.brand strong{font-size:18px}.brand small{font-size:8px}.brand-mark{width:36px;height:36px}.nav-donate{font-size:12px;padding:9px 12px}.footer-inner{grid-template-columns:1fr 1fr;gap:22px}.footer-bottom{flex-direction:column}}
+</style><meta content="Donate — HelpAge India. Dignity, care and belonging for every elder." name="description"/></head><body class="bg-surface font-body-md text-on-surface antialiased relative min-h-screen selection:bg-secondary-container selection:text-on-secondary-container"><!-- Interactive Cursor-Reactive Ambient Gradient Canvas --><div aria-hidden="true" class="pointer-events-none fixed inset-0 -z-10 overflow-hidden"><div class="absolute -inset-[30vw] opacity-80 transition-transform duration-300 ease-out will-change-transform" id="ambient-glow" style="background: radial-gradient(600px at 50% 30%, rgba(245, 158, 11, 0.22), rgba(217, 119, 6, 0.12) 35%, rgba(158, 61, 0, 0.05) 60%, transparent 80%), radial-gradient(500px at 80% 65%, rgba(254, 191, 51, 0.16), rgba(123, 88, 0, 0.06) 50%, transparent 75%);"></div><div class="absolute inset-0 bg-[radial-gradient(#9e3d00_0.75px,transparent_0.75px)] [background-size:32px_32px] opacity-[0.035]"></div></div><header class="site-header">
+<div class="site-nav-wrap">
+<a aria-label="HelpAge India home" class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark">♥</span>
+<span><strong>HelpAge India</strong><small>FIGHTING ELDER ISOLATION</small></span>
+</a>
+<button aria-controls="primary-nav" aria-expanded="false" class="mobile-menu-btn" type="button">☰ <span class="sr-only">Open menu</span></button>
+<nav aria-label="Main navigation" class="primary-nav" id="primary-nav">
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<div class="nav-dropdown"><a class="nav-parent" href="what-we-do.html">What we do <span>⌄</span></a>
+<div class="dropdown-menu">
+<a href="what-we-do.html">Overview</a><a href="healthcare.html">Healthcare</a><a href="agecare.html">Agecare &amp; Support</a>
+</div>
+</div>
+<div class="nav-dropdown"><a class="nav-parent" href="impact.html">Impact <span>⌄</span></a>
+<div class="dropdown-menu">
+<a href="impact.html">Impact at a Glance</a><a href="impact-stories.html">Featured Impact Stories</a><a href="stories.html">Real Stories</a><a href="blog.html">Stories &amp; Perspectives</a>
+</div>
+</div>
+<a href="get-involved.html">Get Involved</a>
+<a href="transparency.html">Transparency</a>
+<a href="contact.html">Contact</a>
+</nav>
+<a class="nav-donate" href="donate.html">Donate <span aria-hidden="true">♥</span></a>
+</div>
+</header><main class="w-full pt-24"><div class="flex flex-col w-full">
+<!-- Sticky Sub-Navigation Bar -->
+<aside aria-label="Donation page navigation" class="sticky top-24 z-40 w-full bg-[#FFFDF7]/95 backdrop-blur-md shadow-[0_4px_20px_-4px_rgba(251,191,36,0.12)] transition-all border-b border-[#FBEAD2]"><div class="max-w-7xl mx-auto px-margin py-space-xs flex items-center justify-between gap-gutter overflow-x-auto no-scrollbar"><nav aria-label="Page sections" class="flex items-center gap-space-xs shrink-0"><a class="subnav-link px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-[#FAF7F0] transition-all" href="#choose-cause">1. Choose Cause</a><a class="subnav-link px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-[#FAF7F0] transition-all" href="#understand-impact">2. Understand Impact</a><a class="subnav-link px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-[#FAF7F0] transition-all" href="#one-time-donation">3. One-Time Donation</a><a class="subnav-link px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-[#FAF7F0] transition-all" href="#monthly-donation">4. Monthly Guardian</a><a class="subnav-link px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-[#FAF7F0] transition-all" href="#secure-donation-process">5. Secure Process &amp; FAQs</a></nav><div class="hidden lg:flex items-center gap-space-xs shrink-0 text-[#7B5800] font-label-md text-label-md bg-[#FFF2D6] px-4 py-1.5 rounded-full border border-[#FBEAD2]"><span class="material-symbols-outlined text-[#7B5800]" style="font-variation-settings: 'FILL' 1;">shield_with_heart</span><span>80G Income Tax Exemption</span></div></div></aside>
+<!-- Hero & Donation Overview -->
+<section class="relative w-full pt-space-xl pb-28 overflow-hidden bg-gradient-to-b from-[#FFFDF7] via-[#FFF9EE] to-[#FAF7F0]">
+<!-- Ambient organic warm halo -->
+<div class="absolute -top-32 -left-20 w-96 h-96 rounded-full bg-secondary-fixed/40 blur-3xl pointer-events-none -z-0"></div>
+<div class="absolute top-20 right-10 w-[420px] h-[420px] rounded-full bg-primary-fixed/30 blur-3xl pointer-events-none -z-0"></div>
+<div class="max-w-7xl mx-auto px-margin relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<div class="lg:col-span-7 space-y-space-md">
+<div class="inline-flex items-center gap-space-xs bg-secondary-fixed text-on-secondary-fixed px- space-md px-4 py-1.5 rounded-full font-label-md text-label-md shadow-sm border border-secondary-fixed-dim/40">
+<span class="material-symbols-outlined text-label-md" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+<span>Nationwide Elder Dignity Movement</span>
+</div>
+<h1 class="font-display text-display text-on-surface tracking-tight">
+            Help an Elder Live with <span class="text-primary underline decoration-secondary-container decoration-wavy decoration-2 underline-offset-8">Dignity &amp; Care</span>.
+          </h1>
+<p class="font-body-xl text-body-xl text-on-surface-variant max-w-2xl leading-relaxed">
+            Every contribution directly provides mobile healthcare, cataract surgeries, emergency rescue, warm shelter, and daily nutrition for India's 140 million elders.
+          </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<a class="min-h-[54px] px-space-lg rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-xs shadow-lg shadow-primary/20 hover:shadow-xl hover:bg-primary-container hover:-translate-y-0.5 transition-all" href="#one-time-donation">
+<span class="material-symbols-outlined">favorite</span>
+<span>Donate One-Time</span>
+</a>
+<a class="min-h-[54px] px-space-lg rounded-full bg-secondary-container text-on-secondary-fixed font-label-lg text-label-lg flex items-center justify-center gap-space-xs shadow-md shadow-secondary-container/30 hover:bg-secondary-fixed-dim hover:-translate-y-0.5 transition-all" href="#monthly-donation">
+<span class="material-symbols-outlined">autorenew</span>
+<span>Pledge Monthly Care</span>
+</a>
+</div>
+<!-- Trust Badges Bar -->
+<div class="pt-space-md flex flex-wrap items-center gap-gutter text-on-surface-variant font-label-md text-label-md">
+<div class="flex items-center gap-space-xs bg-surface-container-lowest/80 px-3.5 py-1.5 rounded-full backdrop-blur-sm border border-surface-container">
+<span class="material-symbols-outlined text-tertiary">verified_user</span>
+<span>100% Tax Exemption (Sec 80G)</span>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-lowest/80 px-3.5 py-1.5 rounded-full backdrop-blur-sm border border-surface-container">
+<span class="material-symbols-outlined text-tertiary">lock</span>
+<span>256-Bit SSL Encrypted</span>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-lowest/80 px-3.5 py-1.5 rounded-full backdrop-blur-sm border border-surface-container">
+<span class="material-symbols-outlined text-tertiary">policy</span>
+<span>FCRA Certified for Global Giving</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="relative rounded-3xl md:rounded-4xl overflow-hidden shadow-2xl bg-surface-container-lowest p-space-sm border border-surface-container transform hover:scale-[1.01] transition-transform duration-500">
+<img class="w-full h-[400px] object-cover rounded-2xl md:rounded-3xl" data-alt="A warm, respectful documentary photo of an elderly Indian woman in a burgundy saree receiving a compassionate eye examination inside an ophthalmic mobile van, smiling warmly at a female doctor wearing blue scrubs in natural morning light." src="assets/images/2e1a2763-1536x1024.jpg"/>
+<div class="absolute bottom-space-md left-space-md right-space-md p-space-md rounded-2xl bg-surface-container-lowest/95 backdrop-blur-md shadow-lg border border-surface-container-high/80 animate-float-slow">
+<div class="flex items-center gap-space-sm">
+<span class="w-11 h-11 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-fixed shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-headline-sm">elderly</span>
+</span>
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface">45+ Years of Dedicated Service</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Active across 25+ states and Union Territories</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Organic Wave Divider: Hero -> Section 1 -->
+<div class="wave-divider absolute bottom-0 left-0 text-surface">
+<svg preserveaspectratio="none" viewbox="0 0 1440 84" xmlns="http://www.w3.org/2000/svg">
+<path d="M0,32 C320,84 480,12 800,54 C1120,96 1280,36 1440,58 L1440,84 L0,84 Z" fill="currentColor"></path>
+</svg>
+</div>
+</section>
+<!-- SECTION 1: Choose a Cause / Programme -->
+<section class="py-space-xl bg-[#FFFDF7] scroll-mt-24 relative" id="choose-cause">
+<div class="max-w-7xl mx-auto px-margin relative z-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
+<div>
+<div class="inline-flex items-center gap-space-xs text-primary font-label-md text-label-md mb-space-xs bg-primary-fixed/40 px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-label-md">dashboard_customize</span>
+<span>PROGRAMME DIRECTORY</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Choose Where Your Heart Gives</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-space-xs">
+            Direct your gift to the specific grassroots initiative that touches you most.
+          </p>
+</div>
+<div class="px- space-md px-4 py-2 bg-surface-container-high/80 backdrop-blur-sm rounded-full font-label-md text-label-md text-on-surface flex items-center gap-space-xs border border-surface-container-highest shadow-sm" id="cause-active-indicator">
+<span>Selected:</span>
+<span class="font-bold text-primary" id="selected-cause-name">Mobile Healthcare Units (MHUs)</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Cause Card 1 -->
+<div class="cause-card cursor-pointer rounded-3xl bg-surface-container-lowest p-space-md shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group active-cause ring-2 ring-primary border border-surface-container hover:-translate-y-1" data-cause-id="mhu" data-cause-title="Mobile Healthcare Units (MHUs)">
+<div class="space-y-space-sm">
+<div class="h-48 rounded-2xl overflow-hidden relative">
+<img alt="Mobile healthcare unit bringing consultations closer to older people" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="HelpAge Mobile Medical Unit van parked in a rural Indian village with elderly villagers sitting comfortably under tree shade waiting for their general checkups, warm sun, compassionate setting." loading="lazy" src="assets/images/telehealth-tn-march-2026-4-1536x1152.jpg"/>
+<span class="absolute top-3 left-3 bg-surface-container-lowest/95 backdrop-blur-md text-primary font-label-md text-label-md px-3.5 py-1 rounded-full shadow-sm">Healthcare</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface pt-1">Mobile Healthcare Units (MHUs)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Doorstep geriatric consultations, lab testing, and free medicines for remote village elders who cannot travel to hospitals.
+            </p>
+</div>
+<button class="mt-space-md w-full min-h-[50px] rounded-full bg-surface-container-high text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs hover:bg-primary hover:text-on-primary transition-all duration-200" type="button">
+<span>Select Programme</span>
+<span class="material-symbols-outlined text-label-md">arrow_forward</span>
+</button>
+</div>
+<!-- Cause Card 2 -->
+<div class="cause-card cursor-pointer rounded-3xl bg-surface-container-lowest p-space-md shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group border border-surface-container hover:-translate-y-1" data-cause-id="cataract" data-cause-title="Restoration of Vision (Cataract Surgeries)">
+<div class="space-y-space-sm">
+<div class="h-48 rounded-2xl overflow-hidden relative">
+<img alt="Older patient receiving cataract and eye care" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An elderly Indian grandfather with a clean eye bandage smiling broadly next to a smiling ophthalmic doctor in a well-equipped medical ward with soft morning light." loading="lazy" src="assets/images/cataract.jpeg"/>
+<span class="absolute top-3 left-3 bg-surface-container-lowest/95 backdrop-blur-md text-primary font-label-md text-label-md px-3.5 py-1 rounded-full shadow-sm">Vision Care</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface pt-1">Restoration of Vision (Cataract)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Sight restoration through sutureless intraocular lens (IOL) microsurgeries in empanelled hospital networks.
+            </p>
+</div>
+<button class="mt-space-md w-full min-h-[50px] rounded-full bg-surface-container-high text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs hover:bg-primary hover:text-on-primary transition-all duration-200" type="button">
+<span>Select Programme</span>
+<span class="material-symbols-outlined text-label-md">arrow_forward</span>
+</button>
+</div>
+<!-- Cause Card 3 -->
+<div class="cause-card cursor-pointer rounded-3xl bg-surface-container-lowest p-space-md shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group border border-surface-container hover:-translate-y-1" data-cause-id="sustenance" data-cause-title="Support-a-Gran (Elder Care &amp; Sustenance)">
+<div class="space-y-space-sm">
+<div class="h-48 rounded-2xl overflow-hidden relative">
+<img alt="Older woman receiving food and essential support" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Group of senior citizens in colorful Indian traditional attire sharing tea, biscuits, and lively conversation in an open courtyard with plants and trees." loading="lazy" src="assets/images/support-a-gran.jpg"/>
+<span class="absolute top-3 left-3 bg-surface-container-lowest/95 backdrop-blur-md text-primary font-label-md text-label-md px-3.5 py-1 rounded-full shadow-sm">Nutrition &amp; Food</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface pt-1">Support-a-Gran (Sustenance)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Monthly dry ration kits, clothing, blankets, and essential personal care items for destitute grandmothers and grandfathers.
+            </p>
+</div>
+<button class="mt-space-md w-full min-h-[50px] rounded-full bg-surface-container-high text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs hover:bg-primary hover:text-on-primary transition-all duration-200" type="button">
+<span>Select Programme</span>
+<span class="material-symbols-outlined text-label-md">arrow_forward</span>
+</button>
+</div>
+<!-- Cause Card 4 -->
+<div class="cause-card cursor-pointer rounded-3xl bg-surface-container-lowest p-space-md shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group border border-surface-container hover:-translate-y-1" data-cause-id="shelter" data-cause-title="Barrier-Free Senior Shelters &amp; Palliative Care">
+<div class="space-y-space-sm">
+<div class="h-48 rounded-2xl overflow-hidden relative">
+<img alt="Older person receiving physiotherapy and agecare support" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A peaceful care home setting with an Indian senior man in clean attire resting comfortably in an ergonomic chair while a dedicated nurse gently attends to him with a reassuring smile." loading="lazy" src="assets/images/agecare-physiocare.png"/>
+<span class="absolute top-3 left-3 bg-surface-container-lowest/95 backdrop-blur-md text-primary font-label-md text-label-md px-3.5 py-1 rounded-full shadow-sm">Shelter &amp; Care</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface pt-1">Senior Shelters &amp; Palliative Care</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Dignified old age home residence, physiotherapy, and 24/7 specialized palliative care for bedridden seniors.
+            </p>
+</div>
+<button class="mt-space-md w-full min-h-[50px] rounded-full bg-surface-container-high text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs hover:bg-primary hover:text-on-primary transition-all duration-200" type="button">
+<span>Select Programme</span>
+<span class="material-symbols-outlined text-label-md">arrow_forward</span>
+</button>
+</div>
+<!-- Cause Card 5 -->
+<div class="cause-card cursor-pointer rounded-3xl bg-surface-container-lowest p-space-md shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group border border-surface-container hover:-translate-y-1" data-cause-id="livelihood" data-cause-title="Elder Self-Help Groups (ESHGs &amp; Livelihoods)">
+<div class="space-y-space-sm">
+<div class="h-48 rounded-2xl overflow-hidden relative">
+<img alt="Older people participating in a community support programme" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An energetic Elder Self-Help Group meeting in a semi-urban hall where senior women examine handmade crafts, accounting passbooks, and woven textiles with pride and optimism." loading="lazy" src="assets/images/8fcb1229fd2604646d37414894ab611b.jpg"/>
+<span class="absolute top-3 left-3 bg-surface-container-lowest/95 backdrop-blur-md text-primary font-label-md text-label-md px-3.5 py-1 rounded-full shadow-sm">Livelihoods</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface pt-1">Elder Self-Help Groups (ESHGs)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Seed capital micro-loans, grain storage banks, and artisanal handicraft cooperatives fostering financial independence.
+            </p>
+</div>
+<button class="mt-space-md w-full min-h-[50px] rounded-full bg-surface-container-high text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs hover:bg-primary hover:text-on-primary transition-all duration-200" type="button">
+<span>Select Programme</span>
+<span class="material-symbols-outlined text-label-md">arrow_forward</span>
+</button>
+</div>
+<!-- Cause Card 6 -->
+<div class="cause-card cursor-pointer rounded-3xl bg-surface-container-lowest p-space-md shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group border border-surface-container hover:-translate-y-1" data-cause-id="helpline" data-cause-title="National Elder Helpline (1800-180-1253)">
+<div class="space-y-space-sm">
+<div class="h-48 rounded-2xl overflow-hidden relative">
+<img alt="Elder help desk volunteer assisting an older person" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A dedicated Helpline counselor at HelpAge India headquarters wearing a headset, speaking calmly and with deep empathy on the phone while taking notes on a computer monitor." loading="lazy" src="assets/images/dp-upadhyay-elder-help-desk-bhopal-e1785239249578.jpg"/>
+<span class="absolute top-3 left-3 bg-surface-container-lowest/95 backdrop-blur-md text-primary font-label-md text-label-md px-3.5 py-1 rounded-full shadow-sm">Helpline &amp; Rescue</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface pt-1">National Elder Helpline</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              24/7 toll-free emergency rescue, legal advocacy against abandonment, emotional counselling, and dispute resolution.
+            </p>
+</div>
+<button class="mt-space-md w-full min-h-[50px] rounded-full bg-surface-container-high text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs hover:bg-primary hover:text-on-primary transition-all duration-200" type="button">
+<span>Select Programme</span>
+<span class="material-symbols-outlined text-label-md">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Action Anchor -->
+<div class="mt-space-lg text-center">
+<a class="inline-flex items-center gap-space-xs px-space-xl py-space-md rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-lg shadow-primary/20 hover:bg-primary-container hover:shadow-xl transition-all" href="#one-time-donation">
+<span>Proceed to Donate for Selected Cause</span>
+<span class="material-symbols-outlined">arrow_downward</span>
+</a>
+</div>
+</div>
+<!-- Organic Wave Divider: Section 1 -> Section 2 -->
+<div class="wave-divider pt-12 text-surface-container-low">
+<svg preserveaspectratio="none" viewbox="0 0 1440 86" xmlns="http://www.w3.org/2000/svg">
+<path d="M0,52 C360,10 540,84 920,40 C1200,8 1360,60 1440,32 L1440,86 L0,86 Z" fill="currentColor"></path>
+</svg>
+</div>
+</section>
+<!-- SECTION 2: Understand the Impact -->
+<section class="py-space-xl bg-[#FAF7F0] scroll-mt-24 relative" id="understand-impact">
+<div class="max-w-7xl mx-auto px-margin relative z-10">
+<div class="text-center max-w-3xl mx-auto mb-space-xl">
+<div class="inline-flex items-center gap-space-xs text-secondary font-label-md text-label-md mb-space-xs bg-secondary-container/40 px-3.5 py-1 rounded-full">
+<span class="material-symbols-outlined text-label-md">analytics</span>
+<span>AUDITED DELIVERABLES (2024–2025)</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Where Your Money Goes: The Transparent Pipeline</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-space-xs">
+          Audited outcomes and tangible relief directly enabled by individual and corporate donations.
+        </p>
+</div>
+<!-- Impact Metrics Grid -->
+<div class="grid grid-cols-2 lg:grid-cols-5 gap-gutter mb-space-xl">
+<div class="p-space-md rounded-3xl bg-surface-container-lowest text-center space-y-space-xs shadow-sm hover:shadow-md transition-shadow border border-surface-container-high/60">
+<div class="w-12 h-12 mx-auto rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">medical_services</span>
+</div>
+<p class="font-headline-lg text-headline-lg text-primary">13,00,000+</p>
+<p class="font-label-md text-label-md text-on-surface-variant">Doorstep Healthcare Consultations Delivered</p>
+</div>
+<div class="p-space-md rounded-3xl bg-surface-container-lowest text-center space-y-space-xs shadow-sm hover:shadow-md transition-shadow border border-surface-container-high/60">
+<div class="w-12 h-12 mx-auto rounded-full bg-secondary-container/30 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined">visibility</span>
+</div>
+<p class="font-headline-lg text-headline-lg text-secondary">35,000+</p>
+<p class="font-label-md text-label-md text-on-surface-variant">Vision Restored through Cataract Surgeries</p>
+</div>
+<div class="p-space-md rounded-3xl bg-surface-container-lowest text-center space-y-space-xs shadow-sm hover:shadow-md transition-shadow border border-surface-container-high/60">
+<div class="w-12 h-12 mx-auto rounded-full bg-tertiary/10 text-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined">support_agent</span>
+</div>
+<p class="font-headline-lg text-headline-lg text-tertiary">1,25,000+</p>
+<p class="font-label-md text-label-md text-on-surface-variant">Elders Aided via 24/7 Emergency Helpline</p>
+</div>
+<div class="p-space-md rounded-3xl bg-surface-container-lowest text-center space-y-space-xs shadow-sm hover:shadow-md transition-shadow border border-surface-container-high/60">
+<div class="w-12 h-12 mx-auto rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<p class="font-headline-lg text-headline-lg text-primary">40,000+</p>
+<p class="font-label-md text-label-md text-on-surface-variant">Elders Financially Self-Reliant in ESHGs</p>
+</div>
+<div class="p-space-md rounded-3xl bg-surface-container-lowest text-center space-y-space-xs shadow-sm hover:shadow-md transition-shadow border border-surface-container-high/60 col-span-2 lg:col-span-1">
+<div class="w-12 h-12 mx-auto rounded-full bg-secondary-container/30 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined">school</span>
+</div>
+<p class="font-headline-lg text-headline-lg text-secondary">77,000+</p>
+<p class="font-label-md text-label-md text-on-surface-variant">Elders Digitally &amp; Legally Empowered</p>
+</div>
+</div>
+<!-- 3-Step Transparent Pipeline Graphic -->
+<div class="p-space-lg md:p-space-xl rounded-4xl bg-surface-container-lowest shadow-md border border-surface-container-high/70 relative overflow-hidden">
+<div class="absolute -right-20 -bottom-20 w-64 h-64 rounded-full bg-secondary-fixed/20 blur-2xl pointer-events-none"></div>
+<div class="flex items-center justify-between flex-wrap gap-space-sm mb-space-lg relative z-10">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">3-Step Accountability Pipeline</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">How every single rupee translates into elder relief without administrative leakage</p>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container px-space-md py-1.5 rounded-full font-label-md text-label-md text-on-surface border border-surface-container-high">
+<span class="material-symbols-outlined text-tertiary">verified</span>
+<span>CRISIL VO1A Platinum Rated</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter relative z-10">
+<!-- Step 1 -->
+<div class="p-space-md rounded-3xl bg-surface-container-low/80 space-y-space-xs relative border border-surface-container hover:bg-surface-container-low transition-colors">
+<span class="w-9 h-9 rounded-full bg-primary text-on-primary font-bold flex items-center justify-center shadow-sm">1</span>
+<p class="font-headline-sm text-headline-sm text-on-surface pt-1">1. Pledged Contribution</p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Your gift is processed instantly via RBI-authorized 256-bit encrypted gateways. Immediate 80G tax certificate generated.
+            </p>
+</div>
+<!-- Step 2 -->
+<div class="p-space-md rounded-3xl bg-surface-container-low/80 space-y-space-xs relative border border-surface-container hover:bg-surface-container-low transition-colors">
+<span class="w-9 h-9 rounded-full bg-secondary-container text-on-secondary-fixed font-bold flex items-center justify-center shadow-sm">2</span>
+<p class="font-headline-sm text-headline-sm text-on-surface pt-1">2. 88% Field Program Allocation</p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              88% of all funds are deployed into medicines, surgical kits, ration supplies, and field staff across 25+ states.
+            </p>
+</div>
+<!-- Step 3 -->
+<div class="p-space-md rounded-3xl bg-surface-container-low/80 space-y-space-xs relative border border-surface-container hover:bg-surface-container-low transition-colors">
+<span class="w-9 h-9 rounded-full bg-tertiary text-on-tertiary font-bold flex items-center justify-center shadow-sm">3</span>
+<p class="font-headline-sm text-headline-sm text-on-surface pt-1">3. Verified Elder Relief &amp; Audit</p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Direct verification via Aadhaar/biometric logs and quarterly impact audits publicly filed under FCRA and IT laws.
+            </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Organic Wave Divider: Section 2 -> Section 3 -->
+<div class="wave-divider pt-12 text-surface">
+<svg preserveaspectratio="none" viewbox="0 0 1440 84" xmlns="http://www.w3.org/2000/svg">
+<path d="M0,28 C280,78 620,10 940,58 C1200,98 1340,38 1440,64 L1440,84 L0,84 Z" fill="currentColor"></path>
+</svg>
+</div>
+</section>
+<!-- SECTION 3: One-Time Donation -->
+<section class="py-space-xl bg-[#FFFDF7] scroll-mt-24 relative" id="one-time-donation">
+<div class="max-w-7xl mx-auto px-margin relative z-10">
+<div class="max-w-3xl mx-auto text-center mb-space-lg">
+<div class="inline-flex items-center gap-space-xs text-primary font-label-md text-label-md mb-space-xs bg-primary-fixed/40 px-3.5 py-1 rounded-full">
+<span class="material-symbols-outlined text-label-md">payments</span>
+<span>IMMEDIATE AID TERMINAL</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Make an Immediate One-Time Contribution</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-space-xs">
+          Provide immediate medical sustenance or life-altering surgery for an elder in acute distress.
+        </p>
+</div>
+<div class="max-w-4xl mx-auto bg-surface-container-lowest p-space-lg md:p-space-xl rounded-4xl shadow-xl border border-surface-container relative">
+<div class="absolute -top-12 -right-12 w-48 h-48 rounded-full bg-secondary-fixed/20 blur-3xl pointer-events-none"></div>
+<form class="space-y-space-md relative z-10" id="onetime-donation-form" onsubmit="event.preventDefault(); window.handleOneTimeDonation();">
+<!-- Citizenship Switcher -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-space-xs">Select Citizenship / Contribution Channel</label>
+<div class="grid grid-cols-2 gap-space-xs p-1 bg-surface-container-high rounded-full">
+<button class="min-h-[50px] rounded-full font-label-md text-label-md font-bold bg-primary text-on-primary shadow-sm transition-all" id="btn-citizen-inr" onclick="window.setCitizenship('INR')" type="button">
+                Indian Citizen (INR)
+              </button>
+<button class="min-h-[50px] rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" id="btn-citizen-fcra" onclick="window.setCitizenship('FCRA')" type="button">
+                Foreign / NRI Contribution (FCRA)
+              </button>
+</div>
+</div>
+<!-- Cause Selector Dropdown -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-space-xs" for="donation-cause-select">
+              I Pledge My Donation For *
+            </label>
+<select class="w-full min-h-[56px] px-space-md rounded-2xl bg-surface-container-low text-on-surface font-body-lg text-body-lg focus:outline-none focus:ring-2 focus:ring-primary border-none shadow-inner" id="donation-cause-select">
+<option value="mhu">Mobile Healthcare Units (MHUs)</option>
+<option value="cataract">Restoration of Vision (Cataract Surgeries)</option>
+<option value="sustenance">Support-a-Gran (Elder Care &amp; Sustenance)</option>
+<option value="shelter">Barrier-Free Senior Shelters &amp; Palliative Care</option>
+<option value="livelihood">Elder Self-Help Groups (ESHGs &amp; Livelihoods)</option>
+<option value="helpline">National Elder Helpline (1800-180-1253)</option>
+</select>
+</div>
+<!-- Suggested Amount Chips -->
+<div>
+<div class="flex items-center justify-between mb-space-xs">
+<label class="font-label-lg text-label-lg text-on-surface">Select Amount (INR)</label>
+<span class="text-tertiary font-label-md text-label-md flex items-center gap-1 bg-tertiary-fixed/40 px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-[16px]">percent</span>
+                100% Tax Exemption
+              </span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-sm">
+<button class="amount-chip min-h-[64px] p-space-xs rounded-2xl bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-all flex flex-col items-center justify-center active-chip ring-2 ring-primary border border-transparent shadow-sm" onclick="window.setOneTimeAmount(1000)" type="button">
+<span class="font-headline-sm text-headline-sm">₹1,000</span>
+<span class="font-label-md text-label-md text-on-surface-variant text-[12px]">1 Mo Medicine</span>
+</button>
+<button class="amount-chip min-h-[64px] p-space-xs rounded-2xl bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-all flex flex-col items-center justify-center border border-transparent shadow-sm" onclick="window.setOneTimeAmount(2500)" type="button">
+<span class="font-headline-sm text-headline-sm">₹2,500</span>
+<span class="font-label-md text-label-md text-on-surface-variant text-[12px]">1 Eye Surgery</span>
+</button>
+<button class="amount-chip min-h-[64px] p-space-xs rounded-2xl bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-all flex flex-col items-center justify-center border border-transparent shadow-sm" onclick="window.setOneTimeAmount(5000)" type="button">
+<span class="font-headline-sm text-headline-sm">₹5,000</span>
+<span class="font-label-md text-label-md text-on-surface-variant text-[12px]">3 Mo Sustenance</span>
+</button>
+<button class="amount-chip min-h-[64px] p-space-xs rounded-2xl bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-all flex flex-col items-center justify-center border border-transparent shadow-sm" onclick="window.setOneTimeAmount(10000)" type="button">
+<span class="font-headline-sm text-headline-sm">₹10,000</span>
+<span class="font-label-md text-label-md text-on-surface-variant text-[12px]">Hamlet Clinic</span>
+</button>
+</div>
+</div>
+<!-- Custom Amount Input -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-space-xs" for="custom-onetime-amount">Or Enter Custom Amount (₹)</label>
+<div class="relative">
+<span class="absolute left-space-md top-1/2 -translate-y-1/2 font-headline-sm text-headline-sm text-on-surface-variant">₹</span>
+<input class="w-full min-h-[56px] pl-12 pr-space-md rounded-2xl bg-surface-container-low text-on-surface font-headline-sm text-headline-sm focus:outline-none focus:ring-2 focus:ring-primary border-none shadow-inner" id="custom-onetime-amount" min="100" placeholder="Enter amount" type="number" value="1000"/>
+</div>
+</div>
+<!-- Donor Details Form -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-space-xs">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-space-xs" for="donor-name">Full Name *</label>
+<input class="w-full min-h-[56px] px-space-md rounded-2xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary border-none shadow-inner" id="donor-name" placeholder="e.g. Ramesh Chandra Sharma" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-space-xs" for="donor-email">Email Address (For Tax Receipt) *</label>
+<input class="w-full min-h-[56px] px-space-md rounded-2xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary border-none shadow-inner" id="donor-email" placeholder="ramesh.sharma@example.com" required="" type="email"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-space-xs" for="donor-phone">Mobile Number (+91) *</label>
+<input class="w-full min-h-[56px] px-space-md rounded-2xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary border-none shadow-inner" id="donor-phone" pattern="[0-9]{10}" placeholder="9876543210" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-space-xs" for="donor-pan">PAN Card (Mandatory for 80G Certificate) *</label>
+<input class="w-full min-h-[56px] px-space-md rounded-2xl bg-surface-container-low text-on-surface uppercase font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary border-none shadow-inner" id="donor-pan" maxlength="10" placeholder="ABCDE1234F" required="" type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-space-xs pt-space-xs text-on-surface-variant font-label-md text-label-md bg-tertiary-fixed/20 p-3 rounded-2xl">
+<span class="material-symbols-outlined text-tertiary">check_circle</span>
+<span>Tax exemption 80G receipt will be generated and dispatched automatically via SMS and Email.</span>
+</div>
+<!-- Submit CTA -->
+<button class="w-full min-h-[58px] rounded-full bg-primary text-on-primary font-headline-sm text-headline-sm shadow-lg shadow-primary/25 hover:bg-primary-container hover:shadow-xl transition-all flex items-center justify-center gap-space-xs" type="submit">
+<span>Proceed to Secure Payment →</span>
+</button>
+</form>
+</div>
+</div>
+<!-- Organic Wave Divider: Section 3 -> Section 4 -->
+<div class="wave-divider pt-12 text-secondary-container/20">
+<svg preserveaspectratio="none" viewbox="0 0 1440 84" xmlns="http://www.w3.org/2000/svg">
+<path d="M0,50 C400,10 680,82 1080,30 C1240,10 1360,40 1440,56 L1440,84 L0,84 Z" fill="currentColor"></path>
+</svg>
+</div>
+</section>
+<!-- SECTION 4: Monthly Donation (Guardian Pledge) -->
+<section class="py-space-xl bg-gradient-to-b from-secondary-container/20 via-surface-container-low/70 to-surface scroll-mt-24 relative" id="monthly-donation">
+<div class="max-w-7xl mx-auto px-margin relative z-10">
+<div class="max-w-4xl mx-auto p-space-lg md:p-space-xl rounded-4xl bg-surface-container-lowest/90 backdrop-blur-md shadow-xl border border-secondary-container/40 relative overflow-hidden">
+<!-- Floating highlight badge -->
+<div class="flex items-center justify-between flex-wrap gap-space-xs mb-space-md">
+<span class="px-space-md py-1.5 rounded-full bg-secondary-container text-on-secondary-fixed font-bold font-label-md text-label-md inline-flex items-center gap-space-xs shadow-sm">
+<span class="material-symbols-outlined text-[16px]">stars</span>
+<span>HIGH IMPACT INITIATIVE</span>
+</span>
+<span class="text-on-surface-variant font-label-md text-label-md bg-surface-container-low px-3 py-1 rounded-full">Cancel or modify anytime with 1 click</span>
+</div>
+<div class="space-y-space-xs mb-space-lg">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Become an Elder Guardian: Monthly Sustenance</h2>
+<p class="font-body-xl text-body-xl text-on-surface-variant leading-relaxed">
+            A predictable monthly gift allows us to never turn away an abandoned senior seeking daily shelter, dialysis, or chronic medication.
+          </p>
+</div>
+<form class="space-y-space-md" id="monthly-pledge-form" onsubmit="event.preventDefault(); window.handleMonthlyDonation();">
+<!-- Monthly Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<label class="monthly-plan cursor-pointer p-space-md rounded-3xl bg-surface-container-low/60 flex items-start gap-space-md shadow-sm hover:shadow-md transition-all ring-2 ring-primary border border-surface-container">
+<input checked="" class="mt-1 w-6 h-6 text-primary focus:ring-primary" name="monthly_plan" type="radio" value="500"/>
+<div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-primary">₹500</span>
+<span class="font-label-md text-label-md text-on-surface-variant">/ month</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface mt-1">Sponsor Daily Meals</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Hot nutritious daily lunches and breakfast rations for an abandoned elder widow.</p>
+</div>
+</label>
+<label class="monthly-plan cursor-pointer p-space-md rounded-3xl bg-surface-container-low/60 flex items-start gap-space-md shadow-sm hover:shadow-md transition-all border border-surface-container">
+<input class="mt-1 w-6 h-6 text-primary focus:ring-primary" name="monthly_plan" type="radio" value="1200"/>
+<div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-primary">₹1,200</span>
+<span class="font-label-md text-label-md text-on-surface-variant">/ month</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface mt-1">Full Healthcare Package</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Doorstep doctor visits, diagnostic tests, and diabetes/hypertension prescriptions.</p>
+</div>
+</label>
+<label class="monthly-plan cursor-pointer p-space-md rounded-3xl bg-surface-container-low/60 flex items-start gap-space-md shadow-sm hover:shadow-md transition-all border border-surface-container">
+<input class="mt-1 w-6 h-6 text-primary focus:ring-primary" name="monthly_plan" type="radio" value="2500"/>
+<div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-primary">₹2,500</span>
+<span class="font-label-md text-label-md text-on-surface-variant">/ month</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface mt-1">Senior Home &amp; Palliative Care</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Clean bed shelter, 24/7 nursing supervision, and physical therapy rehabilitation.</p>
+</div>
+</label>
+<label class="monthly-plan cursor-pointer p-space-md rounded-3xl bg-surface-container-low/60 flex items-start gap-space-md shadow-sm hover:shadow-md transition-all border border-surface-container">
+<input class="mt-1 w-6 h-6 text-primary focus:ring-primary" name="monthly_plan" type="radio" value="5000"/>
+<div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-primary">₹5,000</span>
+<span class="font-label-md text-label-md text-on-surface-variant">/ month</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface mt-1">Hamlet Guardian Partner</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Full operational subsidy for an entire rural village elder group and dispensary visit.</p>
+</div>
+</label>
+</div>
+<!-- Monthly Recurring Form Inputs -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-space-xs">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-space-xs" for="monthly-name">Guardian Name *</label>
+<input class="w-full min-h-[56px] px-space-md rounded-2xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary border-none shadow-inner" id="monthly-name" placeholder="e.g. Ananya Sen" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-space-xs" for="monthly-email">Email Address *</label>
+<input class="w-full min-h-[56px] px-space-md rounded-2xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary border-none shadow-inner" id="monthly-email" placeholder="ananya.sen@example.com" required="" type="email"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-space-xs" for="monthly-phone">Mobile Number (+91) *</label>
+<input class="w-full min-h-[56px] px-space-md rounded-2xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary border-none shadow-inner" id="monthly-phone" pattern="[0-9]{10}" placeholder="9812345678" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-space-xs" for="monthly-pan">PAN Card Number *</label>
+<input class="w-full min-h-[56px] px-space-md rounded-2xl bg-surface-container-low text-on-surface uppercase font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary border-none shadow-inner" id="monthly-pan" maxlength="10" placeholder="ABCDE1234F" required="" type="text"/>
+</div>
+</div>
+<div class="p-space-md rounded-2xl bg-surface-container-low text-on-surface-variant font-label-md text-label-md flex items-center gap-space-sm border border-surface-container">
+<span class="material-symbols-outlined text-secondary">autorenew</span>
+<span>Recurring auto-debit supported via UPI Autopay, Debit/Credit Card, and e-NACH NetBanking. Consolidated annual Form 10BE issued in May.</span>
+</div>
+<button class="w-full min-h-[58px] rounded-full bg-secondary-container text-on-secondary-fixed font-headline-sm text-headline-sm shadow-lg shadow-secondary-container/30 hover:bg-secondary-fixed-dim hover:shadow-xl transition-all flex items-center justify-center gap-space-xs" type="submit">
+<span class="material-symbols-outlined">favorite</span>
+<span>Start Monthly Guardian Pledge →</span>
+</button>
+</form>
+</div>
+</div>
+<!-- Organic Wave Divider: Section 4 -> Section 5 -->
+<div class="wave-divider pt-12 text-surface">
+<svg preserveaspectratio="none" viewbox="0 0 1440 84" xmlns="http://www.w3.org/2000/svg">
+<path d="M0,32 C300,74 540,16 900,52 C1180,82 1340,30 1440,48 L1440,84 L0,84 Z" fill="currentColor"></path>
+</svg>
+</div>
+</section>
+<!-- SECTION 5: Secure Donation Process & Assistance -->
+<section class="py-space-xl bg-[#FFFDF7] scroll-mt-24 relative" id="secure-donation-process">
+<div class="max-w-7xl mx-auto px-margin relative z-10">
+<div class="max-w-3xl mx-auto text-center mb-space-xl">
+<div class="inline-flex items-center gap-space-xs text-tertiary font-label-md text-label-md mb-space-xs bg-tertiary-fixed/50 px-3.5 py-1 rounded-full">
+<span class="material-symbols-outlined text-label-md">security</span>
+<span>SECURITY &amp; COMPLIANCE</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Safe, Transparent &amp; Fully Audited Giving</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-space-xs">
+          Strict fiscal accountability protocols governed under the Societies Registration Act and the Ministry of Corporate Affairs.
+        </p>
+</div>
+<!-- 4-Step Visual Roadmap -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-space-xl">
+<div class="p-space-md rounded-3xl bg-surface-container-low space-y-space-xs border border-surface-container hover:shadow-md transition-shadow">
+<div class="w-10 h-10 rounded-full bg-primary/10 text-primary font-bold flex items-center justify-center">1</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface pt-1">Select Amount</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Choose your frequency and targeted impact program with clear cost equivalencies.</p>
+</div>
+<div class="p-space-md rounded-3xl bg-surface-container-low space-y-space-xs border border-surface-container hover:shadow-md transition-shadow">
+<div class="w-10 h-10 rounded-full bg-secondary-container/30 text-secondary font-bold flex items-center justify-center">2</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface pt-1">Encrypted Transfer</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Process through RBI-authorized payment gateways with 256-bit encryption and zero card storage.</p>
+</div>
+<div class="p-space-md rounded-3xl bg-surface-container-low space-y-space-xs border border-surface-container hover:shadow-md transition-shadow">
+<div class="w-10 h-10 rounded-full bg-tertiary/10 text-tertiary font-bold flex items-center justify-center">3</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface pt-1">Instant 80G Receipt</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Automated PDF tax exemption certificate emailed within 2 minutes of payment confirmation.</p>
+</div>
+<div class="p-space-md rounded-3xl bg-surface-container-low space-y-space-xs border border-surface-container hover:shadow-md transition-shadow">
+<div class="w-10 h-10 rounded-full bg-primary/10 text-primary font-bold flex items-center justify-center">4</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface pt-1">Audited Reporting</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Quarterly photo updates and transparent balance sheets dispatched directly to donors.</p>
+</div>
+</div>
+<!-- Accepted Payment Badges & Bank Info -->
+<div class="p-space-lg rounded-3xl bg-surface-container-lowest shadow-sm mb-space-xl border border-surface-container">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">Accepted Payment Methods &amp; Gateways</h3>
+<div class="flex flex-wrap items-center gap-space-md text-on-surface-variant font-label-md text-label-md">
+<span class="px-space-md py-2.5 rounded-full bg-surface-container flex items-center gap-space-xs border border-surface-container-high">
+<span class="material-symbols-outlined text-primary">qr_code_2</span>
+<span>UPI (GPay / PhonePe / Paytm)</span>
+</span>
+<span class="px-space-md py-2.5 rounded-full bg-surface-container flex items-center gap-space-xs border border-surface-container-high">
+<span class="material-symbols-outlined text-primary">credit_card</span>
+<span>Credit &amp; Debit Cards (Visa / Mastercard / RuPay)</span>
+</span>
+<span class="px-space-md py-2.5 rounded-full bg-surface-container flex items-center gap-space-xs border border-surface-container-high">
+<span class="material-symbols-outlined text-primary">account_balance</span>
+<span>NetBanking (50+ Indian Banks)</span>
+</span>
+<span class="px-space-md py-2.5 rounded-full bg-surface-container flex items-center gap-space-xs border border-surface-container-high">
+<span class="material-symbols-outlined text-primary">currency_exchange</span>
+<span>NEFT / RTGS Wire Transfer</span>
+</span>
+</div>
+</div>
+<!-- FAQ Accordion & Donor Support Helpline -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<div class="lg:col-span-7 space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Frequently Asked Questions</h3>
+<details class="group p-space-md rounded-2xl bg-surface-container-low transition-all border border-surface-container">
+<summary class="font-headline-sm text-headline-sm text-on-surface cursor-pointer flex justify-between items-center list-none">
+<span>When and how will I receive my 80G Tax Exemption Certificate?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs leading-relaxed">
+              Your 80G tax exemption receipt is generated automatically and emailed to your registered address within 2 minutes of payment confirmation. HelpAge India also uploads donation summaries directly to the Income Tax Department to reflect on your Form 26AS/AIS.
+            </p>
+</details>
+<details class="group p-space-md rounded-2xl bg-surface-container-low transition-all border border-surface-container">
+<summary class="font-headline-sm text-headline-sm text-on-surface cursor-pointer flex justify-between items-center list-none">
+<span>Can foreign passport holders and NRIs donate?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs leading-relaxed">
+              Yes, HelpAge India is registered under the Foreign Contribution Regulation Act (FCRA 2010). Simply switch the toggle to "Foreign / NRI Contribution" on our terminal to route through our designated SBI New Delhi Main Branch FCRA gateway.
+            </p>
+</details>
+<details class="group p-space-md rounded-2xl bg-surface-container-low transition-all border border-surface-container">
+<summary class="font-headline-sm text-headline-sm text-on-surface cursor-pointer flex justify-between items-center list-none">
+<span>How do I cancel or pause my monthly recurring donation?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs leading-relaxed">
+              You retain total control. You can cancel, modify the amount, or pause anytime via your donor portal dashboard or by dropping an email with your donor ID to donor.care@helpageindia.org. No lock-in period.
+            </p>
+</details>
+</div>
+<!-- Donor Support Helpline Card -->
+<div class="lg:col-span-5 p-space-lg rounded-3xl bg-surface-container-high space-y-space-md flex flex-col justify-between border border-surface-container-highest shadow-sm">
+<div class="space-y-space-xs">
+<span class="material-symbols-outlined text-primary text-headline-lg">contact_support</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Need Payment Assistance?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Our donor relations desk is here to help with bank receipts, CSR matching, and corporate partnership formalities.
+            </p>
+</div>
+<div class="space-y-space-xs">
+<div class="p-space-sm rounded-2xl bg-surface-container-lowest shadow-sm">
+<p class="font-label-md text-label-md text-on-surface-variant">Toll-Free Helpline</p>
+<a class="font-headline-sm text-headline-sm text-primary hover:underline" href="tel:18001801253">1800-180-1253</a>
+</div>
+<div class="p-space-sm rounded-2xl bg-surface-container-lowest shadow-sm">
+<p class="font-label-md text-label-md text-on-surface-variant">Email Donor Desk</p>
+<a class="font-headline-sm text-headline-sm text-primary hover:underline" href="mailto:donor.care@helpageindia.org">donor.care@helpageindia.org</a>
+</div>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant">Mon – Sat: 9:30 AM to 6:00 PM IST</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CLOSING IMPACT CALL-TO-ACTION -->
+<section class="py-space-xl bg-secondary-container text-on-secondary-fixed relative overflow-hidden">
+<div class="max-w-7xl mx-auto px-margin text-center space-y-space-md relative z-10">
+<h2 class="font-headline-lg text-headline-lg tracking-tight">
+        Stand Beside India's Elders Today.
+      </h2>
+<p class="font-body-xl text-body-xl max-w-2xl mx-auto opacity-90 leading-relaxed">
+        Every single rupee restores dignity, eyesight, warm shelter, and hope for an elder who spent a lifetime caring for us.
+      </p>
+<div class="flex flex-wrap items-center justify-center gap-space-md pt-space-xs">
+<a class="min-h-[54px] px-space-xl rounded-full bg-primary text-on-primary font-headline-sm text-headline-sm flex items-center gap-space-xs shadow-lg shadow-primary/30 hover:bg-primary-container transition-all" href="#one-time-donation">
+<span class="material-symbols-outlined">volunteer_activism</span>
+<span>Donate Online Now</span>
+</a>
+<a class="min-h-[54px] px-space-lg rounded-full bg-surface-container-lowest text-primary font-headline-sm text-headline-sm flex items-center gap-space-xs shadow-md hover:bg-surface-container-low transition-all" href="tel:18001801253">
+<span class="material-symbols-outlined">call</span>
+<span>Call 1800-180-1253</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Transaction Preview Modal -->
+<div class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden items-center justify-center p-space-md" id="payment-modal">
+<div class="bg-surface-container-lowest max-w-md w-full rounded-4xl p-space-lg shadow-2xl space-y-space-md text-on-surface border border-surface-container">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs text-primary">
+<span class="material-symbols-outlined text-headline-sm">check_circle</span>
+<span class="font-headline-sm text-headline-sm">Donation Summary</span>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-on-surface" onclick="window.closeModal()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="p-space-md rounded-3xl bg-surface-container-low space-y-space-xs font-body-md text-body-md border border-surface-container">
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Frequency:</span>
+<span class="font-bold" id="modal-freq">One-Time Contribution</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Allocated Cause:</span>
+<span class="font-bold text-right text-primary truncate max-w-[200px]" id="modal-cause">Mobile Healthcare</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Donor:</span>
+<span class="font-bold" id="modal-donor">Ramesh Sharma</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">80G PAN:</span>
+<span class="font-bold" id="modal-pan">ABCDE1234F</span>
+</div>
+<div class="pt-space-xs border-t border-surface-container-highest flex justify-between items-baseline">
+<span class="font-headline-sm text-headline-sm text-on-surface">Total Payable:</span>
+<span class="font-headline-lg text-headline-lg text-primary" id="modal-amount">₹1,000</span>
+</div>
+</div>
+<div class="text-center font-label-md text-label-md text-on-surface-variant">
+        Proceeding to RBI-certified 256-Bit SSL Bank Payment Gateway.
+      </div>
+<button class="w-full min-h-[56px] rounded-full bg-primary text-on-primary font-headline-sm text-headline-sm shadow-md hover:bg-primary-container transition-all" onclick="window.confirmDonation()" type="button">
+        Confirm &amp; Proceed to Payment Gateway →
+      </button>
+</div>
+</div>
+</div>
+<script>
+  // Interactive State Management
+  window.selectedCauseId = 'mhu';
+  window.selectedAmount = 1000;
+  window.citizenship = 'INR';
+
+  // Cause Selection handler
+  document.querySelectorAll('.cause-card').forEach(card => {
+    card.addEventListener('click', () => {
+      document.querySelectorAll('.cause-card').forEach(c => {
+        c.classList.remove('active-cause', 'ring-2', 'ring-primary');
+      });
+      card.classList.add('active-cause', 'ring-2', 'ring-primary');
+      
+      const causeId = card.getAttribute('data-cause-id');
+      const causeTitle = card.getAttribute('data-cause-title');
+      window.selectedCauseId = causeId;
+
+      document.getElementById('selected-cause-name').textContent = causeTitle;
+      const select = document.getElementById('donation-cause-select');
+      if (select) select.value = causeId;
+    });
+  });
+
+  // Chip amount setter
+  window.setOneTimeAmount = function(amt) {
+    window.selectedAmount = amt;
+    document.getElementById('custom-onetime-amount').value = amt;
+    document.querySelectorAll('.amount-chip').forEach(btn => {
+      btn.classList.remove('active-chip', 'ring-2', 'ring-primary');
+    });
+    event.currentTarget.classList.add('active-chip', 'ring-2', 'ring-primary');
+  };
+
+  // Custom amount input listener
+  document.getElementById('custom-onetime-amount').addEventListener('input', (e) => {
+    window.selectedAmount = e.target.value;
+    document.querySelectorAll('.amount-chip').forEach(btn => {
+      btn.classList.remove('active-chip', 'ring-2', 'ring-primary');
+    });
+  });
+
+  // Citizenship setter
+  window.setCitizenship = function(type) {
+    window.citizenship = type;
+    const btnInr = document.getElementById('btn-citizen-inr');
+    const btnFcra = document.getElementById('btn-citizen-fcra');
+    if (type === 'INR') {
+      btnInr.className = 'min-h-[50px] rounded-full font-label-md text-label-md font-bold bg-primary text-on-primary shadow-sm transition-all';
+      btnFcra.className = 'min-h-[50px] rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all';
+    } else {
+      btnFcra.className = 'min-h-[50px] rounded-full font-label-md text-label-md font-bold bg-primary text-on-primary shadow-sm transition-all';
+      btnInr.className = 'min-h-[50px] rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all';
+    }
+  };
+
+  // Monthly plan radio indicator
+  document.querySelectorAll('input[name="monthly_plan"]').forEach(radio => {
+    radio.addEventListener('change', (e) => {
+      document.querySelectorAll('.monthly-plan').forEach(plan => {
+        plan.classList.remove('ring-2', 'ring-primary');
+      });
+      e.target.closest('.monthly-plan').classList.add('ring-2', 'ring-primary');
+    });
+  });
+
+  // Form submit handles
+  window.handleOneTimeDonation = function() {
+    const name = document.getElementById('donor-name').value;
+    const pan = document.getElementById('donor-pan').value;
+    const amount = document.getElementById('custom-onetime-amount').value || 1000;
+    const causeText = document.getElementById('donation-cause-select').selectedOptions[0].text;
+
+    document.getElementById('modal-freq').textContent = 'One-Time Donation';
+    document.getElementById('modal-cause').textContent = causeText;
+    document.getElementById('modal-donor').textContent = name;
+    document.getElementById('modal-pan').textContent = pan.toUpperCase();
+    document.getElementById('modal-amount').textContent = '₹' + Number(amount).toLocaleString('en-IN');
+
+    const modal = document.getElementById('payment-modal');
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+  };
+
+  window.handleMonthlyDonation = function() {
+    const name = document.getElementById('monthly-name').value;
+    const pan = document.getElementById('monthly-pan').value;
+    const selectedRadio = document.querySelector('input[name="monthly_plan"]:checked');
+    const amount = selectedRadio ? selectedRadio.value : 500;
+
+    document.getElementById('modal-freq').textContent = 'Monthly Guardian Pledge';
+    document.getElementById('modal-cause').textContent = 'Elder Sustenance & Care';
+    document.getElementById('modal-donor').textContent = name;
+    document.getElementById('modal-pan').textContent = pan.toUpperCase();
+    document.getElementById('modal-amount').textContent = '₹' + Number(amount).toLocaleString('en-IN') + ' / mo';
+
+    const modal = document.getElementById('payment-modal');
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+  };
+
+  window.closeModal = function() {
+    const modal = document.getElementById('payment-modal');
+    modal.classList.add('hidden');
+    modal.classList.remove('flex');
+  };
+
+  window.confirmDonation = function() {
+    alert('Thank you for standing beside India\'s elders! Redirecting securely to bank authentication gateway...');
+    window.closeModal();
+  };
+
+  // Sub-navigation active scroll tracking
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.subnav-link');
+
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 140;
+      if (window.scrollY >= sectionTop) {
+        current = section.getAttribute('id');
+      }
+    });
+
+    navLinks.forEach(link => {
+      link.classList.remove('bg-primary', 'text-on-primary');
+      if (link.getAttribute('href') === '#' + current) {
+        link.classList.add('bg-primary', 'text-on-primary');
+      }
+    });
+  });
+
+  // Cursor-Reactive Smooth Ambient Gradient Engine
+  (function initAmbientGlow() {
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const glowEl = document.getElementById('ambient-glow');
+    if (!glowEl || prefersReducedMotion) return;
+
+    let targetX = 0;
+    let targetY = 0;
+    let currentX = 0;
+    let currentY = 0;
+    let isTracking = false;
+
+    window.addEventListener('mousemove', (e) => {
+      // Calculate normalized offset from viewport center (-35px to 35px)
+      const xPercent = (e.clientX / window.innerWidth) - 0.5;
+      const yPercent = (e.clientY / window.innerHeight) - 0.5;
+      targetX = xPercent * 90;
+      targetY = yPercent * 90;
+
+      if (!isTracking) {
+        isTracking = true;
+        requestAnimationFrame(updateGlowPosition);
+      }
+    }, { passive: true });
+
+    function updateGlowPosition() {
+      // Smooth linear interpolation (lerp)
+      currentX += (targetX - currentX) * 0.06;
+      currentY += (targetY - currentY) * 0.06;
+
+      glowEl.style.transform = `translate3d(${currentX.toFixed(2)}px, ${currentY.toFixed(2)}px, 0)`;
+
+      if (Math.abs(targetX - currentX) > 0.1 || Math.abs(targetY - currentY) > 0.1) {
+        requestAnimationFrame(updateGlowPosition);
+      } else {
+        isTracking = false;
+      }
+    }
+  })();
+</script></main><footer class="site-footer">
+<div class="footer-inner">
+<div class="footer-brand"><a href="index.html">HelpAge India</a><p>Working towards a society where every older person can live with dignity, care and belonging.</p><strong>National Elder Helpline</strong><a class="helpline" href="tel:18001801253">1800-180-1253</a></div>
+<div><h3>About</h3><a href="about.html">Our story</a><a href="transparency.html">Reports &amp; accountability</a><a href="contact.html">Contact us</a></div>
+<div><h3>Our work</h3><a href="what-we-do.html">All programmes</a><a href="healthcare.html">Healthcare</a><a href="agecare.html">Agecare</a></div>
+<div><h3>Explore impact</h3><a href="impact.html">Impact at a glance</a><a href="stories.html">Real stories</a><a href="blog.html">Stories &amp; perspectives</a></div>
+<div><h3>Take part</h3><a href="get-involved.html">Get involved</a><a href="donate.html">Donate</a><a href="contact.html">Get support</a></div>
+</div>
+<div class="footer-bottom"><span>© HelpAge India. Website redesign concept.</span><a href="transparency.html">Transparency &amp; disclosures</a></div>
+</footer>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+ const btn=document.querySelector('.mobile-menu-btn');
+ const nav=document.querySelector('#primary-nav');
+ if(btn&&nav){btn.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));btn.innerHTML=open?'✕ <span class="sr-only">Close menu</span>':'☰ <span class="sr-only">Open menu</span>';});}
+ // Keep all local page links working when opened from a nested folder.
+ document.querySelectorAll('a[href^="#"]').forEach(a=>{
+   const href=a.getAttribute('href');
+   if(href==='#') {
+     const label=(a.innerText||a.getAttribute('aria-label')||'').toLowerCase();
+     let target='index.html';
+     if(/donat|contribut|give/.test(label)) target='donate.html';
+     else if(/health|medical|vision|clinic/.test(label)) target='healthcare.html';
+     else if(/agecare|shelter|gran|elder care/.test(label)) target='agecare.html';
+     else if(/impact|outcome/.test(label)) target='impact.html';
+     else if(/story|read more|journey/.test(label)) target='stories.html';
+     else if(/involv|volunteer/.test(label)) target='get-involved.html';
+     else if(/contact|support|helpline/.test(label)) target='contact.html';
+     else if(/about|history|mission/.test(label)) target='about.html';
+     else if(/transparen|report|audit/.test(label)) target='transparency.html';
+     else if(/what we do|programme|program/.test(label)) target='what-we-do.html';
+     a.setAttribute('href',target);
+   }
+ });
+});
+</script></body></html>

@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>
+@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}
+::-webkit-scrollbar{display:none;}
+@media (prefers-reduced-motion: reduce) {
+  #ambient-gradient-mesh {
+    background: radial-gradient(circle 600px at 50% 20%, rgba(245, 158, 11, 0.12), transparent 70%),
+                radial-gradient(circle 500px at 80% 60%, rgba(200, 90, 23, 0.08), transparent 70%) !important;
+  }
+}
+</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "outline": "#8c7166",
+        "on-primary": "#ffffff",
+        "on-tertiary": "#ffffff",
+        "on-secondary": "#ffffff",
+        "on-primary-fixed": "#351000",
+        "surface-container-highest": "#f0ebe1",
+        "surface-tint": "#c85a17",
+        "surface-variant": "#f4ede2",
+        "on-surface-variant": "#6b584d",
+        "tertiary-fixed-dim": "#fde0b2",
+        "inverse-on-surface": "#fdfaf3",
+        "secondary": "#d97706",
+        "secondary-fixed-dim": "#fcd34d",
+        "on-error-container": "#93000a",
+        "inverse-surface": "#1e1a17",
+        "on-surface": "#231812",
+        "surface-container-low": "#faf5ec",
+        "on-secondary-container": "#451a03",
+        "on-primary-container": "#fffdfa",
+        "error-container": "#ffdad6",
+        "tertiary-container": "#7c2d12",
+        "primary-fixed-dim": "#fde68a",
+        "surface-bright": "#fffdfa",
+        "surface-container-lowest": "#ffffff",
+        "on-tertiary-container": "#fffbeb",
+        "surface-container": "#f6f0e4",
+        "secondary-container": "#fef3c7",
+        "surface": "#fffdf7",
+        "on-secondary-fixed": "#3b1e00",
+        "surface-container-high": "#ede5d6",
+        "on-tertiary-fixed": "#271202",
+        "tertiary": "#c85a17",
+        "primary-container": "#d97706",
+        "primary": "#c85a17",
+        "primary-fixed": "#fef08a",
+        "on-error": "#ffffff",
+        "inverse-primary": "#f59e0b",
+        "on-secondary-fixed-variant": "#78350f",
+        "on-primary-fixed-variant": "#7c2e00",
+        "surface-dim": "#e8e0ce",
+        "tertiary-fixed": "#fed7aa",
+        "error": "#ba1a1a",
+        "outline-variant": "#f3e8d8",
+        "on-background": "#231812",
+        "secondary-fixed": "#fef3c7",
+        "background": "#fffdf7",
+        "on-tertiary-fixed-variant": "#431407"
+      },
+      borderRadius: {
+        "DEFAULT": "0.25rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "2xl": "1rem",
+        "3xl": "1.5rem",
+        "full": "9999px"
+      },
+      spacing: {
+        "gutter": "1.5rem",
+        "margin": "3rem",
+        "space-xs": "0.5rem",
+        "margin-mobile": "1.25rem",
+        "space-xl": "3.5rem",
+        "space-sm": "0.75rem",
+        "space-md": "1.25rem",
+        "space-lg": "2rem",
+        "gutter-mobile": "1rem"
+      },
+      fontFamily: {
+        "headline-md": ["Plus Jakarta Sans", "sans-serif"],
+        "label-md": ["Plus Jakarta Sans", "sans-serif"],
+        "headline-lg-mobile": ["Plus Jakarta Sans", "sans-serif"],
+        "headline-lg": ["Plus Jakarta Sans", "sans-serif"],
+        "display-mobile": ["Plus Jakarta Sans", "sans-serif"],
+        "headline-sm": ["Plus Jakarta Sans", "sans-serif"],
+        "body-md": ["Plus Jakarta Sans", "sans-serif"],
+        "label-lg": ["Plus Jakarta Sans", "sans-serif"],
+        "body-xl": ["Plus Jakarta Sans", "sans-serif"],
+        "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+        "display": ["Plus Jakarta Sans", "sans-serif"]
+      },
+      fontSize: {
+        "headline-md": ["28px", { "lineHeight": "38px", "fontWeight": "700" }],
+        "label-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+        "headline-lg-mobile": ["28px", { "lineHeight": "38px", "fontWeight": "700" }],
+        "headline-lg": ["36px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+        "display-mobile": ["34px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "800" }],
+        "headline-sm": ["24px", { "lineHeight": "34px", "fontWeight": "600" }],
+        "body-md": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+        "label-lg": ["18px", { "lineHeight": "26px", "letterSpacing": "0.01em", "fontWeight": "700" }],
+        "body-xl": ["22px", { "lineHeight": "34px", "fontWeight": "400" }],
+        "body-lg": ["20px", { "lineHeight": "32px", "fontWeight": "400" }],
+        "display": ["48px", { "lineHeight": "60px", "letterSpacing": "-0.02em", "fontWeight": "800" }]
+      }
+    }
+  }
+};
+</script><title>Get Involved | HelpAge India</title><style>
+:root{--site-cream:#FAF7EF;--site-ivory:#FFFDF8;--site-terracotta:#D98550;--site-gold:#E9B949;--site-earth:#70513D;--site-ink:#34312E;--site-beige:#EFE5D5}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+.site-header{position:sticky;top:0;z-index:1000;background:rgba(250,247,239,.96);backdrop-filter:blur(16px);border-bottom:1px solid rgba(112,81,61,.15);box-shadow:0 4px 18px rgba(52,49,46,.04)}
+.site-nav-wrap{max-width:1320px;margin:auto;padding:0 28px;min-height:78px;display:flex;align-items:center;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none!important;color:var(--site-ink)!important;flex-shrink:0}
+.brand-mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--site-terracotta);color:white;font-size:22px}
+.brand strong{display:block;font-size:21px;line-height:1.05;font-weight:900;letter-spacing:-.04em}
+.brand small{display:block;font-size:9px;letter-spacing:.15em;font-weight:800;color:var(--site-earth);margin-top:4px}
+.primary-nav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,1.5vw,25px);margin-left:auto}
+.primary-nav>a,.nav-parent{font-size:14px;font-weight:700;color:#34312E;text-decoration:none!important;white-space:nowrap;padding:28px 0;display:inline-flex;align-items:center;gap:5px}
+.primary-nav a:hover,.primary-nav a:focus{color:var(--site-terracotta)!important}
+.nav-dropdown{position:relative}
+.dropdown-menu{display:none;position:absolute;top:calc(100% - 10px);left:-16px;min-width:220px;padding:9px;background:#fffdf8;border:1px solid var(--site-beige);border-radius:15px;box-shadow:0 18px 40px rgba(52,49,46,.14)}
+.dropdown-menu a{display:block;padding:10px 12px;border-radius:9px;color:#51473f;text-decoration:none;font-size:13px;font-weight:650}
+.dropdown-menu a:hover{background:#faf0df}
+.nav-dropdown:hover .dropdown-menu,.nav-dropdown:focus-within .dropdown-menu{display:block}
+.nav-donate{flex-shrink:0;background:var(--site-terracotta);color:white!important;padding:12px 23px;border-radius:999px;text-decoration:none!important;font-weight:800;font-size:14px;box-shadow:0 5px 14px rgba(217,133,80,.22)}
+.nav-donate:hover{background:#bf7043}
+.mobile-menu-btn{display:none;border:1px solid var(--site-beige);background:#fffdf8;border-radius:10px;padding:8px 12px;font-size:20px;color:var(--site-ink)}
+.site-footer{background:#26221F;color:#EFE5D5;margin-top:0;padding:54px 24px 22px}
+.footer-inner{max-width:1240px;margin:auto;display:grid;grid-template-columns:2fr repeat(4,1fr);gap:30px}
+.footer-inner h3{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:#E9B949;font-weight:900;margin:0 0 14px}
+.footer-inner>div>a:not(.helpline){display:block;color:#e7ded2;text-decoration:none;font-size:13px;margin:10px 0;opacity:.85}
+.footer-inner a:hover{color:#E9B949!important}
+.footer-brand>a{font-size:24px;font-weight:900;color:white;text-decoration:none}
+.footer-brand p{max-width:320px;color:#d3c8bb;font-size:14px;line-height:1.7;margin:13px 0 20px}
+.footer-brand strong{display:block;font-size:11px;color:#E9B949;text-transform:uppercase;letter-spacing:.1em}
+.helpline{display:inline-block;color:white;font-size:21px;font-weight:900;text-decoration:none;margin-top:5px}
+.footer-bottom{max-width:1240px;margin:36px auto 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:16px;color:#bfb4a7;font-size:12px}
+.footer-bottom a{color:#E9B949;text-decoration:none}
+main{min-height:60vh}
+img{max-width:100%}
+@media(max-width:1050px){.site-nav-wrap{gap:14px;padding:0 18px}.primary-nav{gap:12px}.primary-nav>a,.nav-parent{font-size:12px}.nav-donate{padding:10px 16px}}
+@media(max-width:820px){.site-nav-wrap{min-height:70px;flex-wrap:wrap}.mobile-menu-btn{display:block;margin-left:auto}.nav-donate{padding:10px 15px}.primary-nav{display:none;order:5;flex-basis:100%;margin:0;padding:8px 0 18px;align-items:stretch;flex-direction:column;gap:0}.primary-nav.open{display:flex}.primary-nav>a,.nav-parent{padding:11px 8px;font-size:15px}.nav-dropdown{width:100%}.dropdown-menu{display:block;position:static;box-shadow:none;border:0;border-left:2px solid var(--site-beige);border-radius:0;margin:0 0 5px 12px;padding:0 0 0 8px;min-width:0}.dropdown-menu a{padding:8px 12px}.footer-inner{grid-template-columns:repeat(2,1fr)}.footer-brand{grid-column:1/-1}}
+@media(max-width:520px){.site-nav-wrap{padding:0 12px}.brand strong{font-size:18px}.brand small{font-size:8px}.brand-mark{width:36px;height:36px}.nav-donate{font-size:12px;padding:9px 12px}.footer-inner{grid-template-columns:1fr 1fr;gap:22px}.footer-bottom{flex-direction:column}}
+</style><meta content="Get Involved — HelpAge India. Dignity, care and belonging for every elder." name="description"/></head><body class="bg-[#FFFDF7] font-body-md text-body-md text-on-surface antialiased relative selection:bg-amber-200 selection:text-amber-900">
+<!-- Interactive Cursor-Following Ambient Gradient Mesh -->
+<div aria-hidden="true" class="fixed inset-0 pointer-events-none -z-10 overflow-hidden" id="ambient-gradient-mesh" style="background: radial-gradient(650px circle at 50% 15%, rgba(245, 158, 11, 0.12), transparent 75%), radial-gradient(700px circle at 85% 45%, rgba(200, 90, 23, 0.08), transparent 70%), radial-gradient(550px circle at 15% 75%, rgba(251, 191, 36, 0.10), transparent 70%);">
+<div class="absolute w-[580px] h-[580px] rounded-full blur-[110px] pointer-events-none transition-opacity duration-700 opacity-60" id="cursor-ambient-glow" style="background: radial-gradient(circle, rgba(245, 158, 11, 0.18) 0%, rgba(200, 90, 23, 0.08) 50%, transparent 75%); transform: translate3d(-50%, -50%, 0px); left: 128.5px; top: 5829.6px;"></div>
+</div>
+<header class="site-header">
+<div class="site-nav-wrap">
+<a aria-label="HelpAge India home" class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark">♥</span>
+<span><strong>HelpAge India</strong><small>FIGHTING ELDER ISOLATION</small></span>
+</a>
+<button aria-controls="primary-nav" aria-expanded="false" class="mobile-menu-btn" type="button">☰ <span class="sr-only">Open menu</span></button>
+<nav aria-label="Main navigation" class="primary-nav" id="primary-nav">
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<div class="nav-dropdown"><a class="nav-parent" href="what-we-do.html">What we do <span>⌄</span></a>
+<div class="dropdown-menu">
+<a href="what-we-do.html">Overview</a><a href="healthcare.html">Healthcare</a><a href="agecare.html">Agecare &amp; Support</a>
+</div>
+</div>
+<div class="nav-dropdown"><a class="nav-parent" href="impact.html">Impact <span>⌄</span></a>
+<div class="dropdown-menu">
+<a href="impact.html">Impact at a Glance</a><a href="impact-stories.html">Featured Impact Stories</a><a href="stories.html">Real Stories</a><a href="blog.html">Stories &amp; Perspectives</a>
+</div>
+</div>
+<a href="get-involved.html">Get Involved</a>
+<a href="transparency.html">Transparency</a>
+<a href="contact.html">Contact</a>
+</nav>
+<a class="nav-donate" href="donate.html">Donate <span aria-hidden="true">♥</span></a>
+</div>
+</header><main class="w-full pt-20"><div class="flex flex-col w-full">
+<!-- Sticky In-Page Pill Navigation -->
+<div class="sticky top-20 z-40 w-full bg-[#FFFDF7]/90 backdrop-blur-md border-b border-amber-200/50 shadow-sm py-space-sm">
+<div class="max-w-[1440px] mx-auto px-8 lg:px-16"><nav aria-label="Get Involved Sections" class="flex items-center gap-space-sm overflow-x-auto py-1"><a class="shrink-0 px-space-md py-space-xs rounded-full bg-[#FFFDF9] text-stone-800 border border-amber-200/70 font-label-md text-label-md shadow-sm hover:bg-[#F59E0B] hover:text-white hover:border-[#F59E0B] transition-all min-h-[44px] inline-flex items-center" data-section-link="volunteer" href="#volunteer">Volunteer</a><a class="shrink-0 px-space-md py-space-xs rounded-full bg-[#FFFDF9] text-stone-800 border border-amber-200/70 font-label-md text-label-md shadow-sm hover:bg-[#F59E0B] hover:text-white hover:border-[#F59E0B] transition-all min-h-[44px] inline-flex items-center" data-section-link="fundraiser" href="#fundraiser">Fundraiser</a><a class="shrink-0 px-space-md py-space-xs rounded-full bg-[#FFFDF9] text-stone-800 border border-amber-200/70 font-label-md text-label-md shadow-sm hover:bg-[#F59E0B] hover:text-white hover:border-[#F59E0B] transition-all min-h-[44px] inline-flex items-center" data-section-link="intern-with-us" href="#intern-with-us">Intern With Us</a><a class="shrink-0 px-space-md py-space-xs rounded-full bg-[#FFFDF9] text-stone-800 border border-amber-200/70 font-label-md text-label-md shadow-sm hover:bg-[#F59E0B] hover:text-white hover:border-[#F59E0B] transition-all min-h-[44px] inline-flex items-center" data-section-link="careers" href="#careers">Career / Job Opening</a><a class="shrink-0 px-space-md py-space-xs rounded-full bg-[#FFFDF9] text-stone-800 border border-amber-200/70 font-label-md text-label-md shadow-sm hover:bg-[#F59E0B] hover:text-white hover:border-[#F59E0B] transition-all min-h-[44px] inline-flex items-center" data-section-link="partner-csr" href="#partner-csr">Partner &amp; Corporate</a><a class="shrink-0 px-space-md py-space-xs rounded-full bg-[#FFFDF9] text-stone-800 border border-amber-200/70 font-label-md text-label-md shadow-sm hover:bg-[#F59E0B] hover:text-white hover:border-[#F59E0B] transition-all min-h-[44px] inline-flex items-center" data-section-link="online-store" href="#online-store">Online Store</a></nav></div>
+</div>
+<!-- Hero Section -->
+<section class="relative w-full py-space-xl overflow-hidden">
+<div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-amber-300/20 blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-orange-400/15 blur-3xl pointer-events-none"></div>
+<div class="max-w-[1440px] mx-auto px-8 lg:px-16 grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center"><div class="lg:col-span-6 flex flex-col items-start gap-space-md"><span class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-amber-100/90 border border-amber-300/60 text-amber-950 font-label-md text-label-md uppercase tracking-wider shadow-sm"><span class="w-2.5 h-2.5 rounded-full bg-[#C85A17]"></span> NATIONWIDE ELDER MOVEMENT • GET INVOLVED</span><h1 class="font-display text-display text-stone-900 leading-tight">Find your place in <span class="relative inline-block"><span class="relative z-10 text-[#C85A17]">the change.</span><span class="absolute left-0 bottom-1 w-full h-3.5 bg-amber-300/60 rounded-full -z-0"></span></span></h1><p class="font-body-xl text-body-xl text-stone-700 max-w-xl">Volunteer, fundraise, intern, work with us, partner as a company, or support through our store to ensure every elder lives with dignity.</p><div class="flex flex-wrap items-center gap-space-md pt-space-xs"><a class="inline-flex items-center justify-center gap-space-xs bg-[#C85A17] hover:bg-[#b04d11] text-white font-label-lg text-label-lg px-space-lg py-space-sm rounded-full shadow-[0_6px_20px_rgba(200,90,23,0.32)] hover:shadow-lg transition-all min-h-[54px]" href="#volunteer"><span>Explore Ways to Help</span><span class="material-symbols-outlined text-[20px]">arrow_downward</span></a><a class="inline-flex items-center justify-center bg-[#FFFDF9] hover:bg-amber-100/70 text-amber-950 border border-amber-200/80 font-label-lg text-label-lg px-space-lg py-space-sm rounded-full shadow-sm transition-all min-h-[54px]" href="#partner-csr">Corporate Partnerships</a></div></div><div class="lg:col-span-6 relative"><div class="relative rounded-3xl p-space-sm bg-gradient-to-br from-amber-200/40 via-amber-100/50 to-orange-100/40 border border-amber-200/70 shadow-[0_18px_40px_rgba(200,120,40,0.12)]"><img alt="Volunteers participating in a HelpAge India community event" class="w-full h-[400px] lg:h-[460px] object-cover rounded-3xl shadow-sm" src="assets/images/volunteer.jpg"/><div class="absolute -bottom-5 left-6 right-6 sm:right-auto sm:w-80 bg-[#FFFDF9]/95 backdrop-blur-md rounded-2xl p-space-md border border-amber-200/80 shadow-[0_12px_32px_rgba(180,110,30,0.14)] flex items-center gap-space-sm"><div class="w-12 h-12 rounded-full bg-[#F59E0B] text-white flex items-center justify-center shrink-0 shadow-sm"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">diversity_3</span></div><div><p class="font-label-lg text-label-lg text-stone-900">45+ Years of Dignity</p><p class="font-label-md text-label-md text-stone-600">Serving elders across 25+ states</p></div></div></div></div></div>
+</section>
+<!-- Warm Wave Transition -->
+<div class="w-full overflow-hidden leading-none text-[#FAF5EC]">
+<svg aria-hidden="true" class="w-full h-12 md:h-16 fill-current" preserveaspectratio="none" viewbox="0 0 1440 72">
+<path d="M0,32 C320,80 640,0 960,36 C1200,62 1360,40 1440,24 L1440,72 L0,72 Z"></path>
+</svg>
+</div>
+<!-- SECTION 1: VOLUNTEER -->
+<section class="w-full bg-[#FAF5EC] py-space-xl scroll-mt-36" id="volunteer">
+<div class="max-w-[1440px] mx-auto px-8 lg:px-16 flex flex-col gap-space-xl"><div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center"><div class="lg:col-span-6 flex flex-col gap-space-md"><span class="inline-flex items-center self-start px-space-md py-space-xs rounded-full bg-amber-200/80 border border-amber-300 text-amber-950 font-label-md text-label-md font-semibold">01 • VOLUNTEER</span><h2 class="font-headline-lg text-headline-lg text-stone-900">Share your time, brighten an elder’s everyday life.</h2><p class="font-body-lg text-body-lg text-stone-700">Whether you are a student, working professional, or retiree, your presence combats elder isolation and builds a compassionate community.</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md pt-space-xs"><div class="bg-[#FFFDF9] rounded-3xl p-space-md border border-amber-100 shadow-[0_4px_16px_rgba(200,140,50,0.06)] hover:border-amber-200 hover:shadow-md transition-all flex flex-col gap-space-xs"><div class="w-11 h-11 rounded-full bg-amber-100 text-[#C85A17] flex items-center justify-center border border-amber-200/70"><span class="material-symbols-outlined text-[22px]">favorite</span></div><h3 class="font-label-lg text-label-lg text-stone-900">Elder Companionship</h3><p class="font-body-md text-body-md text-stone-600">Spend quality time listening, reading, and visiting seniors.</p></div><div class="bg-[#FFFDF9] rounded-3xl p-space-md border border-amber-100 shadow-[0_4px_16px_rgba(200,140,50,0.06)] hover:border-amber-200 hover:shadow-md transition-all flex flex-col gap-space-xs"><div class="w-11 h-11 rounded-full bg-amber-100 text-[#C85A17] flex items-center justify-center border border-amber-200/70"><span class="material-symbols-outlined text-[22px]">smartphone</span></div><h3 class="font-label-lg text-label-lg text-stone-900">Digital &amp; Financial Literacy</h3><p class="font-body-md text-body-md text-stone-600">Teach safe smartphone use, UPI, and online banking.</p></div><div class="bg-[#FFFDF9] rounded-3xl p-space-md border border-amber-100 shadow-[0_4px_16px_rgba(200,140,50,0.06)] hover:border-amber-200 hover:shadow-md transition-all flex flex-col gap-space-xs"><div class="w-11 h-11 rounded-full bg-amber-100 text-[#C85A17] flex items-center justify-center border border-amber-200/70"><span class="material-symbols-outlined text-[22px]">medical_services</span></div><h3 class="font-label-lg text-label-lg text-stone-900">Mobile Healthcare Support</h3><p class="font-body-md text-body-md text-stone-600">Assist medical camps and community health checkups.</p></div><div class="bg-[#FFFDF9] rounded-3xl p-space-md border border-amber-100 shadow-[0_4px_16px_rgba(200,140,50,0.06)] hover:border-amber-200 hover:shadow-md transition-all flex flex-col gap-space-xs"><div class="w-11 h-11 rounded-full bg-amber-100 text-[#C85A17] flex items-center justify-center border border-amber-200/70"><span class="material-symbols-outlined text-[22px]">school</span></div><h3 class="font-label-lg text-label-lg text-stone-900">SAVE Programme</h3><p class="font-body-md text-body-md text-stone-600">Student Action for Value Education in schools &amp; colleges.</p></div></div></div><div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-space-md items-center"><div class="rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(200,140,40,0.12)] bg-[#FFFDF9] p-2 border border-amber-200/60"><img alt="Corporate volunteers participating in a community activity" class="w-full h-80 object-cover rounded-3xl" src="assets/images/corporate-activities.jpg"/></div><div class="rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(200,140,40,0.12)] bg-[#FFFDF9] p-2 border border-amber-200/60 sm:mt-8"><img alt="Young volunteers engaging with older adults" class="w-full h-80 object-cover rounded-3xl" src="assets/images/internships-2048x1365.jpg"/></div></div></div><div class="bg-[#FFFDF9] rounded-3xl p-space-lg border border-amber-200/80 shadow-[0_6px_24px_rgba(180,120,40,0.08)] flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-lg"><div class="grid grid-cols-1 md:grid-cols-3 gap-space-md flex-1 w-full"><div class="flex items-start gap-space-sm"><span class="w-10 h-10 rounded-full bg-amber-200 text-amber-950 font-label-lg text-label-lg flex items-center justify-center shrink-0 border border-amber-300">1</span><div><p class="font-label-lg text-label-lg text-stone-900">Express Interest</p><p class="font-body-md text-body-md text-stone-600">Fill out our quick volunteer form.</p></div></div><div class="flex items-start gap-space-sm"><span class="w-10 h-10 rounded-full bg-amber-200 text-amber-950 font-label-lg text-label-lg flex items-center justify-center shrink-0 border border-amber-300">2</span><div><p class="font-label-lg text-label-lg text-stone-900">Orientation &amp; Matching</p><p class="font-body-md text-body-md text-stone-600">Get paired with local elder programmes.</p></div></div><div class="flex items-start gap-space-sm"><span class="w-10 h-10 rounded-full bg-amber-200 text-amber-950 font-label-lg text-label-lg flex items-center justify-center shrink-0 border border-amber-300">3</span><div><p class="font-label-lg text-label-lg text-stone-900">Join Field Activities</p><p class="font-body-md text-body-md text-stone-600">Begin making a tangible difference.</p></div></div></div><button class="shrink-0 inline-flex items-center justify-center gap-space-xs bg-[#C85A17] hover:bg-[#b04d11] text-white font-label-lg text-label-lg px-space-lg py-space-sm rounded-full shadow-[0_6px_20px_rgba(200,90,23,0.28)] hover:shadow-lg transition-all min-h-[54px] w-full lg:w-auto" onclick="openVolunteerModal()" type="button"><span class="material-symbols-outlined text-[20px]">volunteer_activism</span><span>Become a Volunteer</span></button></div></div>
+</section>
+<!-- Warm Wave Transition -->
+<div class="w-full overflow-hidden leading-none bg-[#FAF5EC] text-[#FFFDF7]">
+<svg aria-hidden="true" class="w-full h-12 md:h-16 fill-current" preserveaspectratio="none" viewbox="0 0 1440 72">
+<path d="M0,24 C240,68 480,10 720,40 C960,70 1200,12 1440,42 L1440,72 L0,72 Z"></path>
+</svg>
+</div>
+<!-- SECTION 2: FUNDRAISER -->
+<section class="w-full py-space-xl scroll-mt-36" id="fundraiser">
+<div class="max-w-[1440px] mx-auto px-8 lg:px-16 grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center"><div class="lg:col-span-6 order-2 lg:order-1"><div class="relative rounded-3xl overflow-hidden shadow-[0_16px_36px_rgba(180,120,40,0.16)] border border-amber-200/60"><img alt="HelpAge India team meeting and collaboration" class="w-full h-[400px] object-cover" src="assets/images/job-opening.jpg"/><div class="absolute inset-0 bg-gradient-to-t from-[#1e1a17]/90 via-[#1e1a17]/40 to-transparent flex items-end p-space-lg" style="background: linear-gradient(to top, rgba(184, 61, 22, 0.95) 0%, rgba(200, 74, 34, 0.72) 45%, rgba(30, 26, 23, 0.1) 100%);"><div class="text-[#FFFDF7]"><p class="font-label-md text-label-md uppercase tracking-wider text-amber-200 font-bold drop-shadow-sm">Community Power</p><p class="font-headline-sm text-headline-sm text-white">Every rupee raised directly supports elder care, nutrition, and healthcare.</p></div></div></div></div><div class="lg:col-span-6 order-1 lg:order-2 flex flex-col gap-space-md"><span class="inline-flex items-center self-start px-space-md py-space-xs rounded-full bg-amber-100 border border-amber-300/80 text-amber-950 font-label-md text-label-md font-semibold">02 • FUNDRAISER</span><h2 class="font-headline-lg text-headline-lg text-stone-900">Turn your milestones into <span class="text-[#C85A17]">moments of care.</span></h2><p class="font-body-lg text-body-lg text-stone-700">Rally your friends, family, or workplace to fundraise for disadvantaged elders. Start a campaign in minutes.</p><div class="flex flex-wrap gap-space-sm"><span class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-[#FAF5EC] border border-amber-200/80 text-stone-800 font-label-md text-label-md min-h-[44px]"><span class="material-symbols-outlined text-[#C85A17] text-[20px]">cake</span> Milestone &amp; Birthday Fundraisers</span><span class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-[#FAF5EC] border border-amber-200/80 text-stone-800 font-label-md text-label-md min-h-[44px]"><span class="material-symbols-outlined text-[#C85A17] text-[20px]">groups</span> Community Drives</span><span class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-[#FAF5EC] border border-amber-200/80 text-stone-800 font-label-md text-label-md min-h-[44px]"><span class="material-symbols-outlined text-[#C85A17] text-[20px]">campaign</span> Campus Campaigns</span></div><div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-xs"><div class="bg-[#FFFDF9] rounded-2xl p-space-md border border-amber-200/70 shadow-sm"><p class="font-headline-md text-headline-md text-[#C85A17]">13,00,000</p><p class="font-label-md text-label-md text-stone-600">Elders reached with primary healthcare</p></div><div class="bg-[#FFFDF9] rounded-2xl p-space-md border border-amber-200/70 shadow-sm"><p class="font-headline-md text-headline-md text-[#D97706]">35,000</p><p class="font-label-md text-label-md text-stone-600">Vision restorations supported</p></div><div class="bg-[#FFFDF9] rounded-2xl p-space-md border border-amber-200/70 shadow-sm"><p class="font-headline-md text-headline-md text-amber-700">100%</p><p class="font-label-md text-label-md text-stone-600">80G tax-exempt contributions</p></div></div><div class="pt-space-xs"><a class="inline-flex items-center justify-center gap-space-xs bg-[#C85A17] hover:bg-[#b04d11] text-white font-label-lg text-label-lg px-space-lg py-space-sm rounded-full shadow-[0_6px_20px_rgba(200,90,23,0.3)] hover:shadow-lg transition-all min-h-[54px]" href="#donate"><span class="material-symbols-outlined text-[20px]">volunteer_activism</span><span>Start Fundraising</span></a></div></div></div>
+</section>
+<!-- Warm Wave Transition -->
+<div class="w-full overflow-hidden leading-none text-[#F6F0E4]">
+<svg aria-hidden="true" class="w-full h-12 md:h-16 fill-current" preserveaspectratio="none" viewbox="0 0 1440 72">
+<path d="M0,40 C360,0 720,72 1080,28 C1260,6 1380,24 1440,36 L1440,72 L0,72 Z"></path>
+</svg>
+</div>
+<!-- SECTION 3: INTERN WITH US -->
+<section class="w-full bg-[#F6F0E4] py-space-xl scroll-mt-36" id="intern-with-us">
+<div class="max-w-[1440px] mx-auto px-8 lg:px-16 flex flex-col gap-space-lg"><div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md"><div class="flex flex-col gap-space-xs max-w-2xl"><span class="inline-flex items-center self-start px-space-md py-space-xs rounded-full bg-amber-200 border border-amber-300 text-amber-950 font-label-md text-label-md font-semibold">03 • INTERN WITH US</span><h2 class="font-headline-lg text-headline-lg text-stone-900">Learn, lead, and build impact with India’s youth.</h2><p class="font-body-lg text-body-lg text-stone-700">Hands-on internships for undergraduate and postgraduate students passionate about social change and elder dignity.</p></div><a class="shrink-0 inline-flex items-center justify-center gap-space-xs bg-[#C85A17] hover:bg-[#b04d11] text-white font-label-lg text-label-lg px-space-lg py-space-sm rounded-full shadow-[0_6px_20px_rgba(200,90,23,0.28)] hover:shadow-lg transition-all min-h-[54px]" href="https://www.helpageindia.org/" rel="noopener noreferrer" target="_blank"><span>Apply for Internship</span><span class="material-symbols-outlined text-[20px]">arrow_forward</span></a></div><div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-stretch"><div class="lg:col-span-5 rounded-3xl overflow-hidden shadow-[0_12px_32px_rgba(180,120,40,0.12)] bg-[#FFFDF9] p-2 border border-amber-200/70"><img alt="Young volunteer educator guiding an elderly Indian grandfather on a smartphone" class="w-full h-full min-h-[340px] object-cover rounded-3xl" src="assets/images/support-a-gran.jpg"/></div><div class="lg:col-span-7 flex flex-col justify-between gap-space-md"><div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md"><div class="bg-[#FFFDF9] rounded-3xl p-space-md border border-amber-100 shadow-[0_4px_16px_rgba(200,140,50,0.06)]"><h3 class="font-headline-sm text-headline-sm text-stone-900 mb-1">Social Work &amp; Gerontology</h3><p class="font-body-md text-body-md text-stone-600">Fieldwork with elder self-help groups and community care centres.</p></div><div class="bg-[#FFFDF9] rounded-3xl p-space-md border border-amber-100 shadow-[0_4px_16px_rgba(200,140,50,0.06)]"><h3 class="font-headline-sm text-headline-sm text-stone-900 mb-1">Research &amp; Advocacy</h3><p class="font-body-md text-body-md text-stone-600">Policy analysis, elder rights studies, and impact documentation.</p></div><div class="bg-[#FFFDF9] rounded-3xl p-space-md border border-amber-100 shadow-[0_4px_16px_rgba(200,140,50,0.06)]"><h3 class="font-headline-sm text-headline-sm text-stone-900 mb-1">Communications</h3><p class="font-body-md text-body-md text-stone-600">Storytelling, digital campaigns, and community outreach.</p></div><div class="bg-[#FFFDF9] rounded-3xl p-space-md border border-amber-100 shadow-[0_4px_16px_rgba(200,140,50,0.06)]"><h3 class="font-headline-sm text-headline-sm text-stone-900 mb-1">CSR &amp; Fundraising</h3><p class="font-body-md text-body-md text-stone-600">Partner coordination, donor relations, and campaign planning.</p></div></div><div class="bg-[#FFFDF9] rounded-3xl p-space-md border border-amber-200/80 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-md"><div><p class="font-label-lg text-label-lg text-stone-900">3-Step Application Process</p><p class="font-body-md text-body-md text-stone-600">1. Submit CV &amp; Statement → 2. Short Interview → 3. Onboarding &amp; Certificate</p></div><span class="shrink-0 px-space-md py-space-xs rounded-full bg-amber-100 text-amber-950 border border-amber-300 font-label-md text-label-md font-semibold">4–12 Weeks</span></div></div></div></div>
+</section>
+<!-- Warm Wave Transition -->
+<div class="w-full overflow-hidden leading-none bg-[#F6F0E4] text-[#FFFDF7]">
+<svg aria-hidden="true" class="w-full h-12 md:h-16 fill-current" preserveaspectratio="none" viewbox="0 0 1440 72">
+<path d="M0,16 C320,64 640,0 960,44 C1200,72 1360,32 1440,18 L1440,72 L0,72 Z"></path>
+</svg>
+</div>
+<!-- SECTION 4: CAREER / JOB OPENING -->
+<section class="w-full py-space-xl scroll-mt-36" id="careers">
+<div class="max-w-[1440px] mx-auto px-8 lg:px-16"><div class="bg-[#FFFDF9] rounded-3xl p-space-lg lg:p-space-xl border border-amber-200/80 shadow-[0_12px_36px_rgba(180,120,40,0.1)] grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center"><div class="lg:col-span-7 flex flex-col gap-space-md"><span class="inline-flex items-center self-start px-space-md py-space-xs rounded-full bg-amber-100 border border-amber-300/80 text-amber-950 font-label-md text-label-md font-semibold">04 • CAREER / JOB OPENING</span><h2 class="font-headline-lg text-headline-lg text-stone-900">Build a purpose-driven career across 25+ states.</h2><p class="font-body-lg text-body-lg text-stone-700">Join doctors, social workers, programme managers, and advocates dedicated to serving India’s elderly with dignity.</p></div><div class="lg:col-span-5 bg-[#FAF5EC] rounded-3xl p-space-lg border border-amber-200/70 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-12 h-12 rounded-full bg-[#F59E0B] text-white flex items-center justify-center shrink-0 shadow-sm"><span class="material-symbols-outlined text-[24px]">work</span></div><h3 class="font-headline-sm text-headline-sm text-stone-900">Current Openings</h3></div><p class="font-body-md text-body-md text-stone-600">Current vacancies are updated regularly on our official HelpAge India Careers portal. Submit your CV or explore open roles.</p><a class="inline-flex items-center justify-center gap-space-xs bg-[#C85A17] hover:bg-[#b04d11] text-white font-label-lg text-label-lg px-space-lg py-space-sm rounded-full shadow-[0_6px_20px_rgba(200,90,23,0.3)] hover:shadow-lg transition-all min-h-[54px] self-start" href="https://www.helpageindia.org/" rel="noopener noreferrer" target="_blank"><span>Explore Opportunities</span><span class="material-symbols-outlined text-[20px]">open_in_new</span></a></div></div></div>
+</section>
+<!-- Warm Wave Transition -->
+<div class="w-full overflow-hidden leading-none text-[#FAF5EC]">
+<svg aria-hidden="true" class="w-full h-12 md:h-16 fill-current" preserveaspectratio="none" viewbox="0 0 1440 72">
+<path d="M0,36 C300,72 600,8 900,36 C1150,60 1320,24 1440,16 L1440,72 L0,72 Z"></path>
+</svg>
+</div>
+<!-- SECTION 5: PARTNER & CORPORATE COLLABORATION -->
+<section class="w-full bg-[#FAF5EC] py-space-xl scroll-mt-36" id="partner-csr">
+<div class="max-w-[1440px] mx-auto px-8 lg:px-16 grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center"><div class="lg:col-span-6 flex flex-col gap-space-md"><span class="inline-flex items-center self-start px-space-md py-space-xs rounded-full bg-amber-200 border border-amber-300 text-amber-950 font-label-md text-label-md font-semibold">05 • PARTNER &amp; CORPORATE COLLABORATION</span><h2 class="font-headline-lg text-headline-lg text-stone-900">Strategic CSR partnerships with measurable social impact.</h2><p class="font-body-lg text-body-lg text-stone-700">Collaborate with a 45+ year trusted institution to deliver transparent, audited eldercare programmes at scale.</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm"><div class="bg-[#FFFDF9] rounded-2xl p-space-md border border-amber-200/70 shadow-sm flex items-start gap-space-sm"><span class="material-symbols-outlined text-[#C85A17] shrink-0 text-[22px]">local_hospital</span><p class="font-label-lg text-label-lg text-stone-900">Sponsor a Mobile Healthcare Unit</p></div><div class="bg-[#FFFDF9] rounded-2xl p-space-md border border-amber-200/70 shadow-sm flex items-start gap-space-sm"><span class="material-symbols-outlined text-[#C85A17] shrink-0 text-[22px]">visibility</span><p class="font-label-lg text-label-lg text-stone-900">Support Cataract Surgeries</p></div><div class="bg-[#FFFDF9] rounded-2xl p-space-md border border-amber-200/70 shadow-sm flex items-start gap-space-sm"><span class="material-symbols-outlined text-[#C85A17] shrink-0 text-[22px]">groups_2</span><p class="font-label-lg text-label-lg text-stone-900">Empower Elder Self-Help Groups</p></div><div class="bg-[#FFFDF9] rounded-2xl p-space-md border border-amber-200/70 shadow-sm flex items-start gap-space-sm"><span class="material-symbols-outlined text-[#C85A17] shrink-0 text-[22px]">home_health</span><p class="font-label-lg text-label-lg text-stone-900">Support Old Age Homes</p></div></div><div class="pt-space-xs"><a class="inline-flex items-center justify-center gap-space-xs bg-[#C85A17] hover:bg-[#b04d11] text-white font-label-lg text-label-lg px-space-lg py-space-sm rounded-full shadow-[0_6px_20px_rgba(200,90,23,0.3)] hover:shadow-lg transition-all min-h-[54px]" href="https://www.helpageindia.org/" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">handshake</span><span>Partner With Us</span></a></div></div><div class="lg:col-span-6"><div class="rounded-3xl overflow-hidden shadow-[0_16px_36px_rgba(180,120,40,0.16)] bg-[#FFFDF9] p-2 border border-amber-200/70"><img alt="Elderly Indian woman receiving an eye examination from a specialist in a mobile medical clinic" class="w-full h-[400px] object-cover rounded-3xl" src="assets/images/eye.jpeg"/></div></div></div>
+</section>
+<!-- Warm Wave Transition -->
+<div class="w-full overflow-hidden leading-none bg-[#FAF5EC] text-[#FFFDF7]">
+<svg aria-hidden="true" class="w-full h-12 md:h-16 fill-current" preserveaspectratio="none" viewbox="0 0 1440 72">
+<path d="M0,28 C360,72 720,0 1080,44 C1260,64 1380,40 1440,28 L1440,72 L0,72 Z"></path>
+</svg>
+</div>
+<!-- SECTION 6: ONLINE STORE -->
+<section class="w-full py-space-xl scroll-mt-36" id="online-store">
+<div class="max-w-[1440px] mx-auto px-8 lg:px-16"><div class="bg-[#FFFDF9] rounded-3xl p-space-lg lg:p-space-xl border border-amber-200/80 shadow-[0_12px_36px_rgba(180,120,40,0.1)] flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-lg"><div class="flex flex-col gap-space-md max-w-2xl"><span class="inline-flex items-center self-start px-space-md py-space-xs rounded-full bg-amber-100 border border-amber-300 text-amber-950 font-label-md text-label-md font-semibold">06 • ONLINE STORE</span><h2 class="font-headline-lg text-headline-lg text-stone-900">Shop elder-crafted goods &amp; cause merchandise.</h2><p class="font-body-lg text-body-lg text-stone-700">Every purchase from HelpAge India’s official online store directly supports elder-run livelihood collectives and sustainable eldercare programmes.</p></div><div class="flex flex-wrap items-center gap-space-md"><div class="flex items-center gap-space-sm bg-[#FAF5EC] border border-amber-200/80 rounded-2xl px-space-md py-space-sm"><span class="material-symbols-outlined text-[#C85A17]">storefront</span><span class="font-label-lg text-label-lg text-stone-900">100% Proceeds for Elder Care</span></div><a class="inline-flex items-center justify-center gap-space-xs bg-[#C85A17] hover:bg-[#b04d11] text-white font-label-lg text-label-lg px-space-lg py-space-sm rounded-full shadow-[0_6px_20px_rgba(200,90,23,0.3)] hover:shadow-lg transition-all min-h-[54px]" href="https://www.helpageindia.org/" rel="noopener noreferrer" target="_blank"><span>Shop Now</span><span class="material-symbols-outlined text-[20px]">shopping_bag</span></a></div></div></div>
+</section>
+<!-- CLOSING BANNER -->
+<section class="w-full pb-space-xl">
+<div class="max-w-[1440px] mx-auto px-8 lg:px-16"><div class="bg-gradient-to-r from-[#F59E0B] via-[#E89218] to-[#C85A17] text-white rounded-3xl p-space-lg lg:p-space-xl shadow-[0_16px_40px_rgba(200,90,23,0.28)] flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md" style="background: linear-gradient(135deg, rgb(200, 74, 34) 0%, rgb(184, 61, 22) 100%); border: 1px solid rgba(255, 255, 255, 0.18); box-shadow: rgba(184, 61, 22, 0.35) 0px 20px 48px;"><div class="flex flex-col gap-space-xs"><h2 class="font-headline-md text-headline-md text-white font-bold">Ready to make a lasting difference?</h2><p class="font-body-lg text-body-lg text-amber-50">Your donations directly empower disadvantaged seniors with healthcare, shelter, and love. Eligible for Section 80G tax exemption.</p></div><a class="shrink-0 inline-flex items-center justify-center bg-[#1e1a17] hover:bg-black text-[#FFFDF7] font-label-lg text-label-lg px-space-xl py-space-sm rounded-full shadow-lg transition-all min-h-[54px]" href="#donate">Donate Now</a></div></div>
+</section>
+<!-- Volunteer Registration Modal -->
+<div aria-labelledby="volunteer-modal-title" aria-modal="true" class="hidden fixed inset-0 z-50 bg-[#1e1a17]/65 backdrop-blur-sm flex items-center justify-center p-margin-mobile" id="volunteer-modal" role="dialog">
+<div class="bg-[#FFFDF9] border border-amber-200/80 rounded-3xl p-space-lg max-w-lg w-full shadow-2xl flex flex-col gap-space-md relative">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-md text-headline-md text-stone-900" id="volunteer-modal-title">Volunteer Registration</h3>
+<button aria-label="Close modal" class="w-11 h-11 rounded-full bg-amber-100/70 hover:bg-amber-200 text-stone-800 flex items-center justify-center transition-colors" onclick="closeVolunteerModal()" type="button">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<p class="font-body-md text-body-md text-stone-600">
+        Share your details and our regional volunteer coordinator will connect with you for orientation.
+      </p>
+<form class="flex flex-col gap-space-md" onsubmit="handleVolunteerSubmit(event)">
+<div class="flex flex-col gap-1">
+<label class="font-label-lg text-label-lg text-stone-800" for="vol-name">Full Name</label>
+<input class="h-14 px-space-md rounded-xl bg-[#FAF5EC] border border-amber-200 text-stone-900 font-body-md text-body-md outline-none focus:border-[#C85A17] focus:bg-white transition-all" id="vol-name" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-lg text-label-lg text-stone-800" for="vol-email">Email Address</label>
+<input class="h-14 px-space-md rounded-xl bg-[#FAF5EC] border border-amber-200 text-stone-900 font-body-md text-body-md outline-none focus:border-[#C85A17] focus:bg-white transition-all" id="vol-email" required="" type="email"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-lg text-label-lg text-stone-800" for="vol-interest">Area of Interest</label>
+<select class="h-14 px-space-md rounded-xl bg-[#FAF5EC] border border-amber-200 text-stone-900 font-body-md text-body-md outline-none focus:border-[#C85A17] focus:bg-white transition-all" id="vol-interest">
+<option>Elder Companionship</option>
+<option>Digital &amp; Financial Literacy</option>
+<option>Mobile Healthcare Support</option>
+<option>Student Action for Value Education (SAVE)</option>
+</select>
+</div>
+<button class="bg-[#C85A17] hover:bg-[#b04d11] text-white font-label-lg text-label-lg py-space-sm rounded-full min-h-[54px] shadow-[0_6px_20px_rgba(200,90,23,0.3)] transition-all font-semibold" type="submit">
+          Submit Interest
+        </button>
+</form>
+<div class="hidden bg-amber-100 border border-amber-300 text-amber-950 rounded-2xl p-space-md font-label-md text-label-md" id="volunteer-success">
+        Thank you for stepping forward! Our team will reach out to you shortly.
+      </div>
+</div>
+</div>
+</div>
+</main><footer class="site-footer">
+<div class="footer-inner">
+<div class="footer-brand"><a href="index.html">HelpAge India</a><p>Working towards a society where every older person can live with dignity, care and belonging.</p><strong>National Elder Helpline</strong><a class="helpline" href="tel:18001801253">1800-180-1253</a></div>
+<div><h3>About</h3><a href="about.html">Our story</a><a href="transparency.html">Reports &amp; accountability</a><a href="contact.html">Contact us</a></div>
+<div><h3>Our work</h3><a href="what-we-do.html">All programmes</a><a href="healthcare.html">Healthcare</a><a href="agecare.html">Agecare</a></div>
+<div><h3>Explore impact</h3><a href="impact.html">Impact at a glance</a><a href="stories.html">Real stories</a><a href="blog.html">Stories &amp; perspectives</a></div>
+<div><h3>Take part</h3><a href="get-involved.html">Get involved</a><a href="donate.html">Donate</a><a href="contact.html">Get support</a></div>
+</div>
+<div class="footer-bottom"><span>© HelpAge India. Website redesign concept.</span><a href="transparency.html">Transparency &amp; disclosures</a></div>
+</footer>
+<script>
+  function openVolunteerModal() {
+    document.getElementById('volunteer-modal').classList.remove('hidden');
+  }
+  function closeVolunteerModal() {
+    document.getElementById('volunteer-modal').classList.add('hidden');
+  }
+  function handleVolunteerSubmit(e) {
+    e.preventDefault();
+    e.target.classList.add('hidden');
+    document.getElementById('volunteer-success').classList.remove('hidden');
+  }
+
+  document.querySelectorAll('a[data-section-link]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      var targetId = this.getAttribute('href').substring(1);
+      var target = document.getElementById(targetId);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // Interactive Cursor-Following Ambient Gradient (lerp + requestAnimationFrame)
+  (function initAmbientCursorLighting() {
+    var glowEl = document.getElementById('cursor-ambient-glow');
+    if (!glowEl) return;
+    
+    // Check user preference for reduced motion
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      return;
+    }
+
+    var mouseX = window.innerWidth * 0.5;
+    var mouseY = window.innerHeight * 0.25;
+    var currentX = mouseX;
+    var currentY = mouseY;
+    var isTicking = false;
+
+    window.addEventListener('mousemove', function (e) {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+      if (!isTicking) {
+        isTicking = true;
+        requestAnimationFrame(updateGlowPosition);
+      }
+    }, { passive: true });
+
+    function updateGlowPosition() {
+      // Lerp smoothing: target = current + (target - current) * factor
+      currentX += (mouseX - currentX) * 0.08;
+      currentY += (mouseY - currentY) * 0.08;
+
+      glowEl.style.left = currentX.toFixed(1) + 'px';
+      glowEl.style.top = currentY.toFixed(1) + 'px';
+
+      // Keep updating until close to resting position
+      if (Math.abs(mouseX - currentX) > 0.5 || Math.abs(mouseY - currentY) > 0.5) {
+        requestAnimationFrame(updateGlowPosition);
+      } else {
+        isTicking = false;
+      }
+    }
+  })();
+</script>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+ const btn=document.querySelector('.mobile-menu-btn');
+ const nav=document.querySelector('#primary-nav');
+ if(btn&&nav){btn.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));btn.innerHTML=open?'✕ <span class="sr-only">Close menu</span>':'☰ <span class="sr-only">Open menu</span>';});}
+ // Keep all local page links working when opened from a nested folder.
+ document.querySelectorAll('a[href^="#"]').forEach(a=>{
+   const href=a.getAttribute('href');
+   if(href==='#') {
+     const label=(a.innerText||a.getAttribute('aria-label')||'').toLowerCase();
+     let target='index.html';
+     if(/donat|contribut|give/.test(label)) target='donate.html';
+     else if(/health|medical|vision|clinic/.test(label)) target='healthcare.html';
+     else if(/agecare|shelter|gran|elder care/.test(label)) target='agecare.html';
+     else if(/impact|outcome/.test(label)) target='impact.html';
+     else if(/story|read more|journey/.test(label)) target='stories.html';
+     else if(/involv|volunteer/.test(label)) target='get-involved.html';
+     else if(/contact|support|helpline/.test(label)) target='contact.html';
+     else if(/about|history|mission/.test(label)) target='about.html';
+     else if(/transparen|report|audit/.test(label)) target='transparency.html';
+     else if(/what we do|programme|program/.test(label)) target='what-we-do.html';
+     a.setAttribute('href',target);
+   }
+ });
+});
+</script></body></html>

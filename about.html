@@ -1,0 +1,1771 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | HelpAge India</title>
+<!-- Tailwind CSS v3 CDN with forms and container queries plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script data-purpose="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              cream: '#FFFDF7',
+              ivory: '#FAF6EE',
+              amber: '#E89218',
+              amberLight: '#FEF3C7',
+              terracotta: '#C85A17',
+              terracottaHover: '#B04B0E',
+              charcoal: '#1F2937',
+              espresso: '#1C1917',
+              borderLight: '#F0E6D2',
+            }
+          }
+        }
+      }
+    }
+  </script>
+<!-- Custom Styles for visual polish and 3D Linear Coverflow -->
+<style data-purpose="typography-and-decorations">
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FFFDF7;
+      color: #1F2937;
+      overflow-x: hidden;
+      position: relative;
+    }
+    .text-balance {
+      text-wrap: balance;
+    }
+    #ambient-cursor-glow {
+      background: radial-gradient(
+        750px circle at var(--cursor-x, 50%) var(--cursor-y, 35%),
+        rgba(245, 158, 11, 0.16) 0%,
+        rgba(251, 191, 36, 0.09) 32%,
+        rgba(254, 243, 199, 0.05) 58%,
+        transparent 75%
+      );
+      will-change: background;
+    }
+    .highlight-amber-underline {
+      position: relative;
+      display: inline-block;
+    }
+    .highlight-amber-underline::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 2px;
+      width: 100%;
+      height: 6px;
+      background-color: #FCD34D;
+      opacity: 0.6;
+      border-radius: 4px;
+      z-index: -1;
+    }
+    .card-shadow-soft {
+      box-shadow: 0 10px 30px -5px rgba(217, 119, 6, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
+    }
+    .card-shadow-active {
+      box-shadow: 0 25px 50px -12px rgba(200, 90, 23, 0.28), 0 0 0 2px rgba(232, 146, 24, 0.6);
+    }
+
+    /* 3D Linear Coverflow Carousel Stage Styles */
+    .linear-coverflow-viewport {
+      perspective: 1200px;
+      perspective-origin: 50% 50%;
+      position: relative;
+      overflow: hidden;
+      user-select: none;
+      touch-action: pan-y pinch-zoom;
+      min-height: 540px;
+      padding: 20px 0 30px 0;
+    }
+    .linear-coverflow-track {
+      position: relative;
+      width: 100%;
+      height: 500px;
+      transform-style: preserve-3d;
+    }
+    .linear-coverflow-item {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 330px;
+      margin-left: -165px;
+      margin-top: -245px;
+      transform-style: preserve-3d;
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1), filter 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform, opacity, filter;
+      cursor: pointer;
+    }
+    @media (min-width: 640px) {
+      .linear-coverflow-item {
+        width: 360px;
+        margin-left: -180px;
+        margin-top: -245px;
+      }
+    }
+
+    /* Active Highlight Center Card */
+    .linear-coverflow-item.is-active {
+      z-index: 30;
+      opacity: 1 !important;
+      filter: drop-shadow(0 20px 30px rgba(232, 146, 24, 0.25));
+    }
+    .linear-coverflow-item.is-active article {
+      border-color: #E89218 !important;
+      box-shadow: 0 25px 50px -12px rgba(200, 90, 23, 0.22), 0 0 0 2.5px rgba(232, 146, 24, 0.7);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .linear-coverflow-viewport {
+        perspective: none !important;
+      }
+      .linear-coverflow-track {
+        display: flex !important;
+        overflow-x: auto !important;
+        height: auto !important;
+        gap: 1.5rem !important;
+        padding-bottom: 1.5rem !important;
+      }
+      .linear-coverflow-item {
+        position: static !important;
+        margin: 0 !important;
+        transform: none !important;
+        opacity: 1 !important;
+        flex: 0 0 320px !important;
+      }
+    }
+  </style>
+<style>
+:root{--site-cream:#FAF7EF;--site-ivory:#FFFDF8;--site-terracotta:#D98550;--site-gold:#E9B949;--site-earth:#70513D;--site-ink:#34312E;--site-beige:#EFE5D5}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+.site-header{position:sticky;top:0;z-index:1000;background:rgba(250,247,239,.96);backdrop-filter:blur(16px);border-bottom:1px solid rgba(112,81,61,.15);box-shadow:0 4px 18px rgba(52,49,46,.04)}
+.site-nav-wrap{max-width:1320px;margin:auto;padding:0 28px;min-height:78px;display:flex;align-items:center;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none!important;color:var(--site-ink)!important;flex-shrink:0}
+.brand-mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--site-terracotta);color:white;font-size:22px}
+.brand strong{display:block;font-size:21px;line-height:1.05;font-weight:900;letter-spacing:-.04em}
+.brand small{display:block;font-size:9px;letter-spacing:.15em;font-weight:800;color:var(--site-earth);margin-top:4px}
+.primary-nav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,1.5vw,25px);margin-left:auto}
+.primary-nav>a,.nav-parent{font-size:14px;font-weight:700;color:#34312E;text-decoration:none!important;white-space:nowrap;padding:28px 0;display:inline-flex;align-items:center;gap:5px}
+.primary-nav a:hover,.primary-nav a:focus{color:var(--site-terracotta)!important}
+.nav-dropdown{position:relative}
+.dropdown-menu{display:none;position:absolute;top:calc(100% - 10px);left:-16px;min-width:220px;padding:9px;background:#fffdf8;border:1px solid var(--site-beige);border-radius:15px;box-shadow:0 18px 40px rgba(52,49,46,.14)}
+.dropdown-menu a{display:block;padding:10px 12px;border-radius:9px;color:#51473f;text-decoration:none;font-size:13px;font-weight:650}
+.dropdown-menu a:hover{background:#faf0df}
+.nav-dropdown:hover .dropdown-menu,.nav-dropdown:focus-within .dropdown-menu{display:block}
+.nav-donate{flex-shrink:0;background:var(--site-terracotta);color:white!important;padding:12px 23px;border-radius:999px;text-decoration:none!important;font-weight:800;font-size:14px;box-shadow:0 5px 14px rgba(217,133,80,.22)}
+.nav-donate:hover{background:#bf7043}
+.mobile-menu-btn{display:none;border:1px solid var(--site-beige);background:#fffdf8;border-radius:10px;padding:8px 12px;font-size:20px;color:var(--site-ink)}
+.site-footer{background:#26221F;color:#EFE5D5;margin-top:0;padding:54px 24px 22px}
+.footer-inner{max-width:1240px;margin:auto;display:grid;grid-template-columns:2fr repeat(4,1fr);gap:30px}
+.footer-inner h3{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:#E9B949;font-weight:900;margin:0 0 14px}
+.footer-inner>div>a:not(.helpline){display:block;color:#e7ded2;text-decoration:none;font-size:13px;margin:10px 0;opacity:.85}
+.footer-inner a:hover{color:#E9B949!important}
+.footer-brand>a{font-size:24px;font-weight:900;color:white;text-decoration:none}
+.footer-brand p{max-width:320px;color:#d3c8bb;font-size:14px;line-height:1.7;margin:13px 0 20px}
+.footer-brand strong{display:block;font-size:11px;color:#E9B949;text-transform:uppercase;letter-spacing:.1em}
+.helpline{display:inline-block;color:white;font-size:21px;font-weight:900;text-decoration:none;margin-top:5px}
+.footer-bottom{max-width:1240px;margin:36px auto 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:16px;color:#bfb4a7;font-size:12px}
+.footer-bottom a{color:#E9B949;text-decoration:none}
+main{min-height:60vh}
+img{max-width:100%}
+@media(max-width:1050px){.site-nav-wrap{gap:14px;padding:0 18px}.primary-nav{gap:12px}.primary-nav>a,.nav-parent{font-size:12px}.nav-donate{padding:10px 16px}}
+@media(max-width:820px){.site-nav-wrap{min-height:70px;flex-wrap:wrap}.mobile-menu-btn{display:block;margin-left:auto}.nav-donate{padding:10px 15px}.primary-nav{display:none;order:5;flex-basis:100%;margin:0;padding:8px 0 18px;align-items:stretch;flex-direction:column;gap:0}.primary-nav.open{display:flex}.primary-nav>a,.nav-parent{padding:11px 8px;font-size:15px}.nav-dropdown{width:100%}.dropdown-menu{display:block;position:static;box-shadow:none;border:0;border-left:2px solid var(--site-beige);border-radius:0;margin:0 0 5px 12px;padding:0 0 0 8px;min-width:0}.dropdown-menu a{padding:8px 12px}.footer-inner{grid-template-columns:repeat(2,1fr)}.footer-brand{grid-column:1/-1}}
+@media(max-width:520px){.site-nav-wrap{padding:0 12px}.brand strong{font-size:18px}.brand small{font-size:8px}.brand-mark{width:36px;height:36px}.nav-donate{font-size:12px;padding:9px 12px}.footer-inner{grid-template-columns:1fr 1fr;gap:22px}.footer-bottom{flex-direction:column}}
+</style><meta content="About Us — HelpAge India. Dignity, care and belonging for every elder." name="description"/></head>
+<body class="bg-brand-cream text-brand-charcoal antialiased selection:bg-amber-200 selection:text-amber-900 relative">
+<!-- Ambient Cursor Glow Layer -->
+<div aria-hidden="true" class="fixed inset-0 pointer-events-none -z-10 transition-opacity duration-700" id="ambient-cursor-glow" style="--cursor-x: 68px; --cursor-y: 5660px;"></div>
+<!-- Site Header -->
+<header class="site-header">
+<div class="site-nav-wrap">
+<a aria-label="HelpAge India home" class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark">♥</span>
+<span><strong>HelpAge India</strong><small>FIGHTING ELDER ISOLATION</small></span>
+</a>
+<button aria-controls="primary-nav" aria-expanded="false" class="mobile-menu-btn" type="button">☰ <span class="sr-only">Open menu</span></button>
+<nav aria-label="Main navigation" class="primary-nav" id="primary-nav">
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<div class="nav-dropdown"><a class="nav-parent" href="what-we-do.html">What we do <span>⌄</span></a>
+<div class="dropdown-menu">
+<a href="what-we-do.html">Overview</a><a href="healthcare.html">Healthcare</a><a href="agecare.html">Agecare &amp; Support</a>
+</div>
+</div>
+<div class="nav-dropdown"><a class="nav-parent" href="impact.html">Impact <span>⌄</span></a>
+<div class="dropdown-menu">
+<a href="impact.html">Impact at a Glance</a><a href="impact-stories.html">Featured Impact Stories</a><a href="stories.html">Real Stories</a><a href="blog.html">Stories &amp; Perspectives</a>
+</div>
+</div>
+<a href="get-involved.html">Get Involved</a>
+<a href="transparency.html">Transparency</a>
+<a href="contact.html">Contact</a>
+</nav>
+<a class="nav-donate" href="donate.html">Donate <span aria-hidden="true">♥</span></a>
+</div>
+</header><main class="w-full">
+<!-- Hero Section -->
+<section class="pt-14 pb-8 max-w-7xl mx-auto px-6 lg:px-12 2xl:px-16 text-center" data-purpose="hero-banner-showcase">
+<div class="flex justify-center mb-4">
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-100/80 text-amber-800 border border-amber-200">
+<span class="w-1.5 h-1.5 rounded-full bg-brand-amber"></span>NATIONWIDE ELDER MOVEMENT
+      </span>
+</div>
+<h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-tight max-w-4xl mx-auto">
+      Standing Beside India’s Elders<br/>with <span class="text-brand-terracotta">Dignity, Care &amp; Belonging.</span>
+</h1>
+<p class="mt-4 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
+      Since 1978, working tirelessly across India so every senior citizen can live an active, healthy, and celebrated life free from neglect.
+    </p>
+<div class="mt-10 max-w-5xl mx-auto p-2 sm:p-3.5 rounded-[2.5rem] bg-amber-100/60 border-2 border-amber-300 shadow-2xl relative overflow-hidden group">
+<div class="relative rounded-[2rem] overflow-hidden aspect-[16/9] sm:aspect-[2/1] shadow-inner">
+<img alt="Elders sharing joy and tea together" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="assets/images/companionship-matters.jpeg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 flex flex-col sm:flex-row items-start sm:items-end justify-between gap-3 text-left text-white">
+<div class="space-y-1.5">
+<span class="inline-block px-3 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-amber-500 text-slate-950">DOCUMENTED IMPACT</span>
+<h3 class="text-lg sm:text-2xl font-extrabold text-white leading-tight">45+ Years of Dedicated Ground Care</h3>
+<p class="text-xs sm:text-sm text-slate-200 font-medium">Touching 2 Million Disadvantaged Seniors Annually across 25+ States</p>
+</div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold bg-white/20 backdrop-blur-md border border-white/30 text-white flex-shrink-0">
+<span class="w-2 h-2 rounded-full bg-emerald-400"></span>Active in 26 States
+          </span>
+</div>
+</div>
+</div>
+</section>
+<!-- Journey Section -->
+<section class="py-14 lg:py-20 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 relative" data-purpose="section-our-journey">
+<div class="flex justify-center mb-4">
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-100/80 text-amber-800 border border-amber-200">
+<span class="w-1.5 h-1.5 rounded-full bg-brand-amber"></span>About Us • Our Journey
+      </span>
+</div>
+<div class="text-center max-w-3xl mx-auto">
+<h2 class="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+        Our Journey of <span class="text-brand-terracotta highlight-amber-underline">Dignity &amp; Care</span>
+</h2>
+<p class="mt-4 text-slate-600 leading-relaxed font-normal">
+        HelpAge India began in New Delhi through the visionary efforts of Cecil Jackson Cole and Samson Daniel, officially established in 1978 under the Societies' Registration Act of 1860.
+      </p>
+</div>
+<!-- 4 Milestone Cards -->
+<div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<article class="bg-white rounded-3xl p-7 border border-brand-borderLight card-shadow-soft flex flex-col justify-between hover:border-amber-300 transition-all">
+<div>
+<span class="text-4xl font-extrabold text-brand-terracotta tracking-tight">1978</span>
+<h3 class="text-lg font-bold text-slate-900 mt-2">Where it began</h3>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed">Established in New Delhi as a secular, national non-profit dedicated to serving disadvantaged older persons.</p>
+</div>
+<div class="mt-6 pt-4 border-t border-slate-100 text-xs font-semibold text-amber-700">Foundational Milestone</div>
+</article>
+<article class="bg-white rounded-3xl p-7 border border-brand-borderLight card-shadow-soft flex flex-col justify-between hover:border-amber-300 transition-all">
+<div>
+<span class="text-4xl font-extrabold text-brand-amber tracking-tight">Growth</span>
+<h3 class="text-lg font-bold text-slate-900 mt-2">From care to systems</h3>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed">Expanded from immediate relief to mobile medical units, daycare shelters, physiocare, and elder self-help groups.</p>
+</div>
+<div class="mt-6 pt-4 border-t border-slate-100 text-xs font-semibold text-amber-700">Systemic Expansion</div>
+</article>
+<article class="bg-white rounded-3xl p-7 border border-brand-borderLight card-shadow-soft flex flex-col justify-between hover:border-amber-300 transition-all">
+<div>
+<span class="text-4xl font-extrabold text-brand-terracotta tracking-tight">Voice</span>
+<h3 class="text-lg font-bold text-slate-900 mt-2">Awareness &amp; advocacy</h3>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed">Instrumental in the National Policy on Older Persons (1999) and the Senior Citizens Maintenance Act (2007).</p>
+</div>
+<div class="mt-6 pt-4 border-t border-slate-100 text-xs font-semibold text-amber-700">Policy &amp; Rights</div>
+</article>
+<article class="bg-gradient-to-br from-amber-400 to-amber-500 rounded-3xl p-7 shadow-lg text-slate-900 flex flex-col justify-between" style="background: linear-gradient(135deg, rgb(217, 83, 40), rgb(184, 61, 22)); color: rgb(255, 255, 255);"><div><span class="text-4xl font-extrabold text-white tracking-tight">Today</span><h3 class="text-lg font-bold text-white mt-2">Across India</h3><p class="text-white/90 text-sm mt-3 leading-relaxed font-normal">Transforming lives in 25+ states, running mobile healthcare vans, elder helplines, reaching 2M elders annually.</p></div><div class="mt-6 pt-4 border-t border-white/20 flex items-center justify-between text-xs font-bold text-white"><span>Nationwide Presence</span><span class="px-2.5 py-0.5 rounded-full bg-white/20 text-white">25+ States</span></div></article>
+</div>
+</section>
+<!-- Mission Vision Values Section -->
+<section class="py-16 bg-brand-ivory border-y border-brand-borderLight" data-purpose="mission-vision-values">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 2xl:px-16 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<div class="lg:col-span-6 space-y-6">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-800 border border-amber-200">
+          About HelpAge India
+        </span>
+<h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Mission, vision &amp; values</h2>
+<p class="text-slate-700 leading-relaxed">
+          HelpAge India is a secular, non-profit organization registered under the Societies’ Registration Act of 1860, set up in 1978 to work for <em>‘the cause and care of disadvantaged older persons to improve their quality of life’</em>.
+        </p>
+<div class="p-5 rounded-2xl bg-amber-50/70 border border-amber-200/80">
+<span class="text-xs uppercase tracking-wider font-bold text-amber-900">Official Motto</span>
+<p class="text-xl font-bold text-brand-terracotta mt-1">“Fighting isolation, poverty and neglect.”</p>
+</div>
+</div>
+<div class="lg:col-span-6 space-y-4">
+<div class="bg-white p-6 rounded-2xl border border-brand-borderLight shadow-sm flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-red-50 text-red-600 flex items-center justify-center flex-shrink-0">
+<svg class="w-6 h-6" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" fill-rule="evenodd"></path></svg>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900">Dignity &amp; Care</h3>
+<p class="text-sm text-slate-600 mt-1 leading-relaxed">Doorstep primary care via Mobile Healthcare Units, cataract surgeries, and palliative care for bedridden seniors.</p>
+</div>
+</div>
+<div class="bg-white p-6 rounded-2xl border border-brand-borderLight shadow-sm flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center flex-shrink-0">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900">Independence</h3>
+<p class="text-sm text-slate-600 mt-1 leading-relaxed">Self-reliance through 40,000+ elders in Self-Help Groups, microfinance, digital literacy, and active ageing hubs.</p>
+</div>
+</div>
+<div class="bg-white p-6 rounded-2xl border border-brand-borderLight shadow-sm flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center flex-shrink-0">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900">Advocacy &amp; Protection</h3>
+<p class="text-sm text-slate-600 mt-1 leading-relaxed">National Toll-Free Helpline (1800-180-1253), elder abuse intervention, rescue ops, and policy reform.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 1. GOVERNING BODY (Interactive 3D Linear Carousel) -->
+<!-- ========================================== -->
+<section class="py-16 lg:py-24 max-w-7xl mx-auto px-6 lg:px-12 2xl:px-16 relative" data-purpose="governing-body-section" id="governing-body">
+<div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+<div class="max-w-2xl">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 border border-amber-200">
+<span class="w-1.5 h-1.5 rounded-full bg-brand-amber"></span>GOVERNANCE &amp; TRUST
+        </span>
+<h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 mt-3 tracking-tight">
+          Governing Body
+        </h2>
+<p class="mt-3 text-slate-600 text-base">
+          Distinguished leaders across public governance, business strategy, legal integrity, and healthcare guiding HelpAge India with exemplary ethics.
+        </p>
+</div>
+<div class="flex items-center gap-3 select-none flex-shrink-0">
+<div class="px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200/80 text-amber-900 font-bold text-xs tracking-wider" id="indicator-gov">02 / 11</div>
+<button aria-label="Previous Profile" class="w-11 h-11 rounded-full bg-white hover:bg-amber-500 hover:text-white text-slate-700 border border-brand-borderLight shadow-sm hover:shadow transition-all flex items-center justify-center active:scale-95 focus:outline-none" id="prev-gov" type="button">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</button>
+<button aria-label="Next Profile" class="w-11 h-11 rounded-full bg-white hover:bg-amber-500 hover:text-white text-slate-700 border border-brand-borderLight shadow-sm hover:shadow transition-all flex items-center justify-center active:scale-95 focus:outline-none" id="next-gov" type="button">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</button>
+</div>
+</div>
+<!-- Carousel Viewport -->
+<div class="mt-8 linear-coverflow-viewport" id="viewport-gov">
+<div class="linear-coverflow-track" id="track-gov"><div class="linear-coverflow-item" data-index="0" style="transform: translateX(-240px) translateZ(-140px) rotateY(22deg) scale(0.9); opacity: 0.68; z-index: 90;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Mr. Kiran Karnik" class="w-full h-full object-cover object-top" src="assets/images/mr-kiran-karnik.png"/><div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div><span class="absolute bottom-2.5 left-3 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold tracking-wider bg-amber-500 text-slate-950 uppercase">GOVERNING BODY</span></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Kiran Karnik</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Chairperson</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Padma Shri awardee, former President of NASSCOM, former CEO of Discovery India, and advisor to high-level government committees on education, public policy, and technology governance.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Governance &amp; Public Policy</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item is-active" data-index="1" style="transform: translateX(1.59872e-13px) translateZ(-9.32587e-14px) rotateY(-1.46549e-14deg) scale(1.08); opacity: 1; z-index: 100;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Ms. Rumjhum Chatterjee" class="w-full h-full object-cover object-top" src="assets/images/rumjhum-chatterjee.png"/><div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div><span class="absolute bottom-2.5 left-3 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold tracking-wider bg-amber-500 text-slate-950 uppercase">GOVERNING BODY</span></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Ms. Rumjhum Chatterjee</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Vice Chairperson</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Co-founder of The Infravision Foundation, former Group Managing Director of Feedback Infra, former Chairperson of CII Northern Region, and recognized champion for women's leadership and corporate human capital.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Infrastructure &amp; Human Capital</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="2" style="transform: translateX(240px) translateZ(-140px) rotateY(-22deg) scale(0.9); opacity: 0.68; z-index: 90;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Mr. Kaushik Dutta" class="w-full h-full object-cover object-top" src="assets/images/mr-kaushik-dutta.png"/><div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div><span class="absolute bottom-2.5 left-3 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold tracking-wider bg-amber-500 text-slate-950 uppercase">GOVERNING BODY</span></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Kaushik Dutta</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Hon. Treasurer</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Founding Co-director of Thought Arbitrage Research Institute (TARI), former Senior Partner at PwC India, Chairman of the Board at Zomato Limited, and widely acclaimed corporate governance authority.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Finance &amp; Auditing</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="3" style="transform: translateX(480px) translateZ(-280px) rotateY(-38deg) scale(0.72); opacity: 0.36; z-index: 80;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Mr. J. C. Luther" class="w-full h-full object-cover object-top" src="assets/images/j-c-luther.jpg"/><div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div><span class="absolute bottom-2.5 left-3 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold tracking-wider bg-amber-500 text-slate-950 uppercase">GOVERNING BODY</span></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. J. C. Luther</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Member</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Former distinguished IRS officer who held apex positions across the Reserve Bank of India, Ministry of Finance, and Central Board of Direct Taxes, providing decades of institutional regulatory insight.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Fiscal Administration</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="4" style="transform: translateX(720px) translateZ(-400px) rotateY(-38deg) scale(0.65); opacity: 0.25; z-index: 70;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Mr. Arun Seth" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/mr-sanjeev-kapur.png"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Arun Seth</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Member</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Former Chairman of BT India and Alcatel-Lucent, Founding Chairman of NASSCOM BPO Forum, alumnus of IIT Kanpur and IIM Calcutta, active angel mentor and trustee of pivotal Indian educational non-profits.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Technology &amp; Telecom</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="5" style="transform: translateX(960px) translateZ(-400px) rotateY(-38deg) scale(0.65); opacity: 0.25; z-index: 60;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Ms. Radhika Bharat Ram" class="w-full h-full object-cover object-top" src="assets/images/radhika-bharat-ram.png"/><div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div><span class="absolute bottom-2.5 left-3 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold tracking-wider bg-amber-500 text-slate-950 uppercase">GOVERNING BODY</span></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Ms. Radhika Bharat Ram</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Member</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Founder of KARM Fellowship for Young Indian Women, Joint Vice Chairperson of The Shri Ram Schools, Chairperson of Indian Blind Sports Association, championing inclusive education and community care.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Education &amp; Social Welfare</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="6" style="transform: translateX(1200px) translateZ(-400px) rotateY(-38deg) scale(0.65); opacity: 0.25; z-index: 50;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Ms. Gita Nayyar" class="w-full h-full object-cover object-top" src="assets/images/ms-gita-nayyar.png"/><div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div><span class="absolute bottom-2.5 left-3 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold tracking-wider bg-amber-500 text-slate-950 uppercase">GOVERNING BODY</span></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Ms. Gita Nayyar</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Member</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Seasoned finance and strategy leader, former senior executive across multinational banks including Citibank and ANZ Grindlays, Independent Director on ASK Investment Managers and Board of Governors of IIM-Udaipur.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Banking &amp; Strategic Finance</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="7" style="transform: translateX(-1200px) translateZ(-400px) rotateY(38deg) scale(0.65); opacity: 0.25; z-index: 50;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Mr. Sanjeev Kapur" class="w-full h-full object-cover object-top" src="assets/images/mr-sanjeev-kapur.png"/><div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div><span class="absolute bottom-2.5 left-3 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold tracking-wider bg-amber-500 text-slate-950 uppercase">GOVERNING BODY</span></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Sanjeev Kapur</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Member</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Senior Vice President &amp; Chief Marketing Officer Asia at MetLife, global authority on customer brand experience, digital transformation, and healthcare wellness ecosystems. Alumnus of IIT and XLRI.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Marketing &amp; Digital Ecosystems</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="8" style="transform: translateX(-960px) translateZ(-400px) rotateY(38deg) scale(0.65); opacity: 0.25; z-index: 60;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Mr. Amarjeet Sinha" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/mr-kaushik-dutta.png"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Amarjeet Sinha</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Member</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">IAS (Retd.), former Secretary to the Government of India (Ministry of Rural Development) and Advisor to the Prime Minister of India. Renowned key architect of Sarva Shiksha Abhiyan.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Rural &amp; Social Policy</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="9" style="transform: translateX(-720px) translateZ(-400px) rotateY(38deg) scale(0.65); opacity: 0.25; z-index: 70;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Mr. Tarun Rai" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/mr-kiran-karnik.png"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Tarun Rai</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Member</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Former Chairman &amp; Group CEO South Asia at Wunderman Thompson / J. Walter Thompson, Co-Chairman of Start Design Group, alumnus of London School of Economics, and strategic brand leader.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Strategic Brand Communications</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="10" style="transform: translateX(-480px) translateZ(-280px) rotateY(38deg) scale(0.72); opacity: 0.36; z-index: 80;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Mr. Rohit Prasad" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/j-c-luther.jpg"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Rohit Prasad</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Chief Executive Officer</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Over two decades of senior executive leadership across corporate and social development sectors, previously with Public Health Foundation of India and McKinsey &amp; Company.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Executive Leadership</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div></div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 2. EXECUTIVE COMMITTEE (Interactive 3D Linear Carousel) -->
+<!-- ========================================== -->
+<section class="py-16 lg:py-24 bg-brand-ivory border-y border-brand-borderLight relative" data-purpose="executive-committee-section" id="executive-committee">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 2xl:px-16">
+<div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+<div class="max-w-2xl">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 border border-amber-200">
+<span class="w-1.5 h-1.5 rounded-full bg-brand-terracotta"></span>OPERATIONAL LEADERSHIP
+          </span>
+<h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 mt-3 tracking-tight">
+            Executive Committee
+          </h2>
+<p class="mt-3 text-slate-600 text-base">
+            Executive directors and domain specialists steering day-to-day nationwide programs, healthcare vans, research, and resource mobilization.
+          </p>
+</div>
+<div class="flex items-center gap-3 select-none flex-shrink-0">
+<div class="px-3.5 py-1.5 rounded-full bg-white border border-amber-200 text-amber-900 font-bold text-xs tracking-wider" id="indicator-exec">04 / 11</div>
+<button aria-label="Previous Profile" class="w-11 h-11 rounded-full bg-white hover:bg-amber-500 hover:text-white text-slate-700 border border-brand-borderLight shadow-sm hover:shadow transition-all flex items-center justify-center active:scale-95 focus:outline-none" id="prev-exec" type="button">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</button>
+<button aria-label="Next Profile" class="w-11 h-11 rounded-full bg-white hover:bg-amber-500 hover:text-white text-slate-700 border border-brand-borderLight shadow-sm hover:shadow transition-all flex items-center justify-center active:scale-95 focus:outline-none" id="next-exec" type="button">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</button>
+</div>
+</div>
+<!-- Carousel Viewport -->
+<div class="mt-8 linear-coverflow-viewport" id="viewport-exec">
+<div class="linear-coverflow-track" id="track-exec"><div class="linear-coverflow-item" data-index="0" style="transform: translateX(-720px) translateZ(-400px) rotateY(38deg) scale(0.65); opacity: 0.25; z-index: 70;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Mr. Rohit Prasad" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/radhika-bharat-ram.png"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Rohit Prasad</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Chief Executive Officer</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Chief Executive Officer leading HelpAge India's pan-India programs, policy initiatives, and elder rights interventions. Former Senior Director at Public Health Foundation of India.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Executive Leadership</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="1" style="transform: translateX(-480px) translateZ(-280px) rotateY(38deg) scale(0.72); opacity: 0.36; z-index: 80;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Mr. Prateep Chakraborty" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/ms-gita-nayyar.png"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Prateep Chakraborty</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Chief Operating Officer</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Chief Operating Officer with deep expertise in large-scale social welfare deployments, supply chain management, and operational governance across hundreds of programmatic locations in India.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Pan-India Operations</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="2" style="transform: translateX(-240px) translateZ(-140px) rotateY(22deg) scale(0.9); opacity: 0.68; z-index: 90;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Mr. Vijay Naugain" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/rumjhum-chatterjee.png"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Vijay Naugain</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Country Head, HR &amp; OD</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Country Head, HR &amp; OD overseeing organizational culture, talent acquisition, professional capability building, and institutional values across thousands of team members nationwide.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">People &amp; Org Development</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item is-active" data-index="3" style="transform: translateX(6.39488e-13px) translateZ(-3.73035e-13px) rotateY(-5.86198e-14deg) scale(1.08); opacity: 1; z-index: 100;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Dr. Ritu Rana" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/kunal-kishore-rkohkf2sfql3c47sen47vob1ndqyi0zf6tllq9g4yq.jpeg"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Dr. Ritu Rana</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Mission Head, Healthcare</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Mission Head, Healthcare leading mobile medical units, cataract vision restoration interventions, palliative healthcare programs, and specialized geriatric health training.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Healthcare Programs</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="4" style="transform: translateX(240px) translateZ(-140px) rotateY(-22deg) scale(0.9); opacity: 0.68; z-index: 90;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Ms. Anupama Datta" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/girish-2-rkomfzdkxqx3u5778j3nldefy8f06tykns6gmt4ysi.jpg"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Ms. Anupama Datta</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Head, Engagement &amp; Advocacy</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Head, Engagement &amp; Advocacy guiding institutional policy initiatives, evidence-driven research reports on elder abuse, and stakeholder engagement with national human rights commissions.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Advocacy &amp; Research</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="5" style="transform: translateX(480px) translateZ(-280px) rotateY(-38deg) scale(0.72); opacity: 0.36; z-index: 80;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Mr. Kunal Kishore" class="w-full h-full object-cover object-top" src="assets/images/kunal-kishore-rkohkf2sfql3c47sen47vob1ndqyi0zf6tllq9g4yq.jpeg"/><div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div><span class="absolute bottom-2.5 left-3 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold tracking-wider bg-amber-500 text-slate-950 uppercase">EXECUTIVE COMMITTEE</span></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Kunal Kishore</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Mission Head, Agecare</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Mission Head, Agecare managing old age homes, daycare elder centres, barrier-free living facilities, and the nationwide Support-a-Gran humanitarian network.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Agecare &amp; Shelters</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="6" style="transform: translateX(720px) translateZ(-400px) rotateY(-38deg) scale(0.65); opacity: 0.25; z-index: 70;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Mr. Girish Mishra" class="w-full h-full object-cover object-top" src="assets/images/girish-2-rkomfzdkxqx3u5778j3nldefy8f06tykns6gmt4ysi.jpg"/><div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div><span class="absolute bottom-2.5 left-3 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold tracking-wider bg-amber-500 text-slate-950 uppercase">EXECUTIVE COMMITTEE</span></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Girish Mishra</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Mission Head, Livelihoods &amp; Resilience</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Mission Head, Livelihoods &amp; Resilience driving 40,000+ elders across micro-enterprise groups, vocational training, financial inclusion, and climate disaster relief.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Livelihoods &amp; Resilience</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="7" style="transform: translateX(960px) translateZ(-400px) rotateY(-38deg) scale(0.65); opacity: 0.25; z-index: 60;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Ms. Sonali Sharma" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/kanchan-sen-smiling-edited-1-rkonrzys22nex1gbusakgr74dtr0e7ky9fwe6nxyxu.jpg"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Ms. Sonali Sharma</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Head, Communications</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Head, Communications overseeing strategic media outreach, nationwide awareness campaigns against elder abuse, brand integrity, and digital voice amplification.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Brand &amp; Communications</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="8" style="transform: translateX(1200px) translateZ(-400px) rotateY(-38deg) scale(0.65); opacity: 0.25; z-index: 50;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Mr. Kanchan Sen" class="w-full h-full object-cover object-top" src="assets/images/kanchan-sen-smiling-edited-1-rkonrzys22nex1gbusakgr74dtr0e7ky9fwe6nxyxu.jpg"/><div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div><span class="absolute bottom-2.5 left-3 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold tracking-wider bg-amber-500 text-slate-950 uppercase">EXECUTIVE COMMITTEE</span></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Kanchan Sen</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Country Head, Resource Mobilisation</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Country Head, Resource Mobilisation and Marketing connecting philanthropic foundations, corporate CSR initiatives, and millions of individual citizens in sustained support of elders.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Fundraising &amp; CSR</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="9" style="transform: translateX(-1200px) translateZ(-400px) rotateY(38deg) scale(0.65); opacity: 0.25; z-index: 50;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Mr. Gulshan Sharma" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/mr-sanjeev-kapur.png"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Gulshan Sharma</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Chief Financial Officer</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Chief Financial Officer guaranteeing rigorous fiscal compliance, international statutory reporting, statutory audit transparency, and ethical fiduciary discipline across 26 state units.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Finance &amp; Statutory Compliance</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="10" style="transform: translateX(-960px) translateZ(-400px) rotateY(38deg) scale(0.65); opacity: 0.25; z-index: 60;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Prof. Anil Krishnan" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/mr-kaushik-dutta.png"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Prof. Anil Krishnan</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Director, Longevity &amp; Ageing Research</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Director, Institute for Longevity &amp; Ageing Research leading academic surveys, policy white papers on dementia and cognitive health, and evidence generation for active demographic transitions.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Research &amp; Demographics</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div></div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 3. STATE LEADERSHIP TEAM (Interactive 3D Linear Carousel) -->
+<!-- ========================================== -->
+<section class="py-16 lg:py-24 max-w-7xl mx-auto px-6 lg:px-12 2xl:px-16 relative" data-purpose="state-leadership-team-section" id="state-leadership">
+<div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+<div class="max-w-2xl">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900 border border-amber-200">
+<span class="w-1.5 h-1.5 rounded-full bg-brand-amber"></span>GRASSROOTS &amp; NATIONWIDE REACH
+        </span>
+<h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 mt-3 tracking-tight">
+          State Leadership Team
+        </h2>
+<p class="mt-3 text-slate-600 text-base">
+          Our 14 state and regional heads coordinating Mobile Healthcare Units, disaster relief, elder homes, and grassroots elder protection across India.
+        </p>
+</div>
+<div class="flex items-center gap-3 select-none flex-shrink-0">
+<div class="px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200/80 text-amber-900 font-bold text-xs tracking-wider" id="indicator-state">02 / 14</div>
+<button aria-label="Previous Profile" class="w-11 h-11 rounded-full bg-white hover:bg-amber-500 hover:text-white text-slate-700 border border-brand-borderLight shadow-sm hover:shadow transition-all flex items-center justify-center active:scale-95 focus:outline-none" id="prev-state" type="button">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</button>
+<button aria-label="Next Profile" class="w-11 h-11 rounded-full bg-white hover:bg-amber-500 hover:text-white text-slate-700 border border-brand-borderLight shadow-sm hover:shadow transition-all flex items-center justify-center active:scale-95 focus:outline-none" id="next-state" type="button">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</button>
+</div>
+</div>
+<!-- Carousel Viewport -->
+<div class="mt-8 linear-coverflow-viewport" id="viewport-state">
+<div class="linear-coverflow-track" id="track-state"><div class="linear-coverflow-item" data-index="0" style="transform: translateX(-240px) translateZ(-140px) rotateY(22deg) scale(0.9); opacity: 0.68; z-index: 90;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Mr. Alok Kumar Verma" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/mr-kiran-karnik.png"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Alok Kumar Verma</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Bihar and Jharkhand</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Leading HelpAge India's regional programs across Bihar and Jharkhand, coordinating dozens of Mobile Healthcare Units, cataract camps, and grassroots Elder Self Help Groups.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Regional Leadership</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item is-active" data-index="1" style="transform: translateX(1.59872e-13px) translateZ(-9.32587e-14px) rotateY(-1.46549e-14deg) scale(1.08); opacity: 1; z-index: 100;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Mr. Anoop Pant" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/j-c-luther.jpg"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Anoop Pant</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Uttar Pradesh</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Steering operations across Uttar Pradesh, supervising the largest fleet of mobile clinics and active community elder self-help groups.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Regional Leadership</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="2" style="transform: translateX(240px) translateZ(-140px) rotateY(-22deg) scale(0.9); opacity: 0.68; z-index: 90;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Ms. Bharati Chakra" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/radhika-bharat-ram.png"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Ms. Bharati Chakra</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Odisha</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Directing grassroots healthcare, disaster risk resilience, and livelihood groups for marginalized coastal and tribal elders across Odisha.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Regional Leadership</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="3" style="transform: translateX(480px) translateZ(-280px) rotateY(-38deg) scale(0.72); opacity: 0.36; z-index: 80;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Mr. Biju Mathew" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/ms-gita-nayyar.png"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Biju Mathew</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Kerala</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Overseeing elder palliative care, dementia support networks, and community agecare centers across Kerala's demographically ageing districts.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Regional Leadership</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="4" style="transform: translateX(720px) translateZ(-400px) rotateY(-38deg) scale(0.65); opacity: 0.25; z-index: 70;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Mr. Chaitanya Upadhyay" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/rumjhum-chatterjee.png"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Chaitanya Upadhyay</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Uttarakhand</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Managing mountainous health outreach, high-altitude mobile medical vans, and elder warmth drives across Uttarakhand.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Regional Leadership</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="5" style="transform: translateX(960px) translateZ(-400px) rotateY(-38deg) scale(0.65); opacity: 0.25; z-index: 60;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Dr. Rajesh Kumar" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/kunal-kishore-rkohkf2sfql3c47sen47vob1ndqyi0zf6tllq9g4yq.jpeg"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Dr. Rajesh Kumar</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Himachal Pradesh &amp; Ladakh</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Steering clinical outreach, eye surgeries, and winter emergency welfare across Himachal Pradesh and the cold-desert region of Ladakh.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Regional Leadership</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="6" style="transform: translateX(1200px) translateZ(-400px) rotateY(-38deg) scale(0.65); opacity: 0.25; z-index: 50;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Mr. Edwin Babu Solomon" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/girish-2-rkomfzdkxqx3u5778j3nldefy8f06tykns6gmt4ysi.jpg"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Edwin Babu Solomon</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Tamil Nadu</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Overseeing primary healthcare, elder digital empowerment, and disaster preparedness initiatives across Tamil Nadu.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Regional Leadership</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="7" style="transform: translateX(1440px) translateZ(-400px) rotateY(-38deg) scale(0.65); opacity: 0.25; z-index: 40;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Mr. M. Prakashan" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/kanchan-sen-smiling-edited-1-rkonrzys22nex1gbusakgr74dtr0e7ky9fwe6nxyxu.jpg"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. M. Prakashan</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Karnataka</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Guiding clinical outreach, village elder committees, and livelihood training programs across Karnataka.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Regional Leadership</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="8" style="transform: translateX(-1680px) translateZ(-400px) rotateY(38deg) scale(0.65); opacity: 0.25; z-index: 30;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Mr. Nileshkumar Nalvaya" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/mr-sanjeev-kapur.png"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Nileshkumar Nalvaya</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Gujarat &amp; Rajasthan</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Directing mobile medical units, desert elder care networks, and micro-livelihoods across Gujarat and Rajasthan.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Regional Leadership</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="9" style="transform: translateX(-1440px) translateZ(-400px) rotateY(38deg) scale(0.65); opacity: 0.25; z-index: 40;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Ms. Sanskriti Khare" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/mr-kaushik-dutta.png"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Ms. Sanskriti Khare</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Madhya Pradesh</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Spearheading rural elder health vans, nutrition kits, and shelter support across Madhya Pradesh.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Regional Leadership</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="10" style="transform: translateX(-1200px) translateZ(-400px) rotateY(38deg) scale(0.65); opacity: 0.25; z-index: 50;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Mr. Subhankar Biswas" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/mr-kiran-karnik.png"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Subhankar Biswas</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Chhattisgarh</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Managing mobile healthcare units, physiocare, and elder helplines across Chhattisgarh's mineral and forested districts.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Regional Leadership</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="11" style="transform: translateX(-960px) translateZ(-400px) rotateY(38deg) scale(0.65); opacity: 0.25; z-index: 60;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Ms. Thokchom Rojibala Devi" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/j-c-luther.jpg"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Ms. Thokchom Rojibala Devi</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Delhi-NCR</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Supervising the National Toll-Free Elder Helpline, rapid rescue squads for abandoned seniors, and active ageing hubs across Delhi-NCR.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Regional Leadership</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="12" style="transform: translateX(-720px) translateZ(-400px) rotateY(38deg) scale(0.65); opacity: 0.25; z-index: 70;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Mr. Yetendra Yadav Vonteru" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/radhika-bharat-ram.png"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Mr. Yetendra Yadav Vonteru</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">Andhra Pradesh &amp; Telangana</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Coordinating health outreach, physiocare, and elder rights counseling across Andhra Pradesh and Telangana.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Regional Leadership</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div><div class="linear-coverflow-item" data-index="13" style="transform: translateX(-480px) translateZ(-280px) rotateY(38deg) scale(0.72); opacity: 0.36; z-index: 80;">
+<article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+<div>
+<div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden"><img alt="Portrait photograph for Ms. Priyanjali Chakraborty" class="w-full h-full object-contain object-center p-4" loading="lazy" src="assets/images/ms-gita-nayyar.png"/></div>
+<div class="mt-5">
+<h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">Ms. Priyanjali Chakraborty</h3>
+<p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">West Bengal &amp; North East</p>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">Steering operations across West Bengal, the Sundarbans coastal belt, and the North Eastern sister states.</p>
+</div>
+</div>
+<div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+<span class="text-slate-400 font-medium">Regional Leadership</span>
+<button class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group" type="button">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+</button>
+</div>
+</article>
+</div></div>
+</div>
+<!-- SAVE Banner -->
+<aside aria-label="Student Action for Value Education" class="mt-14 bg-gradient-to-r from-amber-400 via-amber-400 to-amber-500 rounded-3xl p-8 sm:p-10 shadow-md flex flex-col md:flex-row items-center justify-between gap-6" style="background: linear-gradient(90deg, rgb(212, 91, 52), rgb(191, 67, 29)); color: rgb(255, 255, 255);"><div class="max-w-2xl"><span class="text-xs font-extrabold uppercase tracking-widest text-amber-100">Student Action for Value Education (SAVE)</span><h3 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Young people, learning from elders</h3><p class="text-white/95 text-sm sm:text-base mt-2 leading-relaxed">Inculcating empathy, moral values, and intergenerational respect among school students across India to build a compassionate society for our elders.</p></div><a class="flex-shrink-0 px-8 py-3.5 rounded-full bg-white text-[#9e3d00] font-bold text-sm hover:bg-amber-50 transition-all shadow-md hover:-translate-y-0.5 active:scale-95" href="/our-work/awareness-advocacy/student-action-for-value-education">Learn about SAVE</a></aside>
+</section>
+<!-- Awards & Recognitions Section -->
+<section class="py-16 lg:py-24 bg-brand-ivory border-t border-brand-borderLight" data-purpose="awards-and-accreditations">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 2xl:px-16">
+<div class="text-center max-w-3xl mx-auto">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-800 border border-amber-200">
+          National &amp; Global Honors
+        </span>
+<h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 mt-3 tracking-tight">
+          Recognised for Exemplary Service &amp; Trust
+        </h2>
+<p class="mt-3 text-slate-600 text-base">
+          Through the decades, our ground service, statutory compliance, and transparent governance have earned national and international honors.
+        </p>
+</div>
+<div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="bg-white rounded-3xl p-6 border border-brand-borderLight card-shadow-soft flex flex-col justify-between hover:border-amber-300 transition-all">
+<div>
+<div class="w-full h-32 rounded-2xl overflow-hidden mb-4 border border-amber-100">
+<img alt="UN Population Award presentation" class="w-full h-full object-cover" src="assets/images/report-launch-1536x1024.jpg"/>
+</div>
+<span class="text-xs font-extrabold text-brand-terracotta uppercase tracking-wider">United Nations</span>
+<h3 class="text-lg font-bold text-slate-900 mt-1">UN Population Award (2020)</h3>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed">First and only Indian organization honored by the UN for landmark institutional work in ageing and elder welfare.</p>
+</div>
+<div class="mt-6 pt-4 border-t border-slate-100 text-xs font-semibold text-slate-500">Global Landmark Honor</div>
+</div>
+<div class="bg-white rounded-3xl p-6 border border-brand-borderLight card-shadow-soft flex flex-col justify-between hover:border-amber-300 transition-all">
+<div>
+<div class="w-full h-32 rounded-2xl overflow-hidden mb-4 border border-amber-100">
+<img alt="Vayoshreshtha Samman national ceremony" class="w-full h-full object-cover" src="assets/images/2e1a2763-1536x1024.jpg"/>
+</div>
+<span class="text-xs font-extrabold text-brand-terracotta uppercase tracking-wider">Government of India</span>
+<h3 class="text-lg font-bold text-slate-900 mt-1">Vayoshreshtha Samman</h3>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed">National Award for Senior Citizens conferred by the Ministry of Social Justice &amp; Empowerment for pioneer leadership.</p>
+</div>
+<div class="mt-6 pt-4 border-t border-slate-100 text-xs font-semibold text-slate-500">National Recognition</div>
+</div>
+<div class="bg-white rounded-3xl p-6 border border-brand-borderLight card-shadow-soft flex flex-col justify-between hover:border-amber-300 transition-all">
+<div>
+<div class="w-full h-32 rounded-2xl overflow-hidden mb-4 border border-amber-100">
+<img alt="CRISIL and national report release" class="w-full h-full object-cover" src="assets/images/report-launch-1536x1024.jpg"/>
+</div>
+<span class="text-xs font-extrabold text-brand-terracotta uppercase tracking-wider">Financial Excellence</span>
+<h3 class="text-lg font-bold text-slate-900 mt-1">CRISIL VO1A Grading</h3>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed">Highest grading awarded for top-tier operations, impeccable audit transparency, and financial accountability.</p>
+</div>
+<div class="mt-6 pt-4 border-t border-slate-100 text-xs font-semibold text-slate-500">Institutional Transparency</div>
+</div>
+<div class="bg-white rounded-3xl p-6 border border-brand-borderLight card-shadow-soft flex flex-col justify-between hover:border-amber-300 transition-all">
+<div>
+<div class="w-full h-32 rounded-2xl overflow-hidden mb-4 border border-amber-100">
+<img alt="UN-ESCAP recognition event" class="w-full h-full object-cover" src="assets/images/report-launch-1536x1024.jpg"/>
+</div>
+<span class="text-xs font-extrabold text-brand-terracotta uppercase tracking-wider">Global Resilience</span>
+<h3 class="text-lg font-bold text-slate-900 mt-1">UN-ESCAP Recognition</h3>
+<p class="text-slate-600 text-sm mt-3 leading-relaxed">Commended by the UN Economic and Social Commission for Asia and Pacific for elderly inclusive disaster relief.</p>
+</div>
+<div class="mt-6 pt-4 border-t border-slate-100 text-xs font-semibold text-slate-500">Disaster Relief Model</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Banner -->
+<section class="py-16 max-w-7xl mx-auto px-6 lg:px-12 2xl:px-16" data-purpose="closing-donation-cta">
+<div class="bg-gradient-to-br from-amber-400 via-amber-400 to-amber-500 rounded-3xl p-8 sm:p-12 shadow-xl flex flex-col md:flex-row items-center justify-between gap-8 text-slate-950" style="background: linear-gradient(135deg, rgb(200, 74, 34), rgb(173, 54, 18)); color: rgb(255, 255, 255);"><div class="max-w-xl"><span class="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-white/20 text-white mb-3 border border-white/30 backdrop-blur-sm">Be Part of The Change</span><h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight text-white">Stand Beside India’s Elders with Dignity &amp; Care</h2><p class="mt-3 text-white/90 text-base font-normal leading-relaxed">Your support brings doorstep healthcare, relief, hot meals, and a life of respect to thousands of vulnerable seniors.</p></div><div class="flex flex-col sm:flex-row items-center gap-4 w-full md:w-auto"><a class="w-full sm:w-auto text-center px-8 py-4 rounded-full bg-white text-[#9e3d00] hover:bg-amber-50 font-bold text-base shadow-lg transition-all active:scale-95" href="/donate">Donate Now</a><a class="w-full sm:w-auto text-center px-7 py-4 rounded-full bg-white/10 hover:bg-white/20 text-white border border-white/40 font-bold text-base shadow transition-all active:scale-95 backdrop-blur-sm" href="/get-involved">Volunteer With Us</a></div></div>
+</section>
+</main><footer class="site-footer">
+<div class="footer-inner">
+<div class="footer-brand"><a href="index.html">HelpAge India</a><p>Working towards a society where every older person can live with dignity, care and belonging.</p><strong>National Elder Helpline</strong><a class="helpline" href="tel:18001801253">1800-180-1253</a></div>
+<div><h3>About</h3><a href="about.html">Our story</a><a href="transparency.html">Reports &amp; accountability</a><a href="contact.html">Contact us</a></div>
+<div><h3>Our work</h3><a href="what-we-do.html">All programmes</a><a href="healthcare.html">Healthcare</a><a href="agecare.html">Agecare</a></div>
+<div><h3>Explore impact</h3><a href="impact.html">Impact at a glance</a><a href="stories.html">Real stories</a><a href="blog.html">Stories &amp; perspectives</a></div>
+<div><h3>Take part</h3><a href="get-involved.html">Get involved</a><a href="donate.html">Donate</a><a href="contact.html">Get support</a></div>
+</div>
+<div class="footer-bottom"><span>© HelpAge India. Website redesign concept.</span><a href="transparency.html">Transparency &amp; disclosures</a></div>
+</footer>
+<!-- Master Footer -->
+<!-- Profile Bio Modal -->
+<div aria-hidden="true" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4" id="bio-modal">
+<div class="bg-white rounded-3xl max-w-lg w-full p-7 sm:p-8 border border-brand-borderLight shadow-2xl relative">
+<button aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition-colors" id="close-bio-modal" type="button">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</button>
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-amber-100 to-orange-200 text-amber-950 font-black text-xl flex items-center justify-center flex-shrink-0 shadow-inner" id="modal-avatar"></div>
+<div>
+<span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-amber-100 text-amber-900 border border-amber-200" id="modal-tag"></span>
+<h3 class="text-2xl font-extrabold text-slate-900 mt-1" id="modal-name"></h3>
+<p class="text-sm font-bold text-brand-terracotta" id="modal-role"></p>
+</div>
+</div>
+<div class="mt-5 pt-4 border-t border-slate-100">
+<p class="text-slate-600 text-sm leading-relaxed" id="modal-bio"></p>
+</div>
+<div class="mt-6 flex justify-end">
+<button class="px-5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition-all" id="modal-close-btn" type="button">Close</button>
+</div>
+</div>
+</div>
+<!-- DATA & INTERACTIVE 3D LINEAR CAROUSEL CONTROLLER -->
+<script>
+  // 1. DATA DEFINITIONS (All members verbatim from helpageindia.org/about-us)
+  const GOVERNING_BODY = [
+    {
+      name: "Mr. Kiran Karnik",
+      role: "Chairperson",
+      tag: "GOVERNING BODY",
+      initials: "KK",
+      domain: "Governance & Public Policy",
+      bio: "Padma Shri awardee, former President of NASSCOM, former CEO of Discovery India, and advisor to high-level government committees on education, public policy, and technology governance.",
+      image: "assets/images/mr-kiran-karnik.png"
+    },
+    {
+      name: "Ms. Rumjhum Chatterjee",
+      role: "Vice Chairperson",
+      tag: "GOVERNING BODY",
+      initials: "RC",
+      domain: "Infrastructure & Human Capital",
+      bio: "Co-founder of The Infravision Foundation, former Group Managing Director of Feedback Infra, former Chairperson of CII Northern Region, and recognized champion for women's leadership and corporate human capital.",
+      image: "assets/images/rumjhum-chatterjee.png"
+    },
+    {
+      name: "Mr. Kaushik Dutta",
+      role: "Hon. Treasurer",
+      tag: "GOVERNING BODY",
+      initials: "KD",
+      domain: "Finance & Auditing",
+      bio: "Founding Co-director of Thought Arbitrage Research Institute (TARI), former Senior Partner at PwC India, Chairman of the Board at Zomato Limited, and widely acclaimed corporate governance authority.",
+      image: "assets/images/mr-kaushik-dutta.png"
+    },
+    {
+      name: "Mr. J. C. Luther",
+      role: "Member",
+      tag: "GOVERNING BODY",
+      initials: "JL",
+      domain: "Fiscal Administration",
+      bio: "Former distinguished IRS officer who held apex positions across the Reserve Bank of India, Ministry of Finance, and Central Board of Direct Taxes, providing decades of institutional regulatory insight.",
+      image: "assets/images/j-c-luther.jpg"
+    },
+    {
+      name: "Mr. Arun Seth",
+      role: "Member",
+      tag: "GOVERNING BODY",
+      initials: "AS",
+      domain: "Technology & Telecom",
+      bio: "Former Chairman of BT India and Alcatel-Lucent, Founding Chairman of NASSCOM BPO Forum, alumnus of IIT Kanpur and IIM Calcutta, active angel mentor and trustee of pivotal Indian educational non-profits.",
+      image: null
+    },
+    {
+      name: "Ms. Radhika Bharat Ram",
+      role: "Member",
+      tag: "GOVERNING BODY",
+      initials: "RB",
+      domain: "Education & Social Welfare",
+      bio: "Founder of KARM Fellowship for Young Indian Women, Joint Vice Chairperson of The Shri Ram Schools, Chairperson of Indian Blind Sports Association, championing inclusive education and community care.",
+      image: "assets/images/radhika-bharat-ram.png"
+    },
+    {
+      name: "Ms. Gita Nayyar",
+      role: "Member",
+      tag: "GOVERNING BODY",
+      initials: "GN",
+      domain: "Banking & Strategic Finance",
+      bio: "Seasoned finance and strategy leader, former senior executive across multinational banks including Citibank and ANZ Grindlays, Independent Director on ASK Investment Managers and Board of Governors of IIM-Udaipur.",
+      image: "assets/images/ms-gita-nayyar.png"
+    },
+    {
+      name: "Mr. Sanjeev Kapur",
+      role: "Member",
+      tag: "GOVERNING BODY",
+      initials: "SK",
+      domain: "Marketing & Digital Ecosystems",
+      bio: "Senior Vice President & Chief Marketing Officer Asia at MetLife, global authority on customer brand experience, digital transformation, and healthcare wellness ecosystems. Alumnus of IIT and XLRI.",
+      image: "assets/images/mr-sanjeev-kapur.png"
+    },
+    {
+      name: "Mr. Amarjeet Sinha",
+      role: "Member",
+      tag: "GOVERNING BODY",
+      initials: "AS",
+      domain: "Rural & Social Policy",
+      bio: "IAS (Retd.), former Secretary to the Government of India (Ministry of Rural Development) and Advisor to the Prime Minister of India. Renowned key architect of Sarva Shiksha Abhiyan.",
+      image: null
+    },
+    {
+      name: "Mr. Tarun Rai",
+      role: "Member",
+      tag: "GOVERNING BODY",
+      initials: "TR",
+      domain: "Strategic Brand Communications",
+      bio: "Former Chairman & Group CEO South Asia at Wunderman Thompson / J. Walter Thompson, Co-Chairman of Start Design Group, alumnus of London School of Economics, and strategic brand leader.",
+      image: null
+    },
+    {
+      name: "Mr. Rohit Prasad",
+      role: "Chief Executive Officer",
+      tag: "GOVERNING BODY",
+      initials: "RP",
+      domain: "Executive Leadership",
+      bio: "Over two decades of senior executive leadership across corporate and social development sectors, previously with Public Health Foundation of India and McKinsey & Company.",
+      image: "https://lh3.googleusercontent.com/aida/ALJJyrBSB76BismnWmGgiCyaPZK8_uD2bczSLP_ezeisI9Na9T9x7zAT4JHA9o_sjGdcXwnOGwFGhtZBd9-PDjBbKfxmEKX4mDxOL3Kwk1yqniwR-u8DCORkpjHjVP7VnrVRw5_oDXeg3Zj-jPTosUAjaXH8gXG6QR4izcas4zmKnoiOvkSbWKR2Hjx7on-m8AFdUVp4QJhAADlaCpIU1K9_4H7Y4mB_Bb5yhOghXpl157Te2Q"
+    }
+  ];
+
+  const EXECUTIVE_COMMITTEE = [
+    {
+      name: "Mr. Rohit Prasad",
+      role: "Chief Executive Officer",
+      tag: "EXECUTIVE COMMITTEE",
+      initials: "RP",
+      domain: "Executive Leadership",
+      bio: "Chief Executive Officer leading HelpAge India's pan-India programs, policy initiatives, and elder rights interventions. Former Senior Director at Public Health Foundation of India.",
+      image: "https://lh3.googleusercontent.com/aida/ALJJyrBSB76BismnWmGgiCyaPZK8_uD2bczSLP_ezeisI9Na9T9x7zAT4JHA9o_sjGdcXwnOGwFGhtZBd9-PDjBbKfxmEKX4mDxOL3Kwk1yqniwR-u8DCORkpjHjVP7VnrVRw5_oDXeg3Zj-jPTosUAjaXH8gXG6QR4izcas4zmKnoiOvkSbWKR2Hjx7on-m8AFdUVp4QJhAADlaCpIU1K9_4H7Y4mB_Bb5yhOghXpl157Te2Q"
+    },
+    {
+      name: "Mr. Prateep Chakraborty",
+      role: "Chief Operating Officer",
+      tag: "EXECUTIVE COMMITTEE",
+      initials: "PC",
+      domain: "Pan-India Operations",
+      bio: "Chief Operating Officer with deep expertise in large-scale social welfare deployments, supply chain management, and operational governance across hundreds of programmatic locations in India.",
+      image: null
+    },
+    {
+      name: "Mr. Vijay Naugain",
+      role: "Country Head, HR & OD",
+      tag: "EXECUTIVE COMMITTEE",
+      initials: "VN",
+      domain: "People & Org Development",
+      bio: "Country Head, HR & OD overseeing organizational culture, talent acquisition, professional capability building, and institutional values across thousands of team members nationwide.",
+      image: null
+    },
+    {
+      name: "Dr. Ritu Rana",
+      role: "Mission Head, Healthcare",
+      tag: "EXECUTIVE COMMITTEE",
+      initials: "RR",
+      domain: "Healthcare Programs",
+      bio: "Mission Head, Healthcare leading mobile medical units, cataract vision restoration interventions, palliative healthcare programs, and specialized geriatric health training.",
+      image: null
+    },
+    {
+      name: "Ms. Anupama Datta",
+      role: "Head, Engagement & Advocacy",
+      tag: "EXECUTIVE COMMITTEE",
+      initials: "AD",
+      domain: "Advocacy & Research",
+      bio: "Head, Engagement & Advocacy guiding institutional policy initiatives, evidence-driven research reports on elder abuse, and stakeholder engagement with national human rights commissions.",
+      image: null
+    },
+    {
+      name: "Mr. Kunal Kishore",
+      role: "Mission Head, Agecare",
+      tag: "EXECUTIVE COMMITTEE",
+      initials: "KK",
+      domain: "Agecare & Shelters",
+      bio: "Mission Head, Agecare managing old age homes, daycare elder centres, barrier-free living facilities, and the nationwide Support-a-Gran humanitarian network.",
+      image: "assets/images/kunal-kishore-rkohkf2sfql3c47sen47vob1ndqyi0zf6tllq9g4yq.jpeg"
+    },
+    {
+      name: "Mr. Girish Mishra",
+      role: "Mission Head, Livelihoods & Resilience",
+      tag: "EXECUTIVE COMMITTEE",
+      initials: "GM",
+      domain: "Livelihoods & Resilience",
+      bio: "Mission Head, Livelihoods & Resilience driving 40,000+ elders across micro-enterprise groups, vocational training, financial inclusion, and climate disaster relief.",
+      image: "assets/images/girish-2-rkomfzdkxqx3u5778j3nldefy8f06tykns6gmt4ysi.jpg"
+    },
+    {
+      name: "Ms. Sonali Sharma",
+      role: "Head, Communications",
+      tag: "EXECUTIVE COMMITTEE",
+      initials: "SS",
+      domain: "Brand & Communications",
+      bio: "Head, Communications overseeing strategic media outreach, nationwide awareness campaigns against elder abuse, brand integrity, and digital voice amplification.",
+      image: null
+    },
+    {
+      name: "Mr. Kanchan Sen",
+      role: "Country Head, Resource Mobilisation",
+      tag: "EXECUTIVE COMMITTEE",
+      initials: "KS",
+      domain: "Fundraising & CSR",
+      bio: "Country Head, Resource Mobilisation and Marketing connecting philanthropic foundations, corporate CSR initiatives, and millions of individual citizens in sustained support of elders.",
+      image: "assets/images/kanchan-sen-smiling-edited-1-rkonrzys22nex1gbusakgr74dtr0e7ky9fwe6nxyxu.jpg"
+    },
+    {
+      name: "Mr. Gulshan Sharma",
+      role: "Chief Financial Officer",
+      tag: "EXECUTIVE COMMITTEE",
+      initials: "GS",
+      domain: "Finance & Statutory Compliance",
+      bio: "Chief Financial Officer guaranteeing rigorous fiscal compliance, international statutory reporting, statutory audit transparency, and ethical fiduciary discipline across 26 state units.",
+      image: null
+    },
+    {
+      name: "Prof. Anil Krishnan",
+      role: "Director, Longevity & Ageing Research",
+      tag: "EXECUTIVE COMMITTEE",
+      initials: "AK",
+      domain: "Research & Demographics",
+      bio: "Director, Institute for Longevity & Ageing Research leading academic surveys, policy white papers on dementia and cognitive health, and evidence generation for active demographic transitions.",
+      image: null
+    }
+  ];
+
+  const STATE_LEADERSHIP = [
+    {
+      name: "Mr. Alok Kumar Verma",
+      role: "Bihar and Jharkhand",
+      tag: "STATE OFFICE",
+      initials: "AV",
+      domain: "Regional Leadership",
+      bio: "Leading HelpAge India's regional programs across Bihar and Jharkhand, coordinating dozens of Mobile Healthcare Units, cataract camps, and grassroots Elder Self Help Groups.",
+      image: null
+    },
+    {
+      name: "Mr. Anoop Pant",
+      role: "Uttar Pradesh",
+      tag: "STATE OFFICE",
+      initials: "AP",
+      domain: "Regional Leadership",
+      bio: "Steering operations across Uttar Pradesh, supervising the largest fleet of mobile clinics and active community elder self-help groups.",
+      image: null
+    },
+    {
+      name: "Ms. Bharati Chakra",
+      role: "Odisha",
+      tag: "STATE OFFICE",
+      initials: "BC",
+      domain: "Regional Leadership",
+      bio: "Directing grassroots healthcare, disaster risk resilience, and livelihood groups for marginalized coastal and tribal elders across Odisha.",
+      image: null
+    },
+    {
+      name: "Mr. Biju Mathew",
+      role: "Kerala",
+      tag: "STATE OFFICE",
+      initials: "BM",
+      domain: "Regional Leadership",
+      bio: "Overseeing elder palliative care, dementia support networks, and community agecare centers across Kerala's demographically ageing districts.",
+      image: null
+    },
+    {
+      name: "Mr. Chaitanya Upadhyay",
+      role: "Uttarakhand",
+      tag: "STATE OFFICE",
+      initials: "CU",
+      domain: "Regional Leadership",
+      bio: "Managing mountainous health outreach, high-altitude mobile medical vans, and elder warmth drives across Uttarakhand.",
+      image: null
+    },
+    {
+      name: "Dr. Rajesh Kumar",
+      role: "Himachal Pradesh & Ladakh",
+      tag: "STATE OFFICE",
+      initials: "RK",
+      domain: "Regional Leadership",
+      bio: "Steering clinical outreach, eye surgeries, and winter emergency welfare across Himachal Pradesh and the cold-desert region of Ladakh.",
+      image: null
+    },
+    {
+      name: "Mr. Edwin Babu Solomon",
+      role: "Tamil Nadu",
+      tag: "STATE OFFICE",
+      initials: "ES",
+      domain: "Regional Leadership",
+      bio: "Overseeing primary healthcare, elder digital empowerment, and disaster preparedness initiatives across Tamil Nadu.",
+      image: null
+    },
+    {
+      name: "Mr. M. Prakashan",
+      role: "Karnataka",
+      tag: "STATE OFFICE",
+      initials: "MP",
+      domain: "Regional Leadership",
+      bio: "Guiding clinical outreach, village elder committees, and livelihood training programs across Karnataka.",
+      image: null
+    },
+    {
+      name: "Mr. Nileshkumar Nalvaya",
+      role: "Gujarat & Rajasthan",
+      tag: "STATE OFFICE",
+      initials: "NN",
+      domain: "Regional Leadership",
+      bio: "Directing mobile medical units, desert elder care networks, and micro-livelihoods across Gujarat and Rajasthan.",
+      image: null
+    },
+    {
+      name: "Ms. Sanskriti Khare",
+      role: "Madhya Pradesh",
+      tag: "STATE OFFICE",
+      initials: "SK",
+      domain: "Regional Leadership",
+      bio: "Spearheading rural elder health vans, nutrition kits, and shelter support across Madhya Pradesh.",
+      image: null
+    },
+    {
+      name: "Mr. Subhankar Biswas",
+      role: "Chhattisgarh",
+      tag: "STATE OFFICE",
+      initials: "SB",
+      domain: "Regional Leadership",
+      bio: "Managing mobile healthcare units, physiocare, and elder helplines across Chhattisgarh's mineral and forested districts.",
+      image: null
+    },
+    {
+      name: "Ms. Thokchom Rojibala Devi",
+      role: "Delhi-NCR",
+      tag: "STATE OFFICE",
+      initials: "TR",
+      domain: "Regional Leadership",
+      bio: "Supervising the National Toll-Free Elder Helpline, rapid rescue squads for abandoned seniors, and active ageing hubs across Delhi-NCR.",
+      image: null
+    },
+    {
+      name: "Mr. Yetendra Yadav Vonteru",
+      role: "Andhra Pradesh & Telangana",
+      tag: "STATE OFFICE",
+      initials: "YY",
+      domain: "Regional Leadership",
+      bio: "Coordinating health outreach, physiocare, and elder rights counseling across Andhra Pradesh and Telangana.",
+      image: null
+    },
+    {
+      name: "Ms. Priyanjali Chakraborty",
+      role: "West Bengal & North East",
+      tag: "STATE OFFICE",
+      initials: "PC",
+      domain: "Regional Leadership",
+      bio: "Steering operations across West Bengal, the Sundarbans coastal belt, and the North Eastern sister states.",
+      image: null
+    }
+  ];
+
+  // 2. MODAL CONTROLLER
+  const bioModal = document.getElementById('bio-modal');
+  const modalName = document.getElementById('modal-name');
+  const modalRole = document.getElementById('modal-role');
+  const modalBio = document.getElementById('modal-bio');
+  const modalTag = document.getElementById('modal-tag');
+  const modalAvatar = document.getElementById('modal-avatar');
+
+  function openBio(member) {
+    modalName.textContent = member.name;
+    modalRole.textContent = member.role;
+    modalBio.textContent = member.bio;
+    modalTag.textContent = member.tag;
+    if (member.image) {
+      modalAvatar.innerHTML = `<img src="${member.image}" alt="${member.name}" class="w-full h-full object-cover rounded-2xl"/>`;
+    } else {
+      modalAvatar.textContent = member.initials;
+    }
+    bioModal.classList.remove('hidden');
+    bioModal.classList.add('flex');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeBio() {
+    bioModal.classList.add('hidden');
+    bioModal.classList.remove('flex');
+    document.body.style.overflow = '';
+  }
+
+  document.getElementById('close-bio-modal').addEventListener('click', closeBio);
+  document.getElementById('modal-close-btn').addEventListener('click', closeBio);
+  bioModal.addEventListener('click', (e) => {
+    if (e.target === bioModal) closeBio();
+  });
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !bioModal.classList.contains('hidden')) closeBio();
+  });
+
+  // 3. 3D LINEAR COVERFLOW ENGINE CLASS
+  class LinearCoverflow3D {
+    constructor({ viewportId, trackId, prevBtnId, nextBtnId, indicatorId, data }) {
+      this.viewport = document.getElementById(viewportId);
+      this.track = document.getElementById(trackId);
+      this.prevBtn = document.getElementById(prevBtnId);
+      this.nextBtn = document.getElementById(nextBtnId);
+      this.indicator = document.getElementById(indicatorId);
+      this.data = data;
+      this.total = data.length;
+      this.currentIndex = 0;
+      this.animOffset = 0; // floating virtual index
+      this.targetOffset = 0;
+      this.isHovering = false;
+      this.hoverSpeed = 0.005; // slow, elegant continuous glide
+      this.spacing = 240; // horizontal pixel offset per card step
+      this.cards = [];
+      this.rafId = null;
+
+      this.initDom();
+      this.attachEvents();
+      this.render(0);
+      this.startLoop();
+    }
+
+    initDom() {
+      this.track.innerHTML = '';
+      this.cards = this.data.map((item, idx) => {
+        const el = document.createElement('div');
+        el.className = 'linear-coverflow-item';
+        el.dataset.index = idx;
+
+        const visualMedia = item.image ? `
+          <div class="w-full aspect-[4/3] rounded-2xl bg-amber-100/50 border border-amber-200/60 relative overflow-hidden">
+            <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover object-top"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+            <span class="absolute bottom-2.5 left-3 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold tracking-wider bg-amber-500 text-slate-950 uppercase">${item.tag}</span>
+          </div>
+        ` : `
+          <div class="w-full aspect-[4/3] rounded-2xl bg-gradient-to-br from-amber-50 to-orange-100 border border-amber-200/60 flex flex-col items-center justify-center p-6 text-center relative overflow-hidden">
+            <div class="w-20 h-20 rounded-full bg-amber-200/80 text-amber-900 font-extrabold text-2xl flex items-center justify-center shadow-inner border border-amber-300/80">${item.initials}</div>
+            <span class="mt-3 px-3 py-1 rounded-full text-[10.5px] font-extrabold tracking-wider bg-amber-500/20 text-amber-950 uppercase">${item.tag}</span>
+          </div>
+        `;
+
+        el.innerHTML = `
+          <article class="h-[460px] bg-white rounded-[28px] p-6 border border-amber-200/70 card-shadow-soft flex flex-col justify-between hover:border-brand-amber transition-all duration-300">
+            <div>
+              ${visualMedia}
+              <div class="mt-5">
+                <h3 class="text-xl font-bold text-slate-900 tracking-tight leading-snug">${item.name}</h3>
+                <p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mt-1">${item.role}</p>
+                <p class="text-slate-600 text-sm mt-3 leading-relaxed line-clamp-3">${item.bio}</p>
+              </div>
+            </div>
+            <div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+              <span class="text-slate-400 font-medium">${item.domain}</span>
+              <button type="button" class="view-bio-btn font-bold text-brand-terracotta hover:text-brand-terracottaHover flex items-center gap-1 group">
+                View bio <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+              </button>
+            </div>
+          </article>
+        `;
+
+        el.querySelector('.view-bio-btn').addEventListener('click', (e) => {
+          e.stopPropagation();
+          openBio(item);
+        });
+
+        el.addEventListener('click', () => {
+          this.targetOffset = idx;
+        });
+
+        this.track.appendChild(el);
+        return el;
+      });
+    }
+
+    attachEvents() {
+      this.prevBtn.addEventListener('click', () => {
+        this.targetOffset = Math.round(this.targetOffset - 1);
+      });
+      this.nextBtn.addEventListener('click', () => {
+        this.targetOffset = Math.round(this.targetOffset + 1);
+      });
+
+      // Hover-triggered continuous slow animation as per specification
+      this.viewport.addEventListener('mouseenter', () => {
+        this.isHovering = true;
+      });
+      this.viewport.addEventListener('mouseleave', () => {
+        this.isHovering = false;
+        // Snap gently to nearest integer card when cursor exits
+        this.targetOffset = Math.round(this.animOffset);
+      });
+
+      // Drag / Swipe Interaction
+      let isDragging = false;
+      let startX = 0;
+      let startOffset = 0;
+
+      const onPointerDown = (e) => {
+        isDragging = true;
+        startX = e.pageX || (e.touches && e.touches[0].pageX);
+        startOffset = this.targetOffset;
+      };
+      const onPointerMove = (e) => {
+        if (!isDragging) return;
+        const currentX = e.pageX || (e.touches && e.touches[0].pageX);
+        const delta = (startX - currentX) / this.spacing;
+        this.targetOffset = startOffset + delta;
+      };
+      const onPointerUp = () => {
+        if (!isDragging) return;
+        isDragging = false;
+        this.targetOffset = Math.round(this.targetOffset);
+      };
+
+      this.viewport.addEventListener('mousedown', onPointerDown);
+      window.addEventListener('mousemove', onPointerMove);
+      window.addEventListener('mouseup', onPointerUp);
+
+      this.viewport.addEventListener('touchstart', onPointerDown, { passive: true });
+      window.addEventListener('touchmove', onPointerMove, { passive: true });
+      window.addEventListener('touchend', onPointerUp);
+    }
+
+    startLoop() {
+      const step = () => {
+        // When hovering, slowly move forward in continuous motion
+        if (this.isHovering) {
+          this.targetOffset += this.hoverSpeed;
+        }
+
+        // Damped spring interpolation to target offset
+        this.animOffset += (this.targetOffset - this.animOffset) * 0.08;
+
+        this.render(this.animOffset);
+        this.rafId = requestAnimationFrame(step);
+      };
+      this.rafId = requestAnimationFrame(step);
+    }
+
+    render(offset) {
+      const half = this.total / 2;
+
+      // Update indicator
+      const normalizedCurrent = ((Math.round(offset) % this.total) + this.total) % this.total;
+      const numStr = String(normalizedCurrent + 1).padStart(2, '0');
+      const totalStr = String(this.total).padStart(2, '0');
+      this.indicator.textContent = `${numStr} / ${totalStr}`;
+
+      this.cards.forEach((card, idx) => {
+        // Calculate shortest wrapped distance from current offset
+        let diff = (idx - offset) % this.total;
+        if (diff > half) diff -= this.total;
+        if (diff < -half) diff += this.total;
+
+        const absDiff = Math.abs(diff);
+
+        // Position calculations for 3D Linear Coverflow
+        const xPos = diff * this.spacing;
+        const zPos = -Math.min(absDiff * 140, 400); // receding depth
+        const scale = Math.max(1.08 - absDiff * 0.18, 0.65); // prominent center card
+        const rotateY = diff > 0 ? Math.min(diff * 22, 38) : Math.max(diff * 22, -38);
+        const opacity = Math.max(1 - absDiff * 0.32, 0.25);
+        const zIndex = Math.round(100 - absDiff * 10);
+
+        card.style.transform = `translateX(${xPos}px) translateZ(${zPos}px) rotateY(${-rotateY}deg) scale(${scale})`;
+        card.style.opacity = opacity;
+        card.style.zIndex = zIndex;
+
+        if (absDiff < 0.45) {
+          card.classList.add('is-active');
+        } else {
+          card.classList.remove('is-active');
+        }
+      });
+    }
+  }
+
+  // 4. INITIALIZE ALL 3 INDEPENDENT CAROUSELS
+  document.addEventListener('DOMContentLoaded', () => {
+    // Section A: Governing Body
+    new LinearCoverflow3D({
+      viewportId: 'viewport-gov',
+      trackId: 'track-gov',
+      prevBtnId: 'prev-gov',
+      nextBtnId: 'next-gov',
+      indicatorId: 'indicator-gov',
+      data: GOVERNING_BODY
+    });
+
+    // Section B: Executive Committee
+    new LinearCoverflow3D({
+      viewportId: 'viewport-exec',
+      trackId: 'track-exec',
+      prevBtnId: 'prev-exec',
+      nextBtnId: 'next-exec',
+      indicatorId: 'indicator-exec',
+      data: EXECUTIVE_COMMITTEE
+    });
+
+    // Section C: State Leadership Team
+    new LinearCoverflow3D({
+      viewportId: 'viewport-state',
+      trackId: 'track-state',
+      prevBtnId: 'prev-state',
+      nextBtnId: 'next-state',
+      indicatorId: 'indicator-state',
+      data: STATE_LEADERSHIP
+    });
+
+    // Ambient Cursor Glow Motion
+    const glow = document.getElementById('ambient-cursor-glow');
+    window.addEventListener('mousemove', (e) => {
+      glow.style.setProperty('--cursor-x', `${e.clientX}px`);
+      glow.style.setProperty('--cursor-y', `${e.clientY}px`);
+    });
+  });
+</script>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+ const btn=document.querySelector('.mobile-menu-btn');
+ const nav=document.querySelector('#primary-nav');
+ if(btn&&nav){btn.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));btn.innerHTML=open?'✕ <span class="sr-only">Close menu</span>':'☰ <span class="sr-only">Open menu</span>';});}
+ // Keep all local page links working when opened from a nested folder.
+ document.querySelectorAll('a[href^="#"]').forEach(a=>{
+   const href=a.getAttribute('href');
+   if(href==='#') {
+     const label=(a.innerText||a.getAttribute('aria-label')||'').toLowerCase();
+     let target='index.html';
+     if(/donat|contribut|give/.test(label)) target='donate.html';
+     else if(/health|medical|vision|clinic/.test(label)) target='healthcare.html';
+     else if(/agecare|shelter|gran|elder care/.test(label)) target='agecare.html';
+     else if(/impact|outcome/.test(label)) target='impact.html';
+     else if(/story|read more|journey/.test(label)) target='stories.html';
+     else if(/involv|volunteer/.test(label)) target='get-involved.html';
+     else if(/contact|support|helpline/.test(label)) target='contact.html';
+     else if(/about|history|mission/.test(label)) target='about.html';
+     else if(/transparen|report|audit/.test(label)) target='transparency.html';
+     else if(/what we do|programme|program/.test(label)) target='what-we-do.html';
+     a.setAttribute('href',target);
+   }
+ });
+});
+</script></body></html>
